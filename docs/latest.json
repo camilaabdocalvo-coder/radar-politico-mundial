@@ -1,22 +1,113 @@
 {
-  "generated_at": "2026-11-28T16:55:30.702520+00:00",
-  "next_update_expected_at": "2026-11-28T20:55:30.702520+00:00",
+  "generated_at": "2026-11-29T01:20:33.589036+00:00",
+  "next_update_expected_at": "2026-11-29T05:20:33.589036+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
     {
-      "id": "e36383cdfdfec5b7",
-      "title": "Lula pede desculpas e diz que chamar FHC de morto-vivo foi 'gafe muito ruim' - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYnJIZHhYblVtR3ZDTUxQR2NqS1ZDVVR5eDJGYUdZSERVVXBhVWVOb0dXTlB6aEVmckJQQmpBR0F2Si1SV2FlNE9HV1ppWXY2MDFsRDMtR1llVkRmenRyTFNXTDRxR3RzQlZLVGpOX1RGNlp4dmh5TDloNDllZnBrU2V1YTZPQ2t4TVBpR0tDX2s5cHlIWkcyNG5xYy03V2pjTnJRMlNxWDk0clF4UldkTmVLOGwtallROFZkLXpmTGJVZw?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-11-28T14:47:00+00:00",
-      "score": 67.88,
+      "id": "8371ef411c2dc054",
+      "title": "A política externa do governo Lula 4.0 - Extra Classe",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaHdjQWJZUGZsSUN4andDX1l3VjZOLUZCUG9KVzhOdkZmaGZ4VWdKR01QRndJUDM3ZjJ2RzNRcWFFb0JibE9MVzAtNDFQdnV4a3dnZzlSYy1RUDZHQ3dYSExaUjg1d1ZhT2oxRWVvazdpQlNubHUwRll2M2NzaGxMMklTNV9fQUVCZXpWOExjdw?oc=5",
+      "source": "Extra Classe",
+      "published_at": "2026-11-28T13:01:26+00:00",
+      "score": 70.44,
       "corroborating_sources": [
-        "Folha de S.Paulo"
+        "Extra Classe"
       ],
       "signals": {
         "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "8a420e9754ce1e04",
+      "title": "A possible Xi successor is gone as 'death watch' grips Chinese politics - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONVVIb19Hd0ExeXBKS3lJSW5fbG8ySlpUOEVUWUFqSks2SnZOV3Q1LXZZR1BZenBnYmRKalBLbTk3LUpZa0xza1pxeUJ4SnJPNktwbUZubE5PckpNMlJuTUxwVDZUVXh6eTk3UHN0c2NBcjRrUXllS3FFOVZRMm93VVVuTmZRdDMtYmFyaXJnWHVyVXlPNWdQcnZrLXYtMDIxU0s3eU5aaGxoZ0lZbkJFTHpsMA?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "published_at": "2026-11-28T18:01:42+00:00",
+      "score": 67.2,
+      "corroborating_sources": [
+        "ABC News & Headlines – Australian Broadcasting Corporation"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "05fe9290fc17955a",
+      "title": "Mercado financeiro apresenta sinais de desconfiança com política econômica do governo Lula - Portal VV8",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaF9ncEVyUGZzNktmMTB5QWN3bUhYSGl1QzJCdy03a0dGdUZlQ2loMmo5SlVzNG55M0N6eF9TbGhHSVNNT21KMkVUcWM4a2VSOWdkcXlDX1ZSVW41UDFzZ05BNWJIMWQtT0hzTEpxMXJtRGJBVXpQUGFjVFR1ZXExV29GM3ItZ3Nqdzk2UEJ1MF9BSlJzRC1LaF9DRTZPRUlJZUNvUkhadnUzU0lZOGMwSG9mR0ZvVURkVTBYaHpYRTJmWTdDYW1EVA?oc=5",
+      "source": "Portal VV8",
+      "published_at": "2026-11-27T23:54:10+00:00",
+      "score": 63.67,
+      "corroborating_sources": [
+        "Portal VV8"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "e4eec6afa9cb9aab",
+      "title": "Hackers infiltrated US air force’s computer system for months - The Times",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUVdMekZuUnh4SnJLYk5DUEg0SWVsckZxQVNreEJwWmJRMmpETUdCeHZXaXpfRS1rcWF4RE1WaDFpazExcC1hR3VFMUotOFlIR1BQSTB3dWV0UU9teWVkOURRNW8tUEdOVWhaazB2SlVjdk9vMFlXWER0NDBrVHUxRlRNaDVCYklSWEh1dXRJTjd4VFdVaEdwdkE1TnphZnpCRnc?oc=5",
+      "source": "The Times",
+      "published_at": "2026-11-28T21:29:00+00:00",
+      "score": 62.9,
+      "corroborating_sources": [
+        "The Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "2ee519a83c3fe93e",
+      "title": "How the ultra-Orthodox became key powerbrokers in Israeli politics - The Times",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjRFSnE1MWtJLWlTejdyUUY0UnBoZml3NExYR2FCSXVwSEJVY2ZRdFdNN3ZfY2g3SWxhNGl5Y0dxVGFoc0ZpR1U5WVRuYTh0M3hBU295RkthRVVLWnNrRzVyQzZKRERiVmtEZ3J5VmRNWWo1Uk1CVldKWTEteDFnc09TM2s0RFl6dkZSNUZvUlBiaTY3enhkaXMyNEdyeGR4MENkRWVZYnhxZGhMTnJlSFQxSQ?oc=5",
+      "source": "The Times",
+      "published_at": "2026-11-28T13:10:50+00:00",
+      "score": 62.58,
+      "corroborating_sources": [
+        "The Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "5fabbe57de292119",
+      "title": "JD Vance 'done' in 2028 presidential race, Barstool Sports boss says - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSm55dll0Q2libi1WU2s4MEJBN3dWWE9Bc0dhdDNkMWw2dVVtQVJVN05KZTNyU0ZFeHR0Sm14dk5zX0taVjBKdHRrZ3M4Y2NodUxGYWlBM0VxQWYzTzNydnhqVU93N0RCWUl1ZXNhZ2dUY3J6WVRwbGdwMXh0cWNnYnVxNjVKSVdSNjY3bGpyYXpJWEFSTjViOWN5WnNmQmxiX29JcDh2cDg1TmxZZGI3MEtEeFZVTVJGdi1HNXExbkI2TjhEWkgtRkdDeld4ckpnZ3kwSXNn?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-11-28T20:26:37+00:00",
+      "score": 61.75,
+      "corroborating_sources": [
+        "The Seattle Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "6a5eb3b40520a894",
+      "title": "\"Do ponto de vista daquilo que é a política internacional, a Rússia é apenas um Burkina Faso com armas nucleares e hidrocarbonetos\" - TVI",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOUGxpTG5aQXI5dmRXQWtUbnFPZl9WemtkY1VOX2RuNF9Xb0hEc2E3NzNzT2x0MkNmSzNBbVR1c2FMeEJEUmhjZDVEZkVtdThJMXpZd2EyUlZ5WjNIOVJJZGtVX0JHcU5OYzBhOFhOMFIxUnJEOTFEanFrZXVBdTFxbHpQMUV0bVNVeWltcnk3YUJLSnV3dlM2dkNkcUpKczZ0QllDbVRzX2FVTnRkeF9LM295QjVGWE5zTmdpM1Rac25FalNfSDJPcmVUMExJUlBJejNobmJyNWFJM3VxTlBGMTJuTG56cV9meEoxQ3lqS3FzQXNMOXE2RV9yRHFFbjZsU1MxQUpwMXpaOXdnMExiV29ENXZFM0k?oc=5",
+      "source": "TVI",
+      "published_at": "2026-11-28T02:00:00+00:00",
+      "score": 61.3,
+      "corroborating_sources": [
+        "CNN Portugal",
+        "TVI"
+      ],
+      "signals": {
+        "source_count": 2,
         "social_metrics_available": false
       }
     },
@@ -26,7 +117,7 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43czdYYllkdE5sdzdqZTZMNGF0Z1VuZm81U2hxbzRKbU1HbTBMNF9YLWlaalplZ2poV1pVU1JENlMzVHk5MWNPYWNIZFN3dEcyOGxjampfX0Uxc2h0UHc?oc=5",
       "source": "Ynetnews",
       "published_at": "2026-11-28T09:36:52+00:00",
-      "score": 67.21,
+      "score": 59.55,
       "corroborating_sources": [
         "Ynetnews"
       ],
@@ -41,7 +132,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLXVjSDVwdXQ3ME1YY185QTVGdFJhV3pQZnRBZFZHOUk2NGZEdlM4SU5kcEF1Qi1vUk5PLWZDbXNtbzZIM2g0dWF3UzhlVVhHUm9fOTJVNE5MYjgtTGV1WGdRdWQ2VkZiNFJGQkROY3R2d3RiU0Y0QUg0MExfQmJMa2RzS3N3Y0pyWkhSSFNZOUtPTXNaU3N2S3JjLWc3STNWMnBkUlFUMUdzMzVGS19WRW1SN3pURXR6aFNHZHh4ckdnTjg?oc=5",
       "source": "Prensa Libre",
       "published_at": "2026-11-28T06:05:00+00:00",
-      "score": 63.77,
+      "score": 56.83,
       "corroborating_sources": [
         "Prensa Libre"
       ],
@@ -56,7 +147,7 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcHotUFVIejZmenNLSjhKTmxObTBzdkdEWU5DUmpva1h6ZHJwQ0NGXzUyY1FyaHFTd21aUmExVlhsZ3U5N0tZYkthTEhhT1hINGY2MnU5cllreklBRVRTMTZ2Q1JsNTFrZGRjSXJHM3ZvbTVLUGlpNW1GaU9FRXQ2NXZlS1p5RHJBLTN1Vko4dmhsano4R0JPc2dvOEpqandZWXYxanRhMkxOOGtmQlZJMTNzQV83SkZGNmt0alZGQ1BrSDBYLVhhTGdzV2M4UVRXbDhOTU9WSXZNV0NuY2N2bmVwTDl2NzRKU2xEc2hFTlE4VWNKNGJ6eTdn?oc=5",
       "source": "EL PAÍS",
       "published_at": "2026-11-28T05:55:00+00:00",
-      "score": 63.62,
+      "score": 56.71,
       "corroborating_sources": [
         "EL PAÍS"
       ],
@@ -66,14 +157,14 @@
       }
     },
     {
-      "id": "8e8545e27371d64e",
-      "title": "Candidatura de Benjamín Salas a la ONU genera polémica - Enfoque Digital TV",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeXBJaUplRzNnajhwYTZkQ3RRbk9JS1cwR055cmpIX1liQnZrWWg0aGdQZUtka3gxeXYyRDlxX0NPc1Zjb3RkMWpVaE1zT2oycFBROFkwSGtmckt6cVJsSmJrZFY4MWI0S2huUkY2QVIwSXY2eElYYkoyQ1Ayc1NSM2tjdzRRUUlxSlhRQm5RcE1OMklhV25pbFVidlRSRkdsQnJJc1p4OTFSVlhQeFFBbjlHNzR0eDZkNGx3NW5tQW1EZW9hc3BaZllpTkdzd1JpZjdTdFFNUS1Cdw?oc=5",
-      "source": "Enfoque Digital TV",
-      "published_at": "2026-11-28T12:53:18+00:00",
-      "score": 62.7,
+      "id": "8d911ce9b9e45c48",
+      "title": "La diplomacia de la inteligencia artificial: ética, política exterior y gobernanza global - Universidad de Chile",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS0lPbkJPT09jNmhUSjVvS2ZZYjNyVEtaaU1vd2J6SVgwRG1HcjhpYXlwQndzeUtSQlJXbFJhZ2RHUjlKVHczVDN3RThJTndTYzVtUjFGZ1dBU1YzMU0wS05iYUlmckVuVFlER1g1cjRFY0s0WHRrQ1VwM3h4aVFXdGppcw?oc=5",
+      "source": "Universidad de Chile",
+      "published_at": "2026-11-27T15:29:50+00:00",
+      "score": 56.05,
       "corroborating_sources": [
-        "Enfoque Digital TV"
+        "Universidad de Chile"
       ],
       "signals": {
         "source_count": 1,
@@ -86,7 +177,7 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbmFsYUM2cDBJUnVBeC1fLTZGWG9sZWx6MXZ2eUQ5c1V6ckphR1lDdE1Kdno4VWxDd2IySUF0U2cyZU55ODlDakZNS2xhRWV5ejJvWlAtNGVHQmtjRWNzRVZUN1k2bU40X2tUZHc0LURkVURVbzhvWFluaWVaZkJEa3ZOMkZfMHNaZzVNM191NURObVcxVEMzU2ZUVnZPd3ZsTWZGWVFvVF9xb3pSeWRkSE5nSQ?oc=5",
       "source": "Poder360",
       "published_at": "2026-11-28T10:01:44+00:00",
-      "score": 62.63,
+      "score": 54.89,
       "corroborating_sources": [
         "Poder360"
       ],
@@ -101,9 +192,39 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZEczM3J3N1NCMjBMZkZaakhmOXBldmJRajFwYUVtbk02Qm9MQmFtaHd4R2tnTmtjano3d1RRWldscmhydjFoZjVnTEpoLTdwRXFfVGNNMWg5X0FEVUJCQTFwazRWbV9TWFRRRDFkbkt6cV85OGg2eTd6aTRsR044eEtEWGF1YTZWTmNqQjlGVUhLeEh2VGJtM0VMSkRNdmlXUmhsZm9PUG5DMGZUd3Vz?oc=5",
       "source": "Poder360",
       "published_at": "2026-11-28T10:01:44+00:00",
-      "score": 62.63,
+      "score": 54.89,
       "corroborating_sources": [
         "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "d5494f12fa1f68a5",
+      "title": "Sistema financeiro das Américas vira alvo do crime organizado, alerta Fed - TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNjV4TEdTaU9lbnJqZXRRTUt4elZlb1pzeHJvZzBPUHBjb2hXTldxVDVMTkhNYndNQVpWOFB6UUFmNWY5eDFhU1R2R3JRVjQyTWpKbjlwS0JJWHF6eDJjUWQxSnM4NWI2TXdQRXE2cWpodDZHZ2dWTzVyNWVyQ3lsVVYtU1JMSVhnbzctRWRfNk1XUGZnSmFNR0JtcGcxVGxSdU41OE0wdmhXQm5xZlhWZ0p2R0J4dw?oc=5",
+      "source": "TV Sim Brasil",
+      "published_at": "2026-11-28T09:46:23+00:00",
+      "score": 54.68,
+      "corroborating_sources": [
+        "TV Sim Brasil"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "8e8545e27371d64e",
+      "title": "Candidatura de Benjamín Salas a la ONU genera polémica - Enfoque Digital TV",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeXBJaUplRzNnajhwYTZkQ3RRbk9JS1cwR055cmpIX1liQnZrWWg0aGdQZUtka3gxeXYyRDlxX0NPc1Zjb3RkMWpVaE1zT2oycFBROFkwSGtmckt6cVJsSmJrZFY4MWI0S2huUkY2QVIwSXY2eElYYkoyQ1Ayc1NSM2tjdzRRUUlxSlhRQm5RcE1OMklhV25pbFVidlRSRkdsQnJJc1p4OTFSVlhQeFFBbjlHNzR0eDZkNGx3NW5tQW1EZW9hc3BaZllpTkdzd1JpZjdTdFFNUS1Cdw?oc=5",
+      "source": "Enfoque Digital TV",
+      "published_at": "2026-11-28T12:53:18+00:00",
+      "score": 54.32,
+      "corroborating_sources": [
+        "Enfoque Digital TV"
       ],
       "signals": {
         "source_count": 1,
@@ -116,24 +237,9 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFhOZHNVeHRLUjJ5Rl9sRFNkSVZpOGdYWDZHSjNUX2VoRVBBTzFoVDgyMEhpSFBIaG9IOVlWRk02dXVmVWZNbXZpTUNfYWtGVmpOdTZCWlNON01ROWxWRVBhc1ZWZEVXTnQzUDdLTFpiaDlrMHdlVmNVcnY1OXc1VldJQUE5UERjbk1kVGw0OHp5Z3JGQU9WNnRXbTBQTVdOaFRlT05XMFQ2QS1oTUstVnZlc9IBuAFBVV95cUxPZTVnM2tEbHF0WHlhSmxIRXprWWhSSGlULU9ZMHJfNkpqc3FlcW4zRXY4SHNsdHlzYUotNVphbExwUjEtSG0tQWM3cGdOOEdXVVpGSWpBRVZuQlVmSDdJTHp0T1dDc2RqR0JOVkg2WU5VdkRkYXh2T1ZjbEdFV1pvRkJ4RHpoTDRyeUlUeUF4V01VZWJJNDNOcXMzMVJTaW9KVzB4X1dpRHg0UUQtcmxlaUsyaDl2MWp2?oc=5",
       "source": "Caras y Caretas",
       "published_at": "2026-11-28T11:17:49+00:00",
-      "score": 60.96,
+      "score": 52.94,
       "corroborating_sources": [
         "Caras y Caretas"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "8d911ce9b9e45c48",
-      "title": "La diplomacia de la inteligencia artificial: ética, política exterior y gobernanza global - Universidad de Chile",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS0lPbkJPT09jNmhUSjVvS2ZZYjNyVEtaaU1vd2J6SVgwRG1HcjhpYXlwQndzeUtSQlJXbFJhZ2RHUjlKVHczVDN3RThJTndTYzVtUjFGZ1dBU1YzMU0wS05iYUlmckVuVFlER1g1cjRFY0s0WHRrQ1VwM3h4aVFXdGppcw?oc=5",
-      "source": "Universidad de Chile",
-      "published_at": "2026-11-27T15:29:50+00:00",
-      "score": 60.68,
-      "corroborating_sources": [
-        "Universidad de Chile"
       ],
       "signals": {
         "source_count": 1,
@@ -146,9 +252,24 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdThuc2JPOFBlbE5ZOVkzV3IyOWVIa3pualNWMV90Y1Nhamk1ZkRIbkRYRHRVRU5yeml5ekxtMjlIVmdfWmlkTXFFSk92QkNsa1FXWXg1aFVFdkJHYlJrenFZbUwwREo5djJpU2w0UUlrN0ctY0JkaVRhS2J4MHA0TUl4RGpoUjhwRG9aY09ma24wSjEyZ2xsbDNUazctb3MtRDgyMnNWLVQtX1NCdnRQX0FocDVOYS1HRGNpSkdMaDJYc3BwVkxnbWNnV3l1Rnc?oc=5",
       "source": "Folha de S.Paulo",
       "published_at": "2026-11-27T18:18:00+00:00",
-      "score": 57.48,
+      "score": 52.48,
       "corroborating_sources": [
         "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "ef896a822656cf5a",
+      "title": "Congresso quer facilitar indicação política para agências reguladoras - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNXzNza2lVaklfTDRyWmZmOVdOSnYwQnFjdEVqaWl3Q1A0UVdNalVjYnBqLThDMDFnbFRtSHJkeVpzREZVN25hc21IdGRNQ01ScUVKM2NILTBndlFXc2o5SDRiOWJ1TTdHR01KaGZPc0NLeHhSVTZIOF9ZZFBJaVRPMnl4VDl2d085b0ZMUHJycGtTMnVHdFJvcHlFSWdSbFdwbnlFbW91bmt3ekE2Q0ZGVF9pQ20?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-11-26T21:59:41+00:00",
+      "score": 52.29,
+      "corroborating_sources": [
+        "Poder360"
       ],
       "signals": {
         "source_count": 1,
@@ -161,7 +282,7 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ2d1MzFqRGRrbzlkOUI0Vm5lZm5RTFZLQ0VzUDJyX2hWcEZNTW1lX19fWVhyRTJLaTQ3NVJNNnViRWdmS2M5V1R5dGtJbzd4WnQ1cTJqR1lLLTFRT0ZKNGFvQzNpMlZ4SW82WWd5ZEVCZC1BR2J2WjNPbnUxTzVkdm50REJjMG8yZlRHMTBwUDNiQndBU1VtN3dKdFFRZVdBNmo0azFSZUhIdk9ZQ255RFB3?oc=5",
       "source": "Punto Biz",
       "published_at": "2026-11-27T20:54:55+00:00",
-      "score": 56.29,
+      "score": 50.91,
       "corroborating_sources": [
         "Punto Biz"
       ],
@@ -176,7 +297,7 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZzVpakdkMUktdG5Pakp2MWJISWU1X0ptOEFZelBYb0JubW9MRk1ZaHV1TE5Jb1dSV2QtdXF6SmNLYldiYnU0X0NyM3hIVWluVVZUVEo0dl9ud1diTlNyQ3JsSUl2YzRvQUZvLXNHaXhtNDNBb1plZDk4UFZyRzRhVmxiRWxxVFJkQWMyNzNBTnl6WTZrQzBHQUlmbExFN2F1Uml5Mi1ZLXVjbkNuWnZvWWMtTDVZMjB5SVdMYVQtcnZGQVBKRkdMbkFQQmRHQTItMF8zR2NtSHpxQQ?oc=5",
       "source": "Correo del Sur",
       "published_at": "2026-11-27T20:32:00+00:00",
-      "score": 56.02,
+      "score": 50.69,
       "corroborating_sources": [
         "Correo del Sur"
       ],
@@ -191,7 +312,7 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNGhsUVJ2ZDNSSEhCU1dJOUNlN3g1d2FZY1hndDdqNjRKVkFEdmh4LVVqX0NDU3FmaTdJMVhZekFCZlF5UDNXSmdaekFCbVFvX1FSZWJ5TkZfaC10TEY2MWxvMGQ0M1hRV0RqUS1wTk9QMlpibnR2Ujd6TjVOY2tYemlwblFHVjljYmhaNVN5a0FMUEZyT19LM0V6VndsVzdCSUY2MDRtT25BX1ZhSDl3OUNHU3FBNzF0UUZKd0hsX0pqXzRKNzBMZlln?oc=5",
       "source": "RNZ",
       "published_at": "2026-11-27T19:41:38+00:00",
-      "score": 55.43,
+      "score": 50.23,
       "corroborating_sources": [
         "RNZ"
       ],
@@ -201,89 +322,14 @@
       }
     },
     {
-      "id": "ef896a822656cf5a",
-      "title": "Congresso quer facilitar indicação política para agências reguladoras - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNXzNza2lVaklfTDRyWmZmOVdOSnYwQnFjdEVqaWl3Q1A0UVdNalVjYnBqLThDMDFnbFRtSHJkeVpzREZVN25hc21IdGRNQ01ScUVKM2NILTBndlFXc2o5SDRiOWJ1TTdHR01KaGZPc0NLeHhSVTZIOF9ZZFBJaVRPMnl4VDl2d085b0ZMUHJycGtTMnVHdFJvcHlFSWdSbFdwbnlFbW91bmt3ekE2Q0ZGVF9pQ20?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-11-26T21:59:41+00:00",
-      "score": 55.13,
+      "id": "a01f35485193c8fb",
+      "title": "Política externa ganha centralidade na eleição e desafia próximo presidente - Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRGxxLU9yQjJOWGlOTDY0bjdVQXRiQkxsQS1TMmU3UTBHYnEyNmIxeHUzQzk5ZWRDbUU3NDN3dzRWR3VYeGlIS1M4c0VIQk5oazJlZ2ZvZTF3eFp4Wnpxc25fNjhIMHgyNm5CMWh6WjRHZEhhNUpReGFGS1pfYXl2NUNsdmpMcUNPVU9sZFNIWFNCeXdSbHNuMEM3MWkzdzdNVHRQSmNmYS10N1E1OUE?oc=5",
+      "source": "Metrópoles",
+      "published_at": "2026-09-04T07:00:00+00:00",
+      "score": 49.48,
       "corroborating_sources": [
-        "Poder360"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "04a5ccfa7dbf4ae2",
-      "title": "Kushner says Putin \"showed restraint\" by agreeing not to use nuclear weapons; calls him a \"grandmaster of politics\" - Plataforma Media",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTUlkQ3B4WjRlNnN5RDBiZ3lqeVVQVjlBaTdoNnZLYXl4dTBPZG80ZGRaeExlZkNrdmpvVGJId0l0SVhaNThWMERtU1Y2b0xaWndoRHp2VXhUdkE0RFVVNU1YUUhwRlJfemNkYmR0LU41ejctOGR0WEdza0hLcTFHdUZRQ1hfaWVUWE1RRE5FU0dsMTRVaVFkd0doeHFUa2E0blh6eElPbW9xVklYUkJQNTVOb3VnQU5TbFJ5dy1TRERVaFF6WlF6NHV6TXI0UQ?oc=5",
-      "source": "Plataforma Media",
-      "published_at": "2026-11-27T15:37:59+00:00",
-      "score": 52.77,
-      "corroborating_sources": [
-        "Plataforma Media"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "ff2290a8421d7ca6",
-      "title": "Impedir ingreso de relatora de la ONU es el hecho más insólito de la política exterior desde 1945, afirma internacionalista - El Observador CR",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMm9EVFRIWGo4M3BPaTdsd2RHTWV6QnhXNlU1MUh3VUpYNzZtQ191NmgxRDBlU1V3VUU2M3FXNWVqeGM4TkZUdnU2QTNkSzkxdF81TThzLW50aGhTLU5oUmpWdDlxUXNyWEJtTWtVakFlaDN2YXBOOC1ZUE9oV2M1V0R2Z0tjQ0tYV2w3d1NxdDIwVGcxM29LbTF6OHktWUN3UDZJNkdRN0tjU0Z5QmFlRUF3ZlA5M0tQX2ZQYnd3TUFBY0dqVzlIWnBHd3FMbXAxMmhnb3dFZDg0TjRQcHc?oc=5",
-      "source": "El Observador CR",
-      "published_at": "2026-11-27T15:30:40+00:00",
-      "score": 52.69,
-      "corroborating_sources": [
-        "El Observador CR"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "6883d24be008a748",
-      "title": "La identidad y sus reconciliaciones - Política Exterior",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1alhKMUJTUmlIMVpwMGlTa1A1eEd2LW8wQnEwUERnZVh0Z25zTVUzZWt1QWotaVBhR0pHVWU1ZHJmc3BLcTVzclJtTlZwM0tmWjVWdjUzdF9sRkxwMkRvQWQ4aHlLV1pfVEtXQkR5Ml9peGRmSmNOag?oc=5",
-      "source": "Política Exterior",
-      "published_at": "2026-11-27T13:33:09+00:00",
-      "score": 51.51,
-      "corroborating_sources": [
-        "Política Exterior"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "ca0a97b958fbb5c4",
-      "title": "Senajus apresenta avanços e prioridades da política migratória brasileira em conferência internacional - Governo Federal",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUjlFVm55a3h0WmRrYlVtVG5sQl93bXQtV1B6MWQ2Z1lLYWs2bkpxRjRDSnZ4WWNGc2huWnZ6VUs1Z1ZNcE1sbjR3dzlNZmVHcmFMMGdQTjdoNlVNeW5yZFFDNGl3d1lSb08yYzNSaGlIbkNiTklzbDZ1elMwRlMzOWtXN0tjeXlyNF9RYmM5S3RFTHBnZWpFLXBjM1l5dDBDdkhxYVNab2w1cHUyZlRCaWRRbEJibzhmcVJNQkdTdEtjeUQ1NHpHZ3l0ZjVCaTg2MTRZUmpPeEhNY1d6X2oyRFVB?oc=5",
-      "source": "Governo Federal",
-      "published_at": "2026-11-26T19:21:10+00:00",
-      "score": 51.17,
-      "corroborating_sources": [
-        "Governo Federal"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "8774d1b27ca27f37",
-      "title": "La UNCUYO fue sede del VIII Foro de Política Exterior de REDAPPE - Universidad Nacional de Cuyo",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc3VRZTdiWjd4eG1VWXJiOHIydWNtdEgxSk5tQjJaRTViWnFMZDFacWpEbkV3NExkd3lGbXBCRFpuMkdYN080S1VPMUVjcEhidVg3UE8yZ0llRkxBUWpDcl95bExEa3JCZDVwUm9aRzdQV0x0NHZ5M19VMHVzYXhaU0IwdW9tZGVtQlZfRW41R2ZSandpT0ItZ3dWQS1IUQ?oc=5",
-      "source": "Universidad Nacional de Cuyo",
-      "published_at": "2026-11-27T10:12:46+00:00",
-      "score": 49.65,
-      "corroborating_sources": [
-        "Universidad Nacional de Cuyo"
+        "Metrópoles"
       ],
       "signals": {
         "source_count": 1,
@@ -306,14 +352,14 @@
       }
     },
     {
-      "id": "d1f4cd1de284bbc8",
-      "title": "Expresidentes costarricenses cuestionan veto a relatora de la ONU - Diario El Mundo",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd19KUk5ydm1OSndJbW1NbFJ4RlBEZ0tTQVhWck1yN2p3SnBBaVcyTlk4RmVwQ2ZFNkNZN29MZ1RncHVnUl9sVEpDUElkQ0p4em1MVHoyYU1zMmZVc2F6aDZhbFJXRWR1UnIxUjlDeUcwSTFRYXJKbHJqV3Z2YVRVLTRtNzNkX0stUm5HQmExRlJleTZWMDl1bDg5YURkN18tZ2fSAawBQVVfeXFMTlh4UlZOUlV5T21tVWpJRjh1MlBLUmFKSnJUcW9VMGhqYVV4LTM4T1VBNjVKdkJmdXlxTV9qdFhpWnhZRW5LRERQbDdXb2ZuN2lOUEctZk9LNjJ2MWVyLTcwak8zUEJBemlvNWt4a2xGR3p1LTFlWEE2RkE5U3dWcGtqQmlSeEJWTzdLeFNkYmlWUWJjeDktNWJWMTFtdGRzRTNBR2lSZmtfRWNMeA?oc=5",
-      "source": "Diario El Mundo",
-      "published_at": "2026-11-27T22:30:22+00:00",
-      "score": 49.45,
+      "id": "ca0a97b958fbb5c4",
+      "title": "Senajus apresenta avanços e prioridades da política migratória brasileira em conferência internacional - Governo Federal",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUjlFVm55a3h0WmRrYlVtVG5sQl93bXQtV1B6MWQ2Z1lLYWs2bkpxRjRDSnZ4WWNGc2huWnZ6VUs1Z1ZNcE1sbjR3dzlNZmVHcmFMMGdQTjdoNlVNeW5yZFFDNGl3d1lSb08yYzNSaGlIbkNiTklzbDZ1elMwRlMzOWtXN0tjeXlyNF9RYmM5S3RFTHBnZWpFLXBjM1l5dDBDdkhxYVNab2w1cHUyZlRCaWRRbEJibzhmcVJNQkdTdEtjeUQ1NHpHZ3l0ZjVCaTg2MTRZUmpPeEhNY1d6X2oyRFVB?oc=5",
+      "source": "Governo Federal",
+      "published_at": "2026-11-26T19:21:10+00:00",
+      "score": 48.52,
       "corroborating_sources": [
-        "Diario El Mundo"
+        "Governo Federal"
       ],
       "signals": {
         "source_count": 1,
@@ -321,14 +367,14 @@
       }
     },
     {
-      "id": "08b95a27ad5a85db",
-      "title": "Camilo Santana viaja com Lula para o Rio, mas anúncio para Casa Civil pode ficar para próxima semana - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLUhnblF5WmJfTTJsN2NUakZiRG9FY19ZTlhOamNjS29NSUZfZlB5ZnFiS1p0N2ZfbDVZb2M2WVYyNXF0d09fZ01tQWdFWkw2bXVkWHNiVTFEcDlORGNoWWNJVFJoNWpXTUVWSmhwNkpMeHBYTG9nWmNFWlcwY2ZTU3RjaUFxZDJjLVZ2aHlZUDVnRzJ4akVjODg5ZFlqYmNNcUtHTlJmaHNhWG1YRGVuM1ZieDg2OVhtSWNTYmhFc1RIdW01LWtzemtyU3dWX3NVOWfSAdcBQVVfeXFMT01DaU1PUDBSZThnenlvSDktWVdJRTFjaU5pWHZzbU1lQWJFWUtGMGc1YXdWTk52ZUtldEhFTVVNVUhNcHFkUDB5djZ6S0VTNU5uOFZoVFpidXFpaWI1S0JGeHE3YTRSTXliVldDUTZjdjZaa2ZfenlRcUpEQTc2VFAwTzc2b2g5cmdvbGpGY2lRVkVzTjNJNXVhQUlVRHA5ZWhwd2tyay1QRWdKNGZVajRXLTdqYUNZY24zR01BRkZUeU5LVGN1cTkwSmwxS2hSdDVTalgwWXc?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-11-27T16:05:52+00:00",
+      "id": "ff2290a8421d7ca6",
+      "title": "Impedir ingreso de relatora de la ONU es el hecho más insólito de la política exterior desde 1945, afirma internacionalista - El Observador CR",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMm9EVFRIWGo4M3BPaTdsd2RHTWV6QnhXNlU1MUh3VUpYNzZtQ191NmgxRDBlU1V3VUU2M3FXNWVqeGM4TkZUdnU2QTNkSzkxdF81TThzLW50aGhTLU5oUmpWdDlxUXNyWEJtTWtVakFlaDN2YXBOOC1ZUE9oV2M1V0R2Z0tjQ0tYV2w3d1NxdDIwVGcxM29LbTF6OHktWUN3UDZJNkdRN0tjU0Z5QmFlRUF3ZlA5M0tQX2ZQYnd3TUFBY0dqVzlIWnBHd3FMbXAxMmhnb3dFZDg0TjRQcHc?oc=5",
+      "source": "El Observador CR",
+      "published_at": "2026-11-27T15:30:40+00:00",
       "score": 48.06,
       "corroborating_sources": [
-        "Estadão"
+        "El Observador CR"
       ],
       "signals": {
         "source_count": 1,
@@ -336,14 +382,14 @@
       }
     },
     {
-      "id": "d9adb73009d3160a",
-      "title": "Relatora poupa estatais, mas facilita indicação política para reguladoras - Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTm9xbURvaVBCV01YeFZpakZ3blkzRGdkc0h4Tm9nN2pVYjNhbTJELXpqODFlUjM5eExOQ2FhbUx6WUVhSlgtdk9HelotdURDTTNYX3F0TEMwMERQNXU0Wjk2UzJOeFpyTmh4SUItS3hsd1VPOU5BTGVTQjNCbks0MmZhQU52ZWJhenR5MFhwMHJ4ejBGUldHRlZQemtiVG43Y2IwWjltWmpndw?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-11-26T23:08:00+00:00",
-      "score": 47.57,
+      "id": "6883d24be008a748",
+      "title": "La identidad y sus reconciliaciones - Política Exterior",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1alhKMUJTUmlIMVpwMGlTa1A1eEd2LW8wQnEwUERnZVh0Z25zTVUzZWt1QWotaVBhR0pHVWU1ZHJmc3BLcTVzclJtTlZwM0tmWjVWdjUzdF9sRkxwMkRvQWQ4aHlLV1pfVEtXQkR5Ml9peGRmSmNOag?oc=5",
+      "source": "Política Exterior",
+      "published_at": "2026-11-27T13:33:09+00:00",
+      "score": 47.13,
       "corroborating_sources": [
-        "Metrópoles"
+        "Política Exterior"
       ],
       "signals": {
         "source_count": 1,
@@ -351,14 +397,14 @@
       }
     },
     {
-      "id": "ba9734aecefee39b",
-      "title": "Marruecos sabe dónde quiere la final del Mundial 2030, ¿y España? - Rue20 Espagnol",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc2JNdk04Z1p5aXVTNEl0M2FTNnVLWm9vbUkzMl9lNUFfaTdUYTEzNXB2d0E1T1djdkNJbUNXTHdNRDh3MFBtaml3QXhTclRtT1VVZS1pVmRGbDRyMmtaamc4Mm5xeGRhZk42NVJyWDFJY3lzeVktTktmR283dU15VVZtdmV4dVprZS1fdUhqYU9NTmxKVm16TlZuRQ?oc=5",
-      "source": "Rue20 Espagnol",
-      "published_at": "2026-11-27T18:50:22+00:00",
-      "score": 46.84,
+      "id": "8f5bda33c23f2d00",
+      "title": "Todo es geopolítica: La tensión nuclear en el Báltico sacude a Europa y la comunidad internacional - Negocios.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN1hIS09vTjQxTFNMSG14cXBBMkh2ZVRrcXJuWUM3aXlsTHlQTGVwazE2ODRwRVBrakNwaXRxTC01TlZXd1lsbjcxZm1ITFRjS1FZTGN3QllITWkwcUFCZEhNQTZlOTNZLVhzYjkxUHFsaHRPcV8xUnRGeDgtaVJmNEhxR1RZd3dmMDJrYXFXNUtwalFFWFRZblVoX25pcVZIVjlqNWkxYmlDQVFhUnFtWUtwOS1UeHlJQzhJQXFBbVpTSUN2U0JGX1BNa0l2UzRMY21ETGJMcEhvQXVw0gHiAUFVX3lxTE9tN1BWelA0Y2lGcm5QWTBJWHAyT3o5WFk5c2dNWHNfN1JRUG1IRmM1aGNabXE3ck5fUmxQa2VEQkRreXJwN0Z2YTJzV2lqaU4zSWd3SE8tY2IzVnFCbDhkQTRxVDdCVlRYUkNacmxicEMtQUo2LWdZdk1WUU5TMUlLZ2RvUTRSSEtqdGNhaE8wakxxazNSZFd1bFFmSm45ZEFxUmw1SXZzNU1vRU9PanNVVVdjVFoxNnpOYlU4WUh1NDBhc3JWNG1tVHRKSGNhbE43c3RUa043NG1WZXZzaVZLUlE?oc=5",
+      "source": "Negocios.com",
+      "published_at": "2026-11-27T12:59:35+00:00",
+      "score": 46.87,
       "corroborating_sources": [
-        "Rue20 Espagnol"
+        "Negocios.com"
       ],
       "signals": {
         "source_count": 1,
@@ -366,14 +412,14 @@
       }
     },
     {
-      "id": "b76935a51281dbec",
-      "title": "When Effect Becomes Cause: Policy Feedback and Political Change | World Politics - Cambridge University Press & Assessment",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaDhMZjJfbXM2eDBtT09WeUJQUmxzbzJXdFlXWmlucVI2Ti1HRVBJc3ZHNkNZY3dvd0NpclRSYlExT3NLb0U1b24yaWhEekFrSFVfYnhHbTJpYmpXQWYwX2lXdExDbXFndXBlSGtHZ1lfb292WEM0dWFsWnJkSGtCWVRDeEFUdFFKR1lKNENHSzFVT0hWTkUtTFJKZkJwZFduQV9qQkZDa2xtZ3VEZGVfWXkzUHAtZXFHSmg0NEFQNmR0UWZWUGJUX2pLMHpZcHl3WVF3TlRWMmNUTmJoS3diSmlHbkJ0QVk5Wnh1RnpEZw?oc=5",
-      "source": "Cambridge University Press & Assessment",
-      "published_at": "2016-09-10T06:17:41+00:00",
+      "id": "556b0d0a8433ce8d",
+      "title": "Lula fala sobre diplomacia e política internacional ao Opera Mundi - Partido dos Trabalhadores",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX0tZZDgxWnhfb3M2cVczakFRZjNSY0FmSXpiZUlMdnFlcnZoLUlWSW4wWTZwcVZqUGdSWGlzMnZFX0JlMkVSa0JwMlNDNk5lYVdhYmx5Y2EwSUdVbjVfM1VaZEdOYkgxRVp3NU9hTlNWdHNlNUVScm0yb2d3Tm5nRjZtdjg0MEJBc1JMdnRB0gGWAUFVX3lxTE11U1FFRFhFUGVEQkhLLXJyazZPUzFla0lXWWUwbU1sR2N1YTdqczBTcm9wcGotanhJa01TOVBITHY3WU9LUFEtazhWU3NvOGw1Q3JFZW1aeklkZzY2N3hzMnlJck01alhwS25zVnJtTmFlZW16Y3JEbUxLbVJFX2R2TTY4bkZhbl9xOURBdWFFMmI4dEJKZw?oc=5",
+      "source": "Partido dos Trabalhadores",
+      "published_at": "2019-09-22T07:00:00+00:00",
       "score": 46.48,
       "corroborating_sources": [
-        "Cambridge University Press & Assessment"
+        "Partido dos Trabalhadores"
       ],
       "signals": {
         "source_count": 1,
@@ -381,14 +427,14 @@
       }
     },
     {
-      "id": "ccdf456620c60915",
-      "title": "Why should we care about Taiwan's nine-in-one elections? - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSE03eXIzLVBNNEJRUmhpUGRIS2hhNmVybXI3a2V2WDlWYWw3aDF3SHRWRGw3WUpIQ2hlTEdSaUtZaFdlbm1tN3pHcHRZLTZFR20tY3FncnlBcW01MmtFUG1udnA0Ujk4UHlHVGlrUkJUWkN4dFpHTVk2cWNlc0pGemI1OF9yWWNfQVBVZkh6OA?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "published_at": "2026-11-27T18:08:59+00:00",
-      "score": 46.38,
+      "id": "0a55efc25d2513bb",
+      "title": "Almanaque: No Alvorada, Cleitinho inaugura o bolsonarismo lulista - Gazeta do Povo",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lZmNtSDBvN2xaNGVMT0NFQUxUV1ctbjQ1MENqb2lkOWdCT2l3bW5iY0d1TTZucXo4MjcwWm83ejJZMVlDaG9EMnZqYjdHQWI0enhSNFVOcGdqeEZZcnkxNEVENmtyTm5Yd1Zwd0l2TXhZRmVnSm5mUC1B?oc=5",
+      "source": "Gazeta do Povo",
+      "published_at": "2026-11-27T20:25:00+00:00",
+      "score": 45.63,
       "corroborating_sources": [
-        "ABC News & Headlines – Australian Broadcasting Corporation"
+        "Gazeta do Povo"
       ],
       "signals": {
         "source_count": 1,
@@ -396,59 +442,14 @@
       }
     },
     {
-      "id": "b3e6bb6b11226329",
-      "title": "From Huang to tariffs, Trump keeps creating chaos — and we won't stop him - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWJGS05vNnZ2aG9iRkN2V1dpN094RGdZNW5PZlNEUU4wR3FlbHh1VGlnN1J1VjlwTXFEQmRtZkVDdFpiMk5jYUozN1Z1UFNzOHlvX2tkU3lwVDl5dm9hbzR5Ui1Ib3piV2RPNEFKSmdrTUpjU3k2d2RuQWdGa3FHeVNfR3BhbjBnOUtZQ0FSSi1yOXNONk9xMUVjOTljamJpSVQxTVIzTQ?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "published_at": "2026-11-27T18:00:00+00:00",
-      "score": 46.28,
+      "id": "acdd4a3e0b567164",
+      "title": "Com Trabuco, PT teme desfecho que antecedeu impeachment de Dilma - Gazeta do Povo",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWpUS2NtTEIyTXBXRmVzZDRELXYyM0pjUF9fWURFUG9maWlTZktPRnUtU0xSZW1OTU9zN2diUktBbm9Ic09LWHJ3eFBDc0tsWGE1N1c2Mmx3MHYtdUt3VEpiSnZfclVacjlhb3hQSDAyRnFKWUsxU2dDNXZJb1V5bFJTemo2TGNPeUxfMTFvbmtYcW1xN25tUHNydDFZRjN2SGZvOU4ybzNFNDd2ZnZVT1hLUm5nWUFlSmc?oc=5",
+      "source": "Gazeta do Povo",
+      "published_at": "2026-11-27T20:00:00+00:00",
+      "score": 45.39,
       "corroborating_sources": [
-        "ABC News & Headlines – Australian Broadcasting Corporation"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "0bf14317c8657e6c",
-      "title": "Comisión del Senado reprograma entrevista a Giovanni Ortuño, nominado como embajador en EEUU - Correo del Sur",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZk5fREZXTmR2MnROTTNuc24yMjZ3WTFBZjAxY2VSbHJKeFV1Tm9wUlZoVlRVYVlvV0lsV1E1bTdXQUNoT3VnRmdFN1BQWVhuSHVOOVF4dDl5WjZEdGp3cHV1WFMxX0ZoVWFSSmlrbm8zc1lfY2tJSm1ld2ExcmVad1RrV3lDalI1a0g0Skh3cC12NFZjTkNCTllvckhmSUplTmUzb1lyVDdaQ1hXeGkwUlFHSkgwZDJlQkVHLWNkYTJNanViYk51QTVJZlRIUGtGSl9FLXpB?oc=5",
-      "source": "Correo del Sur",
-      "published_at": "2026-11-27T02:06:00+00:00",
-      "score": 45.78,
-      "corroborating_sources": [
-        "Correo del Sur"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "23f8c17cf84400f9",
-      "title": "Pizza Hut cofounder Dan Carney dies, nearly seven decades after first launching the business - Audacy",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMzJxdzBWNk1yM1FUMXNSb3JxNHI2bGU5Y3ZWeGNFN3h6MENrWFQ1X0lGV080Qmw5aGhnd2phby0zSjdoeWdkc1pyQ2R6clQ3WWJaX201RHBrdHYwMlpGZmt6VFRRREIydGgxNTRYdFpaS1FEY3JzZElCT3BRQ3MwU2ZSbHdDTHoycjZkMG54VV93M0I4dENWQVJkcldWZU9qaExKQ3dR?oc=5",
-      "source": "Audacy",
-      "published_at": "2026-11-27T16:47:00+00:00",
-      "score": 45.49,
-      "corroborating_sources": [
-        "Audacy"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "9b5182a3887d4370",
-      "title": "Zelensky calls Trump's \"my friend\" remark on Putin \"strange\" and urges more US pressure on Moscow - Plataforma Media",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNzk3akp5bFg2TDFvdmU2WFlQcGZxMlY3TGwxdGNZRGdGcUtuSGx4NVQ5WDJfbFh5Q1hOVHIxbTVuNHVzSVdVOUFUMUptWnNqM0NVN2d2Q2hlLUhPQlQtN2RvX1BjMDhoWGUxbVB6Q24xYll4YTVhTkRvbDY4bVR1c1BPRzc3SXVZU3IxN2drbjlUMk1oSlFoY3VadFk5YXg3bVhMUVI0SFBGV0pjMVdWNWNDR0JCZURRX0hyZlpWeVhJSnRHVFZ0SUItWHVHZTNoMzBnNlpQbXBFMFNvcWc?oc=5",
-      "source": "Plataforma Media",
-      "published_at": "2026-11-27T15:38:16+00:00",
-      "score": 44.77,
-      "corroborating_sources": [
-        "Plataforma Media"
+        "Gazeta do Povo"
       ],
       "signals": {
         "source_count": 1,
