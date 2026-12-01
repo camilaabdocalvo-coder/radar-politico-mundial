@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T08:34:00.492467+00:00",
-  "next_update_expected_at": "2026-11-30T12:34:00.492467+00:00",
+  "generated_at": "2026-12-01T02:20:32.425916+00:00",
+  "next_update_expected_at": "2026-12-01T06:20:32.425916+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
     {
-      "id": "119f1fd20f44e9b3",
-      "title": "Abranches: PL forte no Congresso obriga Lula a ampliar coalizão com o Centrão - TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWV9ac01oS1BpNE5UZER0aXVyaV9XLVBSQjZKck1JTkNrQXFheHZ4ZWg3LTNoX2ZMTlF5TXV6YVlCSWg3X19mN2poYzVSazZwLUVsN2hXM0xfb1RRaU9WSHhUcmZsbllHb3ZTMnBDb3VGRUIyTkkwQjYzeUZ4RjdBNnNIZjZoNFVHYlRialYtd3I0dlZvS1lPMmJQQTgzX1hVUHloeVcxRnpDTnpyOWhsOE9B?oc=5",
-      "source": "TV Sim Brasil",
-      "published_at": "2026-11-30T07:12:12+00:00",
-      "score": 76.8,
+      "id": "71fdc8d96906f653",
+      "title": "Spain’s Sanchez Runs Out of Political Lives - World Politics Review",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVDI5cGhMblI3Q0Q3Rnhsek9naHc0MFh1ODZEeGJ1clVMWWNTSVRRWV9tYm9EYmkyMWN4alJtdzRWdGJMV0NfOUlkYm1OU1kzRUVITmczeUNqdVpMeXdJUmhYYVp3Q2d2dDQwdjhWUTByd21scnRlT2M0TEFRZmpjUm5SOTd4Qk9R?oc=5",
+      "source": "World Politics Review",
+      "published_at": "2026-11-30T18:58:44+00:00",
+      "score": 75.15,
       "corroborating_sources": [
-        "TV Sim Brasil"
+        "World Politics Review"
       ],
       "signals": {
         "source_count": 1,
@@ -21,14 +21,14 @@
       }
     },
     {
-      "id": "9434532d4163cab1",
-      "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LdGpOV0V2bWluUndfWXBjZVpxaGFfdTFTdmF3dkhLRGtGU21RLWM3cUJndGVLamtUeS1GOEoxY0p6NmhXT1c3cWtlYnJJcW1yVEpQbUJmLXlucVY2T1J0SWsyb202M0p6b01JNk9rMVJENGlL0gF6QVVfeXFMT3huVHQ2ZU5odS1jeHJPbHd0Si1tbTZVQ0tZeThUd1RwZ1ZtRm11RXc5V2YyV1lRY2MzSVlKN2VKZ25RZzhUV2FxNVotZzkwcFNKTExHaHd4bkd2UHpXTjEwWW5HTXQ2T2J2WXZZYmN1eW5NZXhKMDIybWc?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-11-30T02:24:00+00:00",
-      "score": 76.39,
+      "id": "f152fb698bfd7a7a",
+      "title": "Ministério Público Eleitoral defende rejeição de contas de Michelle Bolsonaro ao Senado - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV2JQUXotNjBTRVl1c3ZZcnp2TUhGOVc5SXdxNlZnNFRTS1FCZ1RaR3k0VWdNUkxjTjNrNVdZalVwRE1fRHFxd2JwSjAxejY3WlY5Z3BGQTdnVmFoN195WWpuX3AtN2hRVDRpMFEya2lPOGtMVjdsZkRJaU5Ec2ctbVluR1B6NDgzSEcyeEZjaDFGOXhBcWtyMy1OTUlRcnVQM3hoZFdKSGZDYlVSQ2M0ellLZ21ENzYyaXpKQVhqUmQwaFVKM2pNUGtjU3ZXVERoazhv?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-11-30T19:57:00+00:00",
+      "score": 71.16,
       "corroborating_sources": [
-        "CNBC"
+        "Folha de S.Paulo"
       ],
       "signals": {
         "source_count": 1,
@@ -36,14 +36,389 @@
       }
     },
     {
-      "id": "6beb75901c3515f6",
-      "title": "Binyamin Netanyahu closer to losing power as unity government talks collapse - The Times",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVll3MFdqSWc1OWJhcmlWb1BMYVMzNnBLT0xTd2FlLVl6QXJ1Q1RCbU14a0hiX2R2VlhyMUZUT081NXVFWnJkbU8yenNMajBrRE9rRmdxaVRUVTYzcnNTRk5pV196MTBuZ0tkdjFmTzNya3lTOVFkbTFMZTl2VFRzX0d3VXIxeEZGc3BVcVJSZFQycDZzRk5ka0Y4dDVhSlB0bkxKT0x0WnFuS1hPRmc?oc=5",
-      "source": "The Times",
-      "published_at": "2026-11-30T07:20:00+00:00",
-      "score": 73.96,
+      "id": "ea22a5e21ceaf3fb",
+      "title": "Política internacional: 'Brasil manterá relações com a Espanha independente da ideologia do governo', diz especialista - UOL",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93OS1YZEdEei1DOHFyYkw0RHVGZW9nUFI2NVFJRGNZNW9BQ2VyNzVxeXdoY2REQUlhdTBCTW5pUy1jV1FRT3ROai1MSGwyUzVOVy13THk4aWZacEJCcVd3cFc4UHNjWTg?oc=5",
+      "source": "UOL",
+      "published_at": "2026-11-30T14:31:15+00:00",
+      "score": 70.88,
       "corroborating_sources": [
-        "The Times"
+        "UOL"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "6f7df1c82d06d6c5",
+      "title": "Partido Popular no descarta que VOX haga parte del Gobierno Alberto Núñez Feijóo - Canal CampoTV",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVy1pdUNycnJzdGZlS3RidGYxVHNjVWxnTms4blRmdlYydVFrOGthQUFXZW9nTThpVm5WSEdsdGEwa2dnQjRGcWN6a1pkSWNYcHJoQm5ES09FLW1sSk1pWjhuZlNsYm9rNklmdnpNSE4wN2tGTldDMmwxTU5mektuZXJzOERyelpqYUdGckRFMmhuNDY4ZWdMWUJST1l5bE9FZjlJczBscXpXd0ljX1NGeklaNzdZX3lV?oc=5",
+      "source": "Canal CampoTV",
+      "published_at": "2026-11-30T22:22:57+00:00",
+      "score": 70.79,
+      "corroborating_sources": [
+        "Canal CampoTV"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "fc9ed280fb3a9a54",
+      "title": "Más externalización de fronteras y más cerca de Israel y EEUU: así será la política exterior de España con PP y Vox - Diario Público",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWllwa2prdHhULTNuck9RRDh4eVEzSUxjMzVyVENvQzJUZkJCRzdTdUNfdmtWMVZxVGhkUHdlUE96eHc4SERJRlF3OWJFQUx2ZmxsX3N1WkV0MnhYbm1HWEJIU2hBM1dqY0Q0WnQxakZCQmNIZHFqUjZ6V0hRS091QU04b0cxQXlVVDQ4TnFjbjJNWElzZ3NjNGFCV1E1c19jdTVRLU5IbmtBSnBzR0stVVRtOHhJYkxjbHZnMTNIbWxTYWZ5TGcySk55UWRoUQ?oc=5",
+      "source": "Diario Público",
+      "published_at": "2026-11-30T19:30:00+00:00",
+      "score": 67.69,
+      "corroborating_sources": [
+        "Diario Público"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "492a6ced137428e1",
+      "title": "Marruecos y los 9.000 migrantes de Ceuta, equilibrismos en la UE: Cómo sería la política exterior de PP con Vox - La Nueva España",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUdRdmdoR2JWVWRGLVVVQVFSU2lyV2RqYmVLOWlCQnlpeFNnbEhQNWJSblk4cUhIbWdWUnlzaTVwSzRySkxKS0M2d0hYR0ZzaE9COXVPalhTNl90ZHJneGZpVWw0dm12VzVXV2djR1AwS1d5MlY5SmYxT0FZaThSNEsyWEVBejVYRWNPcmJuMG9nUUdtVTlyVWtkWFNHMC1SVUZkcFpCVkl5dTExVWRzSmV2Qmxkd9IBuwFBVV95cUxOZGVfQWxrcWxJY2pkblNNSlhOYVp1S3Q0bEZVZFJhRjdCeUx0dVZIYjV6YmRCNEs5YXZBOERNc0hLbUFxeWRzV2M0TFRLQkJxSWxZa2U2MUZYQ1ZSS3RrYW9oLWs5NTNaeEVWY0dONmxFZGs0R1pxaEUzQmUzVXU2eEZwU0xxenkwMzNIMVZXamRJbGNpZm5QdUZscDJmX1FZWW96RWhQTkY5bDNqQXV6amIxcXRlSjB2QTZ3?oc=5",
+      "source": "La Nueva España",
+      "published_at": "2026-11-30T19:00:18+00:00",
+      "score": 67.18,
+      "corroborating_sources": [
+        "La Nueva España"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "aef07657db2db3f8",
+      "title": "A White House ally could soon assume watchdog role - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVZLSDlfdlR3VGJjdFZMUmlEX2RLX1RWRmgtQTY1WHFjTzdjSkpGbUlWcHZVNUF5MDdvcUdfNjY3NU94aVpQb0xlVnpySmVacUUyM1BpdHRjek5IOUVLQ2pQQjBrWlA3N1VHSlZvaDhSR0F5MnNEemkzVTBRWjVsc0VlNk1GM2p3bl9hQTRGWTBmOVRGZFZodElCa0lBb2h0THN2cFlYdGVUNkRDWmc?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-01T01:39:01+00:00",
+      "score": 66.62,
+      "corroborating_sources": [
+        "The Seattle Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "3cc5c7d46f80c9f1",
+      "title": "LA ULTRADERECHA MUNDIAL ESTÁ DE FIESTA TRAS LAS ELECCIONES ESPAÑOLAS - Canarias-semanal.org",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbU91cDRDTkw2SE9oNnk5Q053MHVPUDZ0Sy1GUWViXzZuVDBtVzNEemF2c0JjblQ0NDZZT28yT1p6Q0NRSmZuYVNjZ1NxRzczY05IdDNERkVEWWtxZHJoa1BLSFFkdFJ5dHR6ZHMzRU10UVlVN2JvTjM5VXVWOUhmbmVBU2QxV1E5RDZCeFhqSWZhU3VFeHNudHdlVEdBRXFZMnVoMUlQcUd1TGs?oc=5",
+      "source": "Canarias-semanal.org",
+      "published_at": "2026-12-01T01:37:07+00:00",
+      "score": 66.58,
+      "corroborating_sources": [
+        "Canarias-semanal.org"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "1effd1bdc65163d7",
+      "title": "Virginia Fonseca e César Ramos vivem romance sem pressa, segundo fontes - Portal 96FM",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWjM3NENSYUZrMTdfbzZLeG80ekI1VklyLW4wOVdBZ0lUSTdWWE5Lb0UzQ3dRSC1BT0cwc0lUdVNWUmRSSDNuZHNOYVRiZWFiSUsydWdBTkFlU1JjWW9kMHBPZWZMRTcxWXRsY0VCV1NEcng3bnBoYVhLZnQxakVqcFEzdHloY3dKWEJNN0g2V3lUVHNOaEx3a3BTSDdNNjBS?oc=5",
+      "source": "Portal 96FM",
+      "published_at": "2026-11-30T22:46:48+00:00",
+      "score": 66.24,
+      "corroborating_sources": [
+        "Portal 96FM"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "44e7cbf1bfd7a1f6",
+      "title": "Weg vê uma década de demanda forte nos EUA e ganha novo impulso com corrida por data centers - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTzZhbTVlQkpTcTZwWGhwQVNLRWt3MkFMMWxtakI2eFA2WEh4Z3VITGd3bHpoSVEyTnR3TFpmREFyeUhQaHJjSndzalY3OTRwY3ZtQmc1ZWV0ZTBxbUhFdTluYURNTVhHMGh1UmNZUEQtbUF6Y3R0cGlWUnFOSHVPZXMwVTEtZzFRcWpTenJaR1l0VFZnTGdoaWxla2FwSk9qUlF5dVJwSkE3MXFwMWgzcHhHZTF1eWRnVFpPSjRRa0liTnR2RkxPOC0zTl9DdXZMem1UOG1VYVF4QVNjUWRQVk9jbms1ZHVhNzlJbjBfbnA?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-11-30T22:42:51+00:00",
+      "score": 66.16,
+      "corroborating_sources": [
+        "Estadão"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "08717538058d31ce",
+      "title": "Em meio à crise diplomática, Brasil e Argentina celebram Dia da Amizade - Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZVczV19haktuemVGQmZXZHFhOFZxQTBLb01BclE5V2NIcVNzbVRra3BTOU00ZmxOTmFpSW5ldUxOd2Q5dUdQRzBGcVNfRWY3SkEtOVVXRThlM1V1dEdKMFQ3NDZoQ0oyaDVRMzVPTFZ2cExZVkR5aDNDMUhfaXl0UDdUbU5sQU1Jam9WcmxzS24yblhaWWFBVm9XdmdqcmVZS1ctdlNUdw?oc=5",
+      "source": "Metrópoles",
+      "published_at": "2026-11-30T22:15:00+00:00",
+      "score": 65.64,
+      "corroborating_sources": [
+        "Metrópoles"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "a9f463186791743f",
+      "title": "Eleitores têm até esta quinta-feira para justificar ausência no primeiro turno - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRG9zRGh6dndRbjdPWGNzbnBrR1JlRE5iajdiUGpPVU9xTGVEc3lhU1p0SkJiYkpsRHNSN1VjT0dfVlE3eHcxem1yU0pySXVSODktdkxUT1M5ajdXYWVWODlSbEREczlIVmdMZXJxMldzZ0F4RnpITXl3dlBhWFE3TWtBX2l3ZFlLM2R2bDQ4T1ZyamF1RFYybXZ4LVFzZGgtNEF3MFk2aWdFcXBUWXBiSkVDVE80RnZ1TkJPY0UzT3ppcWpvUll0ZjR30gHPAUFVX3lxTE95U01FZUJZY1pnWHZDQjA3ekF2VXI1cEIwR2gyd0kzamRwaW9ISXcwVGxYRFZOeDZ4NlhLamZBYXE3Qm1QbWx4TFNWUG5zbk9JRUtDbGNpY2RkQlh1RlI1STRXV2dyYmx3YlJ1MHRmQzRDR1M1RnI2bFh2ajkxMHc2aTN4TGpwUkJPUE1NZ0o1OEN4VmJqWHJXRnAtNXQ3MzUyT25mcThjTl9YMWdib1c3N3ZFQ0I0MEdhekN4dmhub2h2QnJkTDBzS0F2SUhQWQ?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-11-30T22:06:46+00:00",
+      "score": 65.49,
+      "corroborating_sources": [
+        "Estadão"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "91edd226fa07159e",
+      "title": "Lula lamenta morte de Eunício Oliveira: \"Papel relevante na política\" - Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT2hhSko1S3p2YUFLT1Z0SEhZdkZydjVrMlFYMEtDbGFqcFFkMHpId2ZIWGdoRWRtV1h5MFk4ZHlEZkFOazFBcTlqenFnQ0F5eVFEWVQ5NjFEeGxCVGxobUNHWERILW9rOVU4U3g1RnZPTjkzbTY4VTBrSWxxOHBCaHlXMXJWVHZuY041RmdFZUhGblk?oc=5",
+      "source": "Metrópoles",
+      "published_at": "2026-11-30T13:02:00+00:00",
+      "score": 64.57,
+      "corroborating_sources": [
+        "Metrópoles"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "17b8ffbfbd187e63",
+      "title": "Morre Eunício Oliveira, deputado federal e ex-presidente do Senado - Revista Fórum",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BMG1sb3gyZlBkekRCWE1wQ3ludUpsbkR4MEVYcHlWWGdqS1JqaHkwQmVZaW5XbS1LT2txb3pJNS1IT0lhSDgtdDBCRVRuazE1ZElxWG5CM1FQcDVOOWs0dTFwUVppY3Fianc4Rw?oc=5",
+      "source": "Revista Fórum",
+      "published_at": "2026-11-30T01:07:30+00:00",
+      "score": 63.81,
+      "corroborating_sources": [
+        "Revista Fórum"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "3f929113eb09cd6e",
+      "title": "Líder do PT leva a Trabuco propostas sobre políticas fiscal e monetária - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTnM3Q1ljZlVCODQ1dXZ1ODhncWVMRVI2Q09PVGc2RjFyZzhCRnR4RHB5V09MRWoxeG9KaXJ2b3dwOF9Ockw2S1FJendmMm9mZGtiVHJIMklBNlVULVEyWE9hdFo5ZnQteER1SkJiOFBiZ3lORzZ6c0RpenM5N0dpZkx4WEZzTWt1dE1FdEJMZ2FSQzcxcmFrclNfN2NyM0VWaUk1VEpfM3VCU196TC1jWENWRlFlMVU?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-11-30T19:46:21+00:00",
+      "score": 62.97,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "84c0586e5f9b8e83",
+      "title": "Fin del Gobierno de Pedro Sánchez en España acelerará recuperación de la democracia en Latinoamérica - Diario Las Américas",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNFUyS1RoazQzMFQ5U1k1VWhJQ1g1UDJGOW93RkhFcHB4cWVobGxMUWhEUC1SOURPZWpWbjNHdkZCVlJaNUpQN0VIRUo2WDRrdmNqRGFjQjc2SXgyMno3WHQtTHJjV3R1OTd6MGVyM09NY1FQcHd5bmtQVlA2ZUpNTlp1amlNRnJUM0JMQ3hJbGxUTkFLeXZ2WlJXTnhuSWpLa2hkSm9WcWNDakM4X19nSnlzdGVPaE1kT1Z1TVh2cDRRRExRamxVQVdibExTVnptcTI3R2RR0gHbAUFVX3lxTE9QQ1pQLUEzUVNTVF9GY2ZvV1habGhzdldKQzNHb0lyUGh1NFBjNmMwMUhtWXlzT3VyX01Sa1pCTWZlTWxsVUgtWDZIcDJZcERwUV82Tk1JWXNwdFJhaTRvckRVNEQ3eGh1eHJtLWRWamJsYTlpdUc5eFpycXZFVWdEYWFuOXBRN3dNUVNHYzJYdUNEZTBNMlV0ajJKa1VVTXdWOXlpRXUwNFRIZDBZUVFaclBTQnNvTDBVLVZna0ZqY2lOMTRhbEI0VzdGTG1FV1RnVFVwaWFIV0g0Yw?oc=5",
+      "source": "Diario Las Américas",
+      "published_at": "2026-11-30T14:05:00+00:00",
+      "score": 62.49,
+      "corroborating_sources": [
+        "Diario Las Américas"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "51adf2d3049f6410",
+      "title": "O presidente do PL, Valdemar Costa Neto, afirmou à Folha neste domingo (29) que a sigla não está negociando com o governo Lula (PT) para ter ministérios neste próximo mandato, e que a única demanda que levará ao petista será a de anistiar os presos p - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EUzNRV0c5MGZTVlF1bXJUQTNDckI0eW95TzBWRmh4dXliY1RFejVtanN0cUxCUU1zVU1tWHgtZFNQSG5sQk9Vc2RTa3VIVFhoMWc?oc=5",
+      "source": "Instagram",
+      "published_at": "2026-11-29T21:00:21+00:00",
+      "score": 61.4,
+      "corroborating_sources": [
+        "Instagram"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "2a9a29fa8861d8f3",
+      "title": "Quirno, en el centro de las críticas de la oposición por la crisis con Brasil y el revés diplomático por Malvinas - Perfil",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTzdBZENFdGpwZHJyUXpCZGxIcVZwWUFzZTBheXJ2cXNKUUR0a1FRdUxyNlRXTWh4S3VPVkdiekZtMWFaaWhGaXNPbnloOGNVVUF6UU9QaUJ0dDNzQkJZa1FaVy1JVXZOS1RNRm9sSko2RFVYLWE5NU14bEFRczZQLVB6X205RE5UaE9WbEJGYnp1S2pjeS10bTg1bGxNNk1vbUVIem11aEpQMF80VVppVnVHenBpZnlZN3ZLZmdBM2Z5Nm1zSnZKTHNici1idURJMWFraW54eW1WRmV3RHpySXBZVmktV28xRHBRTkZn?oc=5",
+      "source": "Perfil",
+      "published_at": "2026-11-30T20:30:57+00:00",
+      "score": 60.75,
+      "corroborating_sources": [
+        "Perfil"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "cf39bbced04b1484",
+      "title": "Hans Morgenthau and the Power and Perils of Realism - Council on Foreign Relations",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSW12b0ZBUklnS2ZZM1FYNzByMG5QbGwzZHViZUk1QmxGUXpiOWlzM1VjbVAxUHl6SXRwZ191Tko1TGNoMUVvdmtPZWRJQXVzdnRKZ0N3ZkxfQmtpcVkycld3OURLdXlKV05PajhIWXpFYVBva0NaSWdUUjBIb0ZzaFoycWhSLVk?oc=5",
+      "source": "Council on Foreign Relations",
+      "published_at": "2026-11-30T20:04:30+00:00",
+      "score": 60.29,
+      "corroborating_sources": [
+        "Council on Foreign Relations"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "4f533402b2d68b9c",
+      "title": "Vitória da direita em Espanha: o que muda na política externa e na guerra da Ucrânia? - Expresso",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN3haVV9rWTJOS1dHeXlPRDBVbW42NE9NOGlDWHlJZzFzb1h4VE5vS1h4bFFEcUdDNWlYaU5UOThvMmFQTGZBaG9BOC04WUdJRlpnNFBYeWlPLWZTR0wxdktYcEktN2kxNUZKYnN4YWdFR2dWZGlNN0hFOVF3TWNkZFJPdWZyWnB3U2F1RG1ieXVoNGNEUTFIb2dxSlM0alNxNjIyamhSUFFrZlRhcHA0cURrb1RoSDJnQ2ZQSzluc2xLU0taRTRTOElhU0FWZWc4cWNCbHFwdXQtQmhXZ2c?oc=5",
+      "source": "Expresso",
+      "published_at": "2026-11-29T22:35:11+00:00",
+      "score": 59.29,
+      "corroborating_sources": [
+        "Expresso"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "23602e0b0f9ecac0",
+      "title": "Janja é nomeada coordenadora da posse de Lula em comissão com outras 13 pessoas - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZHBnQXN3dUdMRDdKSjNTUXdfTVJKYzl3MzN2VGpkS0UzS3NRbjF2Z0hEV1VMc3dGajF2cU8zRnpoRkp5eVFHREtnVl9NRVR6aU1kOGFGd3BMZTI5QndjdW1EejhCZU5zdHNJVk5icEI5XzV3TFdpajRON05iSFVTMXczbHpzNWRELWktTkpmVmlSQkpPWWh4STI0YlJQSWpYNTZtUEQzX0VuOUxRdEhydDhxREFfWnVXd2ZCelgtcEhVY3JZaGtPXw?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-11-30T15:43:00+00:00",
+      "score": 58.98,
+      "corroborating_sources": [
+        "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "8ab60f9c4da2d7f3",
+      "title": "Partidos registram maior entrada de filiados em 12 anos, mas só 3 de cada 10 integrantes são mulheres - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZjE0Y3lyaUFqUTNOUGZzN0hYQy1ULTdKT1V3dFJpUE94WWRZOFh3a0x5YXFxZW5rdUNQaUp3MTJmcUt6UU1teE9lUUUzWnkyMjA0MlAzRDlka2VibHM5cU4tTGxIdDdHZWJhLVZWcmhuOEd0UXhLaFBjNldyOXRaU1NEVlY0RlJjTFE3Wk5Bb2hrX1pOWDRRQ1RNUk5FX3NuYVhmYkRYRklEOWhSOEx5aHZxcHVwMTlVM1JpZVFGZVF2Z1dfU1JsTV9xeGpOQQ?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-11-30T15:30:00+00:00",
+      "score": 58.77,
+      "corroborating_sources": [
+        "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "d69fcec53710592a",
+      "title": "Kristersson re-elected for a second term in Sweden - Eunews",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQVpBNDBFMElGVi1nQVp6U0lMckFldzd2Ty1yUmUtemJNbVBCX1EwUUxBcTlsTXF5WFdaTG1SWGp0NFhmXzV3WlpqUUxuSkF4WkZ0Y3FfazhzVl9JazJWdFktOTd1c1Z4cVFoMTB1TGR4WU1vcnY3QzRIalJNaHZ4RFRWNWx5OHUtWF9LUDlKVGU?oc=5",
+      "source": "Eunews",
+      "published_at": "2026-11-30T17:53:55+00:00",
+      "score": 58.07,
+      "corroborating_sources": [
+        "Eunews"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "0ffba53ce0676c7e",
+      "title": "¿Qué impacto tendrá a nivel internacional la victoria del PP y Vox el 29-N?: claves del giro de España en política exterior - EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPc2R6TlNUaTl5OFowa1NlQkg2QTVKa2dSTENmUm1KRlhiMlJpTl9pT0N2UUkyV1poRkpoYzhjbE1wWmoxYWlRRVZ0YXhraC1qVzRULWNqdE15Y3NIUndkWm1ZNktMRnRXTHVwRlJZV2JMQVFEYUlsUU9KLXdaOS1Td1JZNFZpeE1VWFFhS3hkb2hLbHdsWXpfWUh0eFI3OXJrS2xwUER0cE02UFhOMVE2THNiTGdyejBHeXBZZ1BVOVUzaUNWdGUzZi1OdUtpSkMzRGJLNXhUTHgxYXFLTmI3WGlkcmo3WUI3QUR0SHpMaEJjcXl6bjJRSW5OZ2Y1ZzdkWVBkcFEtS3RWcHBkaHg1UdIBpAJBVV95cUxPMDdfTFFOTVd3bzFhejVwUDQ0cHZaWFdYc1NzMV9yaGhBWXMtamNtRElocVk1cnpUMGJXeTBGWHJicEJLSUZSY3I4eFNsMVNGcGk0RXBjYmVVXzZNVHoxN2ZobHl1UkFxeXVISnMyelVDWTRyYmNPZUtUd2k0eHJPTFloZ2ZpcTk4X19MQmpzNXp5Qkk0NGx0T1d1U0VFNUNZR0U0RGxiRV9tOWYtTmVrS1Jzb1B3VHotYUk5Y0p6TDdRcDZsNWI3SlAtWFNRQUJvbFRpVWhpLURqMU9YaVhLT1lwTHExZk02c2lGVVV2MUY1TWZUSmphR1VSazhfNGtkLVJYMW5qQkhnTEhEU1QyZ3NlYWV6Z0xjdmpWYkVobHgwSjRw?oc=5",
+      "source": "EL PAÍS",
+      "published_at": "2026-11-30T08:31:05+00:00",
+      "score": 57.9,
+      "corroborating_sources": [
+        "EL PAÍS"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "0998bf7efca69cca",
+      "title": "De Trump a Le Pen: la ultraderecha internacional felicita a España por su deriva política - Diario Público",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZXpEb3BxLUtMSU8zM3RDU19tZ2VOVXl0bmR4NHN1U3VzRncxRVpkdEZrSUVtTU1ZVFI0Z1VqTmRZVEpPMTZ6WGM3YWlOUEtrcE5Mdy11X2hPUWdET1RVVFRLdE5QM2Y5eFZRZXEtWklLOVpGYzBxZmQ1amt1OEkzblczdnU5ZG1BXzhabzBsNTdaZGJPWGl5SlZoczdYcHd4dFUyQV9SRjU4aGFo0gGyAUFVX3lxTE50Ql9INEo4OEswS0psNVJVV19MRHhtaTQwTmlXdEpWSDZDRXdybU1ab3VQOXdfamFWWm0zSnVaU1JCOXdrZHM0V3JMQmxrODBGVGFLWlFUSlhBMVcwTlZPc0dKWTVZTGF0MTdxY0dxb29tYTJ4dG1VTmNGRVl4dzFURGtTT0VwU0picmZRWGRZMTRtRExGOTJkd2l6cnBFOF9BZWZ0YUFSOHhpUzVsanNZdnc?oc=5",
+      "source": "Diario Público",
+      "published_at": "2026-11-30T08:11:47+00:00",
+      "score": 57.66,
+      "corroborating_sources": [
+        "Diario Público"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "47ff7795e992afe0",
+      "title": "Fernando Espí sentencia desde Boston: \"A Pedro Sánchez no le gana nadie al más sexy\" - Cadena SER",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcW5RUU9seUxlVS01SzR0UDBibThvQ2R5ME9VVTV5VkxMUmZ6Z3ZPbEdpSUdISVI4VHFNVDM4bE1uUWprNk1OQUUxQ3Z2ek9PalhDbnBGQWpkdnhTUmdkWVJCMXVyREhSNTFxb0o3YlBGNXZ4QVA4Y3VCTHdieHJYR2F6WW9sektJdzVRVnJ2d21NaFJ1VkluMDAzU21FY05kN3Z2YXl3dzZNMFZFU09fQ2NLTU5fYmMwYjFkN0dVdDhmRzFMQUVLclA3YkhzR2xz0gHkAUFVX3lxTFBYMC1BNkxRZmh2ekg2SkJjQnU4bUZQQ1dkeVlhNjZUbkhVejRxaTVPMTBPSW5uRWUyeVI1Vnc0ZUdFWVk1SjVtR3hmQ2ZRZmJKRzFkbE5WQmZDaWhXQzYyVU5EZmIxaFBpQmVMWUFkYUphZmh1UEZtLW81Nk12VXlzaDlGWUprSWNkNWE0S2x2a2ZhbzFnYjFKRzdzb3VFN21oYWpsVWxOejNaMk44WVRBeUFSTldBTFJtNWNYcmdmR053VUJKcmM1UExJdXltd3YyRXY0OS1raEdaazNQbzF3WnZlcQ?oc=5",
+      "source": "Cadena SER",
+      "published_at": "2026-11-30T16:53:58+00:00",
+      "score": 57.09,
+      "corroborating_sources": [
+        "Cadena SER"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "afebe6184eafa706",
+      "title": "Burnham calls for global action on AI to avoid ‘significant harm’ - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdFVhSExDVm12MzBPOGFmZ1JXV05PX2gtX2s5TlR1Qk00Z3owZEVHV244WUh1M1VxOXBtczNxaW9BNmMzZmZhQnNIbHpmS05EeTZiSVdMcnBTMlhGR3B4R2hvTnpxMV9vTU9ScEo1YVFlMjNiV2ZRcVpiTU5KZElQT2NnR3VheHl2ZXBBV2NYeHRLQlZoUWNFTWZSQ0w1Zzliejlj?oc=5",
+      "source": "The Guardian",
+      "published_at": "2026-11-30T16:26:00+00:00",
+      "score": 56.65,
+      "corroborating_sources": [
+        "The Guardian"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "283cf24f21866fe0",
+      "title": "El vuelco español y los equilibrios europeos - Política Exterior",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS1Vvc3c4MXR5Y2U4MU0wQjFwdkVZeXNTZGY0Y3YwVlRtZUVMdXBBQVV1SVpyWDFYeG94SEpJTG84cmlHX2VBamQzWHh6cS1mYjJVbG53Zmxra3Y4cVppQ1RxVzJjTEdtbVFHVGE4WnRqeWc4T1gwVEs1Yy1zTGdyeTJ5NnZ6MTBWYlE?oc=5",
+      "source": "Política Exterior",
+      "published_at": "2026-11-30T06:42:49+00:00",
+      "score": 56.56,
+      "corroborating_sources": [
+        "Política Exterior"
       ],
       "signals": {
         "source_count": 1,
@@ -56,7 +431,7 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2NYMElkZnpibDhZdFM5X2g3ZDZqUW4ydDFHN1h2V0Z6Y2I3eWs1VVJpVWpuMDJUU0c2dl9zdHZINlZjLXdBaTVJMDUwNHV6SDRUanhNRkFlUV8teU5UN0ZPeExPcDlOSUlhZm5NejNaOGR4YzVpam5tWFhXU05uWExnZw?oc=5",
       "source": "El Orden Mundial",
       "published_at": "2026-11-30T06:09:31+00:00",
-      "score": 72.56,
+      "score": 56.16,
       "corroborating_sources": [
         "El Orden Mundial"
       ],
@@ -66,389 +441,14 @@
       }
     },
     {
-      "id": "283cf24f21866fe0",
-      "title": "El vuelco español y los equilibrios europeos - Política Exterior",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS1Vvc3c4MXR5Y2U4MU0wQjFwdkVZeXNTZGY0Y3YwVlRtZUVMdXBBQVV1SVpyWDFYeG94SEpJTG84cmlHX2VBamQzWHh6cS1mYjJVbG53Zmxra3Y4cVppQ1RxVzJjTEdtbVFHVGE4WnRqeWc4T1gwVEs1Yy1zTGdyeTJ5NnZ6MTBWYlE?oc=5",
-      "source": "Política Exterior",
-      "published_at": "2026-11-30T05:41:44+00:00",
-      "score": 72.03,
+      "id": "64b51e07caf9e9aa",
+      "title": "Javier Villamor proyecta fórmula Feijóo-Abascal y alerta sobre el \"inmovilismo\" de Rajoy - Globovisión",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSFpJQVJUUU9VTUZXa2Y0bGlUaUU5TTFkME4yRHpxNHZEdlFSZFVVandxX0FnTjM3WlVmR2lsQ25tSlhyelBYRDJiWGV6dS12SUVDcGFmLS1sSUxmbTRHMVh5bTZILUdkWGZoNk9zak5JQkdySHZDU3dNZE1IdUpHQURXaUFGUDVPT1VvZDRNTmdUQ2JQMWQ1S2VOZVFWM2FlOVpadXplUjFOYnR4WGFOUW1kZi1Zck9wRW1EX0hzSVl5VEpyNHpaeWZuZkhVdw?oc=5",
+      "source": "Globovisión",
+      "published_at": "2026-11-30T14:31:12+00:00",
+      "score": 54.88,
       "corroborating_sources": [
-        "Política Exterior"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "0417d27788716e97",
-      "title": "Spanish election may give far right power for first time since dictatorship - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb0RTWEFqT182M0lteEJZWkh5dU0zV3lWc0VpbHR4NGQ5Z1llYkY0MlZoVTFvUUFZVWpUWVVIbXFhUE9veE9sUWhxRG1kN3NaamFGRUxac2h2OUxRWmpTNUkzdnZqc25aMWRndjM0Tm9MY2EzMGtSWEtxMGlxN3pLWjM4Qk5iaTlDVnlfUmRXOEJuV0ZuVzZTNTBhdUFtWmtncElIdHRFNTFWb3h5dGV0eHpn?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "published_at": "2026-11-30T04:06:49+00:00",
-      "score": 70.24,
-      "corroborating_sources": [
-        "ABC News & Headlines – Australian Broadcasting Corporation"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "731d3e06e6583ce5",
-      "title": "Spain election: Right-wing bloc secures parliamentary majority as Sánchez concedes defeat - Plataforma Media",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc1lyV3kzNEZSSXllZ09ZNlJwYndtbzhFUnphX2RHVWxXMXVQeXNOMmhtQU16OEs0ejBOd0g5R2c0UmhraWJ3NUdISUptU1FTSkFCNG5uajhlNGpvTjFTS1ZlQ2RjR0o3dDU1ZnZ3SzZzSkd6UjY2X2d5RW12OGg5MEp1Z1RNTFpVSm1jWnE2U1JJV0lZYXZXbnZLWVBGR1p6UTJadkRUSlJZVWRVajFfVE81WGtfcE1KLXUzalZlazVmb1E2Zk9yVzNEYlRsLWpN?oc=5",
-      "source": "Plataforma Media",
-      "published_at": "2026-11-30T02:17:02+00:00",
-      "score": 68.27,
-      "corroborating_sources": [
-        "Plataforma Media"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "b87e1ede57c24d10",
-      "title": "política internacional archivos - Parlamentario",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KWjQ2eU9JOEIxcGJJaXREYXdTRkZmN0lUbGh5TTM5UXpjaFdNWlVlRzd5UVUxX0Z0enVPaHBmVTIxS0Y2TkdoWVJWYmVENDVmcm5KcTVMbDVqWmpPT1ZfaFI2MFdzNXl4?oc=5",
-      "source": "Parlamentario",
-      "published_at": "2026-11-30T00:54:30+00:00",
-      "score": 66.85,
-      "corroborating_sources": [
-        "Parlamentario"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "baf1a5d82560f7ab",
-      "title": "Israel se suma a las felicitaciones a Feijóo y Abascal por las elecciones y confía en \"restaurar las relaciones\" con España - LaSexta",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMEJoMFRpMUdJZjVkNWRFLUFHVkdjWEJDVlN5YXdpZlAwLThyT25FMXpJNkowV2pZNWpIcWdjV19uOTRFUHFhNW5FYmtrWlBNZ3JQclFXUUZ5QXBXT1dXM3Qwa2NFNDZpM3JpSFdUWUhkTTNNc1RraW9WcEFDOHNZUGhQYTVJMUlyaU1SODVwNzA3dzV0T2llY1NMTjlQRS1IOTRRVl9ZeG1FUHMteGcwWXNZS0U4YjhzdUpjSHVRNnkzMG5DaW5maWIzUG00SGNwNlp0dHQ0R3FCc3NXb001bjZJWjZGS0JpUVBRRGswWUlYdkRrQWFRS3NTZlpxeENFd2fSAYICQVVfeXFMUGg4bEdwVjB2ei03RTNia3dPXzltLTQxc1cwQUMwYnNBNDFsRTlqZVBvcm1MQVA4U2x2WW9KYXpYci1wS210SC1ESkdxa29XUmppZHVicExhQk5RY0JiWGN0el95N1RuOExQakdXUG10ZGY5NzRDN0VPc3pqdmJkNDRwSHVTUGpUTzRsNEt5d09CZWJib2VkMnRiTEg2b3l6eVNZNDlzLTM5TGNGSXJ4VG9mbWdJR2JtdkRtTGlOV1VocVk5OFRWYU1xSG9QbzdwZnJhclZOTkh4R2o4MjBldndaNUJFajF5aHZOX05UV0FIWmtRWHc0LXlTczZOTFhfVjFR?oc=5",
-      "source": "LaSexta",
-      "published_at": "2026-11-30T06:31:21+00:00",
-      "score": 64.99,
-      "corroborating_sources": [
-        "LaSexta"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "2ff54d6845774547",
-      "title": "Multipolaridad sin Europa - Rebelion",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwX0VqX3J0bHpwNklYUHFMVW5CbmZ4dEhhdEV1a2pqT1NjVHhneEJBaW1yUDc3M0l0LS1VekJ2NVJHMTJUSG1oc1UtbWhKUFJDTUdJemlyVTd3S3M?oc=5",
-      "source": "Rebelion",
-      "published_at": "2026-11-30T05:30:40+00:00",
-      "score": 63.81,
-      "corroborating_sources": [
-        "Rebelion"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "9e040c9d2ffa77da",
-      "title": "Pedido de desculpas por perseguição a jornalista morto no Ceará chega à família após 77 anos - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTgtNEVOazhkQzdjbURfem9IR21IdE16cy1UQXNaYTRQUzVEVkVHWXBqV2dFSXhoXzRaZ2dHbU1lMlBxRUNBaEhIdEVDeHh1QVRLcXo2bmx6WDl4M1hIQUliOXNYbklOVnRwLUU4b3FONmhBMGNhN0dPVDdnRjNYcERUMWkyZkh2RTZXUmhRLWstck4xdDVFZFZzdVd0RGk1Y05QNzljcE03NkNpdjc1dkFOZXg0bC1ZMFNEWEZPSnk3SlF1aHVpV1Rvd2tDVXphaHhrV190NkNPQQ?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-11-30T02:00:00+00:00",
-      "score": 62.97,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "ab22fa36d1259221",
-      "title": "Cómo lee el tablero mundial el giro hacia la derecha en España - MUNDIARIO",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaTlENWJ5dlFYcDR1MXAzT1cyWDI0U1JRelVCZWg1aTVleE9vVHVUVlVvVUtlUXBjSXNqZEYzOUdRQnlCV2I4d1MxS0E4bGZLNl9UMllLWk5Fb3E4a2plNE1kTmxma25XdEJmdFFCLUc1THdFTGxWLW4zcVk0N0J3d3lCLTFHUzVzdFV1QXBJMl80UWhRaV9pTlJ6NjhObmVZY3M0QVJ0RmVWc3dCSEhWNk1JRDZWaXpSUTBuMGpnYWpSb2lDZmpEdXI1ZEluX19jQ2fSAdcBQVVfeXFMTktyTENhSFFORVJzeTNmU0pRVm9rXzlKRWdGYTR4b2E3X25Ld0Q3SUM5VkZJY0dEN0xMMU84UDRqM0dUZ1RYYWN6OWZ4X1JyM2JxQ241Y19MaGZ1SkhrSW5rUUpfQkdFMUVtbl8wLTAxUy1Ka3pub1JaTnJ1MDRiV01xdTN4ZmFBSzZJTXBFczJRV01VWk9XUktBY2U2cGxfV1hQMlZKSlBFWVVnR2pzTUdLd1BzQnExNkV5UmxpY1Q5OExkbjZ1WGh0RnoxYVlWNFFUNEwtR1k?oc=5",
-      "source": "MUNDIARIO",
-      "published_at": "2026-11-30T04:01:44+00:00",
-      "score": 62.15,
-      "corroborating_sources": [
-        "MUNDIARIO"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "8b9df637b7598b65",
-      "title": "Israeli 'unity government' doubtful after Netanyahu and Eisenkot meet - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcjFvc2x5YWMwZmVMTXBzSHZ1SkJ1ZFRBUHNPbzloX0JXTlk2MnZDQld0bV9SYk9Oek9jc3ptVmI0Vjgtc3diOFk4WlhheV9yVHZwZXE1cTlzakVyR04wcXRYR2hGUDdHMlRSRlo3YVhpQ0RaX1BscnVKUXk5RzROSWwtaTNaUjB0Y2c?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "published_at": "2026-11-29T19:14:58+00:00",
-      "score": 61.56,
-      "corroborating_sources": [
-        "ABC News & Headlines – Australian Broadcasting Corporation"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "2d62be0ce56fc3b9",
-      "title": "FCC autoriza SpaceX a lançar 1 milhão de satélites como data centers em órbita - soubrasilia.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjdhMW5vNEE2MS01RndEeFBTNkNvVGlTTEN3bGNwOUZGWi01YXh0YzBCTWZId3E5cHZ0dUZLUGNIWlRpYVc4OTRXWVYzVi05Snp6Y3hWSkdhcnFXeFc2cVdKQTVvREJRV2U5SlRJWG5qYms0SDhlNE1HdG9CMGljb0FhaVMzYmNuNXFZ?oc=5",
-      "source": "soubrasilia.com",
-      "published_at": "2026-11-29T23:35:55+00:00",
-      "score": 60.55,
-      "corroborating_sources": [
-        "soubrasilia.com"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "b0004e98eaba6012",
-      "title": "One Nation's Barnaby Joyce: The world of binary political choice is over - Politico",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzZ0RWxEMDUxU3g0bEdFTC1vRTUtZVg2Q2FIckJ1TjJpWnNSSmhNajJHRGRlNWs5MjR0T0ItWUJuX0dGLTdYdXhZMFdndzV1MzY4Mmt0aGJ6d0o4S3l5VHNtbjBVaUVlNkV4V01xT0MzQWo0TUtIcWdGX3ZKRFp4OGxBS3Z4V2lxWGtHTVZHOUxyeWFQSWN0NWxyanN0TzBTY0ZfVVRnczhUOUtGcjdtSU1pSjRJY0JMQnVjdloyakNkR1E?oc=5",
-      "source": "Politico",
-      "published_at": "2026-11-29T16:00:00+00:00",
-      "score": 58.88,
-      "corroborating_sources": [
-        "Politico"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "7fa41b767b65a425",
-      "title": "Mayans cuestionó a Quirno tras el fallo del Tribunal del Mar: “No entiende nada de la política internacional” - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaWlaSUNiUnBFTUJJQWJ0eWhLakYxeVZFS1NFMzdLMEJhRjFZbnRqNW10ZHpUZGRJc1plaG5hLWhMUGZhY1ZsbGJ2dFFHU2dBZHlVOFpNLVQxd2JMMXFfWGYyR0hYY0RjSENhTGRQcVh0ZTRvOWFZZXluaHhCSnRpTXlEM3pEdGFfZGlOclg2YlRmOWR6ejhQV1d2eWxaRXB6T0YyOERXb1RaTHVzT3N4ZWpXaF9pYlZmRmZBbXp2TmNyNWM1TXV4Y3pVc3JBQ2hrWmNoOU5CUldBWHhrSnRuN3ZKanU1UdIBgAJBVV95cUxNbzIwVWJWOGZaNTZxTTRDUEVVam1sZ1EwSFJSeWZQQ0c5aE9KYldPeFRiQ205M0loNFROcVotUTlBaTlNTTZWV2ZoOHVjVE1Rd3BObjcxUWZyNHBFUG1ocVpEamU0NEZaX3N5UjVYZFl6emFOR1Z1TkdZTDduR1M5UXhqdU1naEI2NGMyb1haNzZLZms1YW1NaWpIbHBIbG0zNWlSQTg3Sm5IODhMVWI4bTBjc3BmeGFhazFod2dIUkc1Ymc2V2ZFNmtDb0hfX2VJTWRBUFQ2eDdnbTN3TGpYMDA3dzVldVBWN2FqQUhNT2dneFBDZHdNa3lZOVJnUmNm?oc=5",
-      "source": "Infobae",
-      "published_at": "2026-11-29T15:37:00+00:00",
-      "score": 58.58,
-      "corroborating_sources": [
-        "Infobae"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "63a54c1475b55a88",
-      "title": "Donald Trump celebró la derrota de Pedro Sánchez en las elecciones de España: “Qué buena noticia” - Nexofin",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMGlNUXJrSFpwWFFtVU5sNThlNzktelVSMzBGSFVzTG51amV1V3hRd1BPMU1QS1FsOHE1QVJxaWIwTjFoS3ZRVlAtb09VdjRfcmk2Z1hqMHN6Y3dyXy1yR3pNOVcxYjliaXdQT3F5SUVqNFVkOHZZSV9FTXJKSTJtV25meUNpT1N2bGkxUDhTTnF6aTNyVGZHUWVxZVNtSGpBZ3E0MlpkTTJGQWJ0WjQzZTBSLXFTMks4WERzN3lwbFlSSWVlTEdMb1NIbkFxWWxCbnfSAZICQVVfeXFMTjE2THJpdWlLQnBFQzRBbnpwWHFlQXNBSFdlR0xYVzlGV1FHXzRQc2R4b2pjem1PdUJndDdaS3JtYUtCVG5objR3eHdHR0piZzFzVHd4T1YxSml3VmtvQ3g1T2pLUnB6dF9kaWJUT0pvNktsdWxGZURmZDZkcXZ1NzkyRWtXUjVfSm5rY1BCQ3dvd1hyUzhBODVGNWhKMUZ5S3RvUkwtWU15bVRtcGFJbVR3aUFJXzU4NHdOcFd0R2QtUTFZaFhyQ0tiQVpFTDFDb25JZ0x5aDVhTDFNOC1ZbnlNYm5ELUNKV09Vamo2QW02RzNsQjF1T0dSWEhBSFYyMGUwNjFHMHZzUzNidnNvM2JhUQ?oc=5",
-      "source": "Nexofin",
-      "published_at": "2026-11-30T00:17:35+00:00",
-      "score": 58.24,
-      "corroborating_sources": [
-        "Nexofin"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "95dd008e78055be5",
-      "title": "España da un giro a la derecha en las últimas elecciones generales - La Patria Bolivia",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1ZxejNZRnVWa2g1bGZLb3U3eGRoX19ZOGQzbmhnRk9PeHRSSEg4by1LMVB3cUdGcGhmZF9WM0pVNk1aOUJiRG5YUEFTalZMVXRMaF85a0llS3dPTjl4b0NOOVhaYmR0c0tTRFpXVGlBN091MHlMbjVVbmZ1WmhEaVVualJmQ3ZXQTdlcTlWUkcwVWM?oc=5",
-      "source": "La Patria Bolivia",
-      "published_at": "2026-11-29T23:42:44+00:00",
-      "score": 57.66,
-      "corroborating_sources": [
-        "La Patria Bolivia"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "b6fdba8508f34e9d",
-      "title": "¿Embajadores del Estado o apoderados del presidente? ¿Cuál es la naturaleza y finalidad de un embajador? - Visión 360",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc1YwM1BqQ3BOOW5UTEJXVWdycWx3SldxZ19YRVUzcVZ3ZWtVNkw1QklkaFU5VVpQdVdSRjJ6Y2xwaXZYNjZtaURJMV9BTkZKTnVTVWVITC1iOVlMdDZXc2NiS1R3Wi1tYy10N2w0NkFsSFE0YzFfVEpnUk91THdjc3pLOTdiVWphOFFfUkoyS1VFdDU5LVl4NVZ4Xy1ZcVBXWm4yNHdnTUF1UlhoSzdmTy12cTF5UnZHQWs5WWRpVFJwVUFzbm5taC0td1NQX0dBamlOWkVRSkpRaEpLaVdPaFRPek9qd9IB6wFBVV95cUxNQnR3VjBnRHZ6azNNd3J4Wlp1aWExYU16Ukh4OUJWZUlEb3RjMzJRd054VlRuSDBXVWQ0S1ZMaWc0aEhxRU5TQlpKTzBqSl9RUnhHcjZYNW5ESHFZZGY1SnBnbjZiMGtieVNCTWNKam0yUThzX2tNcEd4anZoOHVvXzhtU3hOcS0xRmd3cnhxVkVaWV9qeGtnY2ljUUI3TjdfOGdWVXZIZVNnUTN5dnZrMXdZLTlvV25Cb1BoNjA5ZkhlajJOVWR0SzJ2R1A3TEhWR1AxemMzLWZNWGo0U0R0Zm9TOW94ZGY3OEc4?oc=5",
-      "source": "Visión 360",
-      "published_at": "2026-11-29T11:35:37+00:00",
-      "score": 55.61,
-      "corroborating_sources": [
-        "Visión 360"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "fd0a2cd5cd713297",
-      "title": "Opinião - Felipe Nunes: Brasil não mudou de lado entre os dois turnos da eleição; mudou de eleitorado - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONE94YVJJTFJ0aFVHRGZmQ3RIeVRsUS1IdE5NUFktVS1FMzExOHpTeVRQUU9lU19FdC1YWVVVWWJiZEc5TVRSZXdOVThjMldYeV9WZVhMZXhvUm1LcGYwUkJiZjVZcFU2TV9vUTREbDJnLWNOekVDWS1BVWNja0x6Si1RZ1otMEJqWWtiU2pnUm0xRUVBTmRNNDNRVzlqN3lGVDdaaTdPZkZxdlF3OV9HemtUek9RRnVZLVI4NW9JYzh0VENy?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-11-29T02:00:00+00:00",
-      "score": 52.73,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "8371ef411c2dc054",
-      "title": "A política externa do governo Lula 4.0 - Extra Classe",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaHdjQWJZUGZsSUN4andDX1l3VjZOLUZCUG9KVzhOdkZmaGZ4VWdKR01QRndJUDM3ZjJ2RzNRcWFFb0JibE9MVzAtNDFQdnV4a3dnZzlSYy1RUDZHQ3dYSExaUjg1d1ZhT2oxRWVvazdpQlNubHUwRll2M2NzaGxMMklTNV9fQUVCZXpWOExjdw?oc=5",
-      "source": "Extra Classe",
-      "published_at": "2026-11-28T13:01:26+00:00",
-      "score": 51.9,
-      "corroborating_sources": [
-        "Extra Classe"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "67b0f0cfbedea15d",
-      "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez - The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT2tRV09VbUppN1dRNG1FN0xyb1ZqMWppcUZfaFFpVUY3QzZ2MmJJNDNVVXViZ3hYLU45bW80YkgtVnY5ZHQ0SU9mTVRSTkFKZ1FMbk1Lbm9VYjdoSmRCbGhKckFDQkVURzVmVUwyckVIbzNpOVJsXzg2cXJsbmFkMmxnOS1ZSWp3SEZrMVpmSzA4MExUR0FJZGU5c0hudjMzZzhnWmdyX1pyR3VIMVJya0JTVnI4TFlBMFZ4WUVNazFNQkt3SEJBMjln?oc=5",
-      "source": "The Seattle Times",
-      "published_at": "2026-11-29T05:00:21+00:00",
-      "score": 51.4,
-      "corroborating_sources": [
-        "The Seattle Times"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "06d7873fc2475d76",
-      "title": "🚨EN VIVO: sigue minuto a minuto nuestra cobertura de las elecciones en España👉 https://bbc.in/4zRrBHB - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTEdIMXZ0d0JiNE9BSXJ1WjhqX2FMNVBDMm1meVlwakh2aF91eHBqYTNNbkEzVl9EX3g0dWltOXNpWmVoTXU5M05IdjItOHlhSlBfZnh6aG52WHk5OWpWaTVFcVpFdkF3RTk1Y3Vsb3VnaXNLMWZ5Ti1GNjk2VFYwN29xamExRDJIWDFlRnF2RXd0cW5KNHBzQ2VIRm9kSWl3Rmd6ZFgta1hyVThqWmtKMFBMM3lwTk5mdllkQzJEaEtHT2tlSnBTR3dFN1ZoU2phU3Y4TG8xSkhNdw?oc=5",
-      "source": "Facebook",
-      "published_at": "2026-11-29T16:11:13+00:00",
-      "score": 51.03,
-      "corroborating_sources": [
-        "Facebook"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "f0031abf429bda24",
-      "title": "Protests in Support of Rohingya Muslims all over the World - www.politicstoday.org",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb2M5a2gzU2JkcTZIcDZ2NDNYTWsyVzlvZm15WUFYa2lPcnh0X0xiNkdQd3UxeXZBbERzVmVSMlNQMUhlLXhZdHgwQnNZdGFyWUQ4R2R3NFJKMFYzNU1QMGxoSXVLNmlCeGJHbmdaYU9fSGxuSXgtUWpPbHQ3RTBaWHpKS3pyR0UzNmpPVXVlUHBhcEU?oc=5",
-      "source": "www.politicstoday.org",
-      "published_at": "2026-11-29T15:59:09+00:00",
-      "score": 50.87,
-      "corroborating_sources": [
-        "www.politicstoday.org"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "05fe9290fc17955a",
-      "title": "Mercado financeiro apresenta sinais de desconfiança com política econômica do governo Lula - Portal VV8",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaF9ncEVyUGZzNktmMTB5QWN3bUhYSGl1QzJCdy03a0dGdUZlQ2loMmo5SlVzNG55M0N6eF9TbGhHSVNNT21KMkVUcWM4a2VSOWdkcXlDX1ZSVW41UDFzZ05BNWJIMWQtT0hzTEpxMXJtRGJBVXpQUGFjVFR1ZXExV29GM3ItZ3Nqdzk2UEJ1MF9BSlJzRC1LaF9DRTZPRUlJZUNvUkhadnUzU0lZOGMwSG9mR0ZvVURkVTBYaHpYRTJmWTdDYW1EVA?oc=5",
-      "source": "Portal VV8",
-      "published_at": "2026-11-27T23:54:10+00:00",
-      "score": 50.8,
-      "corroborating_sources": [
-        "Portal VV8"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "4257be90acd5b743",
-      "title": "Rodrigo Pacheco, presidente do Senado, anuncia data para deixar a política - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONmZHVlNQcV9neDlkZHoyTHZnbS04RWRQREpoWFJjalNqZEV3cUt1ZTZUZld3dU1pdk5CZFQySjVZVjB3RWNnSlN4dU5KSFBqNUpQTUFfQ1lGc2pLZVRxczZnSzVXclVNM2dYM3J6N2VuRlFRZVk4RUpWamtfMlFjeXVVVDQ4dmprNDBxckFPU1RlVkVSYkgyNmV4WjJoMURVZG9FRXF3X29kT0VfNHhIdTJqSHNpeXR1ajhMZG95dXp5dFdWOFVfQnBRdkVfRERTTkhXelhyd1RkZVhRWnYzS3I4N2ZkOTNIMmU00gHwAUFVX3lxTFBFZWNPeHpiVXdJMzZiT1luWWhJNTY5c1QwT05yOHZwRC1sOXE3RDVoQUFJc1R3Y3hfbW9ROUNNdEtuam00VWNBcHJ5QlJjRGVtVHZrOHFyRXY3NjZQdU9EaXp0a1dSWHZ6dXBkV2xoNHh6NXFnOFhlMHVoekJzaGpKUmVvVXpLOTBxdTBDY0hEcUdGNWtTMTNvZFlSMkl6ZlVMd3JkSWYtWTlQMXdSYlZKNzM2VkF3S2ZrM0tqdm5WZzJ6MWNBamk0Z2hrN3FpUGNMaTBpOUxhS25hUW5Hc0ktTnBkNkQ1Wkotd0JaZ2Rnbg?oc=5",
-      "source": "Estadão",
-      "published_at": "2024-05-08T07:00:00+00:00",
-      "score": 49.48,
-      "corroborating_sources": [
-        "Estadão"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "092e433b22c1a1ef",
-      "title": "Eleições nos EUA ameaçam expansão de centros de dados - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN2lLb3E4ZHh2RDJTN29oSDdkTW1iVnZUVHpoa3ptNFZjZkUwMFZQZEZ6clAxZjRuUS1QRm01eUI1RzJhZkRDbU1LRGFzVWQ4S2FkUTUxY0RjZ0tWR0w2Ri02ZHFxeE1RNzUybTRkYkRuQ0VfOVhlNENJNDZkLU52dnRld28wdTJoVVA2T2Faa3MtRDktaEVlMg?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-11-29T09:54:44+00:00",
-      "score": 49.46,
-      "corroborating_sources": [
-        "Poder360"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "0d01bb35e24fedb0",
-      "title": "Diplomacia da Saúde deve assumir papel estratégico na política externa de Angola - Jornal de Angola",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUjh4WHhTUGpqbDJzXzNseUF2N1c0c3hBZVpvVy0zcmVVYkVNNjU5RkxrMGVuNnNucTR0WUFhenlYaWtNMUo5X1Vjajk0Rnl2MW1YRUZqVUtsS0l0YS1NU2pLZjBmaDhDM0VhQmphQjJlNnNjcDQ4VWoybng1eFJERksyTUphRW5WSk9rN05EME9JcXJ6WjVrTjl2YlNKZlZuTnYwMmhBc1hOcXlZN1Vtb1ZhV0dIYk9abjBlMncyOHBHRGU1WTk3YTdKcWdNajJiQjlEQVJhOXhma0RWLXZIMFN4UEpjeGprS3NqM193?oc=5",
-      "source": "Jornal de Angola",
-      "published_at": "2026-11-28T03:32:05+00:00",
-      "score": 48.79,
-      "corroborating_sources": [
-        "Jornal de Angola"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "2e219873a3664064",
-      "title": "\"Do ponto de vista daquilo que é a política internacional, a Rússia é apenas um Burkina Faso com armas nucleares e hidrocarbonetos\" - CNN Portugal",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUHVQdzdVVE1hMl9ucnVQdllBNENJM0dWWTZYdlY5S3U4QWt5RHBoMVBVdWhHM01qVUdCWFZZODlIam9RTmh0elZGVmhRd3FISGFlUF9ZNWZsX2gzaVNJQ09CS3E3eFRtUDd1bnRvQVY0V2pvOUprQUw2c2xsUGNyQ1hSOTNBUEFFX1VwOTdxeXhoOXROZDVKbFBwT0pNRURKRnZXcWVKTDJoNk5pS1AzWmhKVXNRU3g3TlBuMkhBN1ZXN0lFWDJZN1l0X055T0pLM3NrOElhLUpQbkpPVjNHcmNZYmtYN1BrWnFONTJpRXp0eVBxWU96REFvY2VwQkdlbDRNcmQ0MjRQUGxYOVBnRGRLTDh2dw?oc=5",
-      "source": "CNN Portugal",
-      "published_at": "2026-11-28T21:14:00+00:00",
-      "score": 47.34,
-      "corroborating_sources": [
-        "CNN Portugal"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "ffc8e215aed16a5b",
-      "title": "La prensa internacional se fija en las elecciones generales en España y la ve por primera vez a un paso de la extrema derecha - La Vanguardia",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa3JnZ0xHbGdVblF2WkNtMmtLTDk0Zzk3V3plemROTTA0bVY4U21yUV9LV3M5SGFYWmQzUjhha01mYUJHMzRQZ3RHWXJGSWRqM3liZFY4MGpxLVFuamx0cjJaRWZfbGFEZDFKRGhBTnpLMHdLMFBLYkxkNW5pYTFkRUI3YU1icml3ZFVVZTNXaFpoOFZKR2gweG1OQXUxWjZPaTUyS0pFay1scUl3YURRa1JiUlNFQzBvaC1QZWliU3VPa1RVV3p2c0ltd9IB0AFBVV95cUxPX0s0T1llREF6S255WGZsd09KaENGNW1ZMXVrZ0ViSE1aX200Q1ZaWXJIRHZiWmhNN2xVeldaWVZMUldzQ0d3NmxxSU5iVWdPUGx3b3lpWFhWNzgyS3J1NXRHWFVDaDVKck5NZXE4eVh3XzVWS2kxRUhzOXpfSFVRSjNfQnUzMFMzZWUyRWh0djhuU283VjB5VE9TX3RFOE96c1R3YjN4T2pXQTlRTnlOUnlHVml2aExrc1BQS0pJVHhmdGxidzFPSmhNOUtHY1lm?oc=5",
-      "source": "La Vanguardia",
-      "published_at": "2026-11-29T09:33:05+00:00",
-      "score": 46.22,
-      "corroborating_sources": [
-        "La Vanguardia"
+        "Globovisión"
       ],
       "signals": {
         "source_count": 1,
