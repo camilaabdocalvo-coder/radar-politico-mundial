@@ -1,19 +1,124 @@
 {
-  "generated_at": "2026-12-04T01:09:28.941252+00:00",
-  "next_update_expected_at": "2026-12-04T05:09:28.941252+00:00",
+  "generated_at": "2026-12-04T13:53:49.695196+00:00",
+  "next_update_expected_at": "2026-12-04T17:53:49.695196+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
+    {
+      "id": "8eaa7b3cd2c1fde5",
+      "title": "Crónica internacional: Atreju, la gran fiesta política de Hermanos de Italia, el partido de Meloni, arranca en Roma. Una cita que vuelve a situar a las derechas europeas en el centro del debate político | RNE Audio - RTVE.es",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOVnQyYW9Dc25mTVd3WHU0SDh4TVd4ZENSa3JMSXBPWlBkVDl3bXFSS21VUE1oUGhPQlpHYnhZanRVY2hfbTZTSFFHZE5jcUJpcGN3c09Cd0Y4NktiZm5hY2s5VFVVYWtKRnZjT2JUZ0xmankyTzhFYTBZVEZJSkxTNThRNmZuVGtGWEZ4cVFLeG1sUUoyWTdvWUZrSVNPeEU2aURYaGNTd2hWSDFDN1lTSmFaNFNxUElTUUtyckpybkdJeWs5cHl2VHpZN3U3dktOeDNnM1psWWdocWotRG9rQ3JpZTN3OWVzd050YkhWNXlJcWpqOU5KNnJjbDRFcUt4V3k3LUd2eVVRQzNfa2JSQlcwQXBuY3JrdUI4QUFUNkdtN2FDTkJvdUgxOXVlT3lmMkphQTZha2E0V2E5VW51c09zYw?oc=5",
+      "source": "RTVE.es",
+      "published_at": "2026-12-04T10:47:39+00:00",
+      "score": 79.76,
+      "corroborating_sources": [
+        "RTVE.es"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "d27fa89ac171d5d3",
+      "title": "El petróleo, y el gasóleo caen a pesar de los ataques Irán y el bloqueo estadounidense en Ormuz El mundo se asoma a la sobreoferta, Tags Petróleo, precios, geopolítica, política internacional - Transcamion",
+      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNMGJfY3BkemMwSU93UVQwNVRaNEs5aURVNEYtMnZhWExqdWE2d0VqVnJCLTVFdFYtX3lUdDFJcHlLOEpOdVdOYmE5Vy1NMUNaWTNsZ2N2RkRtdXkwMUp0eDE1X3NqVTJ4V3IzUXVGR3Z6Qzk4Q3d1VmRYbzItNzVEeXNFRlZKSHZIZS0xOUQtaDZEWU84ZW1uQXZUQmhtcFVkMmFYOTZCN1NwQ1puSVk0VW4xMHZkUENhVWE1N3FHVzE1MUs2amgyX2luS2J1UWNBdlV1djVpTS1vS3hBY0E1ZXFhRndFbExQNTlqWEwyb01qZ09ZZmJtMnRVNjZoajMxQU1XLVgyU3o2bG0tcF91RkYwOV9tMjI2RmxKWHNjXzJrQWNfTWVMSk0zdFBnYmFrUHV6dmk4RllITVNLZGtiQXE0RG9Qa0xWUXA3VXlCWUhkYmdzVTJRTHhveXUybE51b0RzSndzUTIxN0s4MUF4WVZMdXljd2x0MXJiSzE2X1Z1NU0?oc=5",
+      "source": "Transcamion",
+      "published_at": "2026-12-04T07:37:02+00:00",
+      "score": 76.27,
+      "corroborating_sources": [
+        "Transcamion"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "0cebc8be2971fb2a",
+      "title": "Myanmar, el primer Estado condenado por genocidio - Política Exterior",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUFzU1Q0NWVYRURVcVM3RTZIa0ppLVpBZW96MlJBS0F6N0ZIVzFSaU1ENTdpRXpSaWIyZVNrbnVCZUJLSDFfSDRfb1o4NHNFSXRyeWxwVmt5OGlPaV9vTVBfSmEyZEpfVDltM3d3eGFpWkdiTExpRDNycnBVbFNzZDhfZ0IwQWhTcEE?oc=5",
+      "source": "Política Exterior",
+      "published_at": "2026-12-04T13:41:15+00:00",
+      "score": 75.22,
+      "corroborating_sources": [
+        "Política Exterior"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "cdf981a997b5783b",
+      "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUpDR2NwNmVSUlM0X3VQaGFwWkxPdkpfc19IeUVuOHBIdE9aV3pIX0d3SGRWVWJPQXc5Q0NlcnFKOENsSjlkbVhBa195RV9HamFXQVBRMEtTQ29YUlVwdnM0a2hQUS1hMWoyS2VTanhJaVlsUGduRDBXam9IcW5qdFgtWGthcS1adHhGdDl4VHI5Mnd1b0t4Z0lPbXF1Wk11TDVEOUl2d3NDOHNGOXFTYTRVaFZERjIzNE9pYUtyaERXRGdMOUtPbGlRWXJQS0I5Q0ZhS1FIN0dPSGlNV0FMUEFlZFZ3aUY5NWxpVVFR?oc=5",
+      "source": "The Guardian",
+      "published_at": "2026-12-04T09:39:00+00:00",
+      "score": 70.47,
+      "corroborating_sources": [
+        "The Guardian"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "5add6cbbbecf3fc9",
+      "title": "Borrell señala el poco tiempo para elegir líder antes de municipales y avisa de que las primarias las \"carga el diablo\" - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblk1RGFiMHdSR21fOU05S2JYZTNMOFpuUXpPeDl4NUoyRGVsM2VHQkVKbDFycmFyanc0Q2FjMWU0Uk9VMzhyOHNvcUk0SldxWnQ3TFA1azMwU3Bmc1Z3eW1nb1pBcTNMbzdONmNCai1sYlVvb1ctWWtHOE90R0RpVldKaU82Q1I1MjdabFlRTW1jc1QyeERLZWt5YTN3U1FXbng1Snc0U0E2M1AzdWllUGVEM2pFdnV5QmtLZ2RpNjk2NUxaWWprY1liS2YyaEJ4Y2twc0xDMllEWjdBODJGNXZvbFpPVE8wbzczRWw5Y0JoZGNJdHJQMWlLZkpfUdIBmAJBVV95cUxOOERiTFFjaEVXcDdMM2NWVjNKYzBDUUkyN0NwV0NLb1RCdlp4ZURWSzk0dzhjVWdIWWhkSHQ0RW9zR0M5RkhhT0RkQW9IS1B1b2RqZmMzTm8zRnFZdFJ0Z2RIZG1vRGdzbndnT1h2bGxUMzNZQXF4cVg1MzV0MEJscnF3VzdoWVFVemZqMlgwWWQ0RWtKWEpneTg4SVhxU3Bhakd5ZkRPc19lR0xTMXhhNDBsS2lLMmJkaWhZaTZQTTA3Zk1KdWFQSTh3T3NidzRDSUROdFlQSjUxc1hqSkprLTV1a3B4b3drQjFYNjZVbk80XzlHVzN2N0h2S2kxcldpajdyTUVBbWhSV2NvZFM1M2V3UE1ISGM2?oc=5",
+      "source": "Infobae",
+      "published_at": "2026-12-04T11:17:00+00:00",
+      "score": 64.33,
+      "corroborating_sources": [
+        "Infobae"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
     {
       "id": "f5efd1c223a78888",
       "title": "Venezuelans Cannot Afford to Wait for Democracy - World Politics Review",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX093cXppSVRxSk1IekdFb0RZaVU1eWc3YTF6SG5HY1hINW1QNTRtc1ljdkJDT25oMlRmemxSWDZmRjh3X3ctMXZCd3lHZE9jS3JVNGJvYWNLSkQ0Wkt3b1RxVi0zRi1jb2tOdHhVbzN6ZmdkemlHNHhtX2ZyNHdRNjY1Rzc?oc=5",
       "source": "World Politics Review",
       "published_at": "2026-12-03T17:44:34+00:00",
-      "score": 75.1,
+      "score": 64.19,
       "corroborating_sources": [
         "World Politics Review"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "0f78c2338ae088a3",
+      "title": "Mexico Probes Recruitment of Citizens to Fight in Ukraine, Opens Talks With Russia - Politics Today",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1RvQlZUdFRPNFUzaXFMR0xlOU9SM2dJLV9ia25xZG4wSEVseUw4eGRCd24tYlR2TjZWM3hybFYzRHUzUzEzWXNJTzYtaUpOaFU2Vnc1UGo1eWwycVdLU2pROEw0VWNWZDA4SzBjRmRYd3d2WC1Pc0pLQmQyNVV2c01wMUNWaW9VdGJKYjJmSEVKNEtvVXZRVE81RFh1dHdEeGp6VW1TMEV3SnVyWkkzOQ?oc=5",
+      "source": "Politics Today",
+      "published_at": "2026-12-04T02:28:00+00:00",
+      "score": 63.23,
+      "corroborating_sources": [
+        "Politics Today"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "59d88a838db7409d",
+      "title": "Eisenkot on cusp of new Israel government after torpedo attempt backfires - The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVlRxVzdvRk14QUhzSzVzSUpVQW1yZVVvX3lhcWZfZDh2U3JPVjVqaW13NVJKMkdSemxLMU5qWDRpQmVRM2VBcFpDTlN1WUcwaFE1NUUwLTFsS0xsOHFQRFRKWnF3b0JCZkVCUEJpc083Rm9UM3NGbktoYi1ibjM3b3ZqUWF5QXRZUTgxc19BMVBaNW53UWc?oc=5",
+      "source": "The Japan Times",
+      "published_at": "2026-12-04T00:44:00+00:00",
+      "score": 61.69,
+      "corroborating_sources": [
+        "The Japan Times"
       ],
       "signals": {
         "source_count": 1,
@@ -26,7 +131,7 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX1ZaV1NsRjdReG5rS1FSMDBLUEZ5TUFtOVpVb190Q213QWxOdkdJZ0g1Y1M0a3hXakNFbnRyR3lGaFN3X0JDVHdrVDBieDZjOExVVkV4OWVIX3VEdXU3LURRS1o2ZHN5cmMxMEdfdkxRV3RGR1haNGRlVloyc1NmUHhyYzNvejY4c3M2X29GMnV5RmVOMzdqRV9mS0U0eVNPbEpYWG1LNmJUdzBjNEJKcWJKMmpzLWxzdTZlZTk0NA?oc=5",
       "source": "Brasil Paralelo",
       "published_at": "2026-12-03T19:40:33+00:00",
-      "score": 72.12,
+      "score": 60.6,
       "corroborating_sources": [
         "Brasil Paralelo"
       ],
@@ -36,14 +141,14 @@
       }
     },
     {
-      "id": "cdf981a997b5783b",
-      "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUpDR2NwNmVSUlM0X3VQaGFwWkxPdkpfc19IeUVuOHBIdE9aV3pIX0d3SGRWVWJPQXc5Q0NlcnFKOENsSjlkbVhBa195RV9HamFXQVBRMEtTQ29YUlVwdnM0a2hQUS1hMWoyS2VTanhJaVlsUGduRDBXam9IcW5qdFgtWGthcS1adHhGdDl4VHI5Mnd1b0t4Z0lPbXF1Wk11TDVEOUl2d3NDOHNGOXFTYTRVaFZERjIzNE9pYUtyaERXRGdMOUtPbGlRWXJQS0I5Q0ZhS1FIN0dPSGlNV0FMUEFlZFZ3aUY5NWxpVVFR?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-12-03T20:20:00+00:00",
-      "score": 69.83,
+      "id": "1910a6d5a67ec1fd",
+      "title": "DOJ seeks to revise rule shielding reporters in leak cases - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeXYzUHNlVDFSTThPbE9LSlJJSmJfdjZKR3Q0c2xnampUTTdTV0dPSU1XNWVySFJLcVRKQUNIQlVwb2dpNS1CTjR5V19hMV93M1Q0cmN2NkthU0swNW5HZEdVaTNGLVNHdkxYQ3liSTVHcWh3elFycXlhUUQ1dnk5ZW95T2pTWlNNSlpJY2lZZC01TjhQMks1RzVIb3pQNTk2bEl2LWNLTElvR04wWXhuSEFXN3gyc1plVHN1T2M4UEV5dW5R?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-04T05:49:06+00:00",
+      "score": 58.43,
       "corroborating_sources": [
-        "The Guardian"
+        "The Seattle Times"
       ],
       "signals": {
         "source_count": 1,
@@ -56,84 +161,9 @@
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMklDeHEyNTVUWlc5RnZOU181TEVZZFJvUHI4M2dtRnNvVGhDVERjZVN2MXp2bUVjTjAwOWJ4SWFURHRialZVUE95LW5KQkRHSDh0ZzlDdkNfTEZpU2tPLTlOUllsUjFKZE4tTnJFRmNZQlphN0ZQb3lRWmN3RHdfMlBtRFV5dXhrY1RzekplYUZnd2hSeVpyRWhaV1pveHJoM0xBZDBhR2xDaG13ZTgwYmNmeXZ3MnZOeWtjOVhJRzVkX044M2xLX21qUEh2VGZDUENJRVNSS2pyVUdRWmZDMTBUSFBmaFkzRV9xZFA3V2s3UklzaGo3N0Zxdw?oc=5",
       "source": "The Clinic",
       "published_at": "2026-12-03T19:33:21+00:00",
-      "score": 68.99,
+      "score": 57.51,
       "corroborating_sources": [
         "The Clinic"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "777a7d4ba8d0bfea",
-      "title": "Another Boat Tragedy Puts the Politics of Migration in the Spotlight - World Politics Review",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90NU9YSFpZZjF6eXNxV05uLTVmeEctRTBfYVNVTVZTcVRLaDU0cEtYMHRMVTY5ZkRyVFEwMkdQVV9CN1huV3dyVTBMeWp5VWd2aXM0NlZaY0NLSzJzZzVFWWtDa1BIOE15b1lvX3c5VEF2YWY1N1c4?oc=5",
-      "source": "World Politics Review",
-      "published_at": "2026-12-03T18:29:58+00:00",
-      "score": 67.88,
-      "corroborating_sources": [
-        "World Politics Review"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "c6df15d817e96bfe",
-      "title": "What Was Climate Politics? - Phenomenal World",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5LThKMXFrM2tmNTdkN2ltZkF5NlJKa1NVU1ltZWJmT0JQZmU5SDBQQ1ZvczVzV0dRcTkzOWhLU1hjdUlYNFM1RElJb3FxRjF0cFhHYm1mN3owa3dRVzFlQThvbnRadHJZN2YydllObjE?oc=5",
-      "source": "Phenomenal World",
-      "published_at": "2026-12-03T17:53:17+00:00",
-      "score": 67.25,
-      "corroborating_sources": [
-        "Phenomenal World"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "a60b7e0aff9b850f",
-      "title": "Rosental Calmon Alves recebe Prêmio ANJ de Liberdade de Imprensa - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUlNzS2tCS0dtSmhWNm9RS3pieVpRWGVYQ2czTzZWNVpjTXdfVEN1VEpGZ3kyZC1aenRpMUlRUEFlSEZiSUFBWDJCRU85cWZ4VThsUnprWV8yWFlEQzluNV9tLXlTN1RKTTAxT05fdGRIMnJDNlFOUm43S29ONUN6UzIweVc2Q1Jld2VKWkt3eFZTWEhKRVl0N3NvVXdoVlVDTlpyNWQ3VnpUUFVtbWNMVjAzWWU?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-03T22:06:00+00:00",
-      "score": 66.81,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "07edf1642cbd69b4",
-      "title": "EE.UU. y Bolivia avanzan en cooperación y crecimiento económico - La Patria Bolivia",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVVlcFlzU2hqMkc5NmJPVkNsS2c3VHVYZzFiMHJ2Vlp6Q0xfV2ZvOFA5S1pWeXItaVk3WTQ3MXVvSnBPZm5XNG91MHVZWDNMMlpBdTRuRjBaaEdjMmJfQ1RNNnFqMndxeGcyRkExeHZaYkZ0dl82THBaNWkyaWFVU1Y3VWM2cFdYSWViRGY0SlZxbmxHcUN6bk10VUM?oc=5",
-      "source": "La Patria Bolivia",
-      "published_at": "2026-12-03T23:39:31+00:00",
-      "score": 65.64,
-      "corroborating_sources": [
-        "La Patria Bolivia"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "dd19d810c873eb93",
-      "title": "India's parliament to get much bigger with more women in sweeping reform - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX21VYmxIdFQtOUZrZmN6NldpUkNqSDdfNEZxSV9maVJHWktsc0p5b2Jza2R4VXhuUzl0a3kteERmN01SNzVidGtzdGtLbGVrcXV3amlEX3RHdW1GeEt5Tnc5bXJfMHlRMGtVb3h0NERpRXF2VmJWM0RPaG1yVC1fU1J4aWQ2Zw?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "published_at": "2026-12-03T14:28:53+00:00",
-      "score": 63.93,
-      "corroborating_sources": [
-        "ABC News & Headlines – Australian Broadcasting Corporation"
       ],
       "signals": {
         "source_count": 1,
@@ -146,7 +176,7 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaUNuYUs0YzhvckVVdUdnUW1IdS1PUVRvNHVzeTF1NFNoXzc3cll2WDQydTJZN0ZZc2lFTHBXZ2V3Y3M1Nkt2UkllMDFOTk44aktzSm5xaHgxNmo5bzRnWW11azNkSGJWRmlwamlITFlLVVdHQ2dZTGY2dE9xcU9RYlVCbkVsWFpXemUtWmtKWHRTaGNIbUZJNVhiMXA3cU5jcWtZLWk3Yml0a2gtbnJIX0ZHeDU?oc=5",
       "source": "Folha de S.Paulo",
       "published_at": "2026-12-03T01:00:00+00:00",
-      "score": 63.78,
+      "score": 56.92,
       "corroborating_sources": [
         "Folha de S.Paulo",
         "Repórter PB"
@@ -157,12 +187,117 @@
       }
     },
     {
+      "id": "777a7d4ba8d0bfea",
+      "title": "Another Boat Tragedy Puts the Politics of Migration in the Spotlight - World Politics Review",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90NU9YSFpZZjF6eXNxV05uLTVmeEctRTBfYVNVTVZTcVRLaDU0cEtYMHRMVTY5ZkRyVFEwMkdQVV9CN1huV3dyVTBMeWp5VWd2aXM0NlZaY0NLSzJzZzVFWWtDa1BIOE15b1lvX3c5VEF2YWY1N1c4?oc=5",
+      "source": "World Politics Review",
+      "published_at": "2026-12-03T18:29:58+00:00",
+      "score": 56.73,
+      "corroborating_sources": [
+        "World Politics Review"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "6dd59989ff162dec",
+      "title": "Excandidato opositor Edmundo González regresa a Venezuela tras casi 2 años de exilio - El Informador",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMTFEcHVVeFBhWHZIVFBjNTlSQzBFS2hVWlUzUzc5Wm4xNTRBUkNFX3ZPS0N1VWttTG81TUE1LWgzT2RjVVYydHBGcnVyMFlQZFd4ZTgyWGI4R1hCbE5SQ013endjUHRWcXBaSFhja1lnYWhMRGkwSDRySEdZV3hxNHhRdFBJalJycTY2LThOcUJuWTFlUnU1Z0Jqc1czS1RyZ055R3g0ZU9DcElYUzkzZEZsOEk4am5vVmZPT2JrMnFOQlhTd1lac095VlZnZ3NpR2gyMDh1SXlsYWvSAeABQVVfeXFMT3E5VTZSTmtBQ2VfUVUteFQ3VnB3RWVfQ0J4cV9pcmtSV2NSUGJKc3VRSFNZOEF2dmJ5czg0RTBJVFVMZ0E4X3MwNHcyTEJjNzJGMlBuT1dLbTVUZVM4NHAtbDAyVncyb2k5NU03eGdOWFI3RzNEZE5DVkRzT2VqYkd2YnJrZGk0Wl9pemlVYlZkWVdTS3Q4cWJZWXlicXVXamRPVjRfd09yMW5QUnkwdlV3MVdIbmFyY3JkMTNOSHlQNGVkNnVOU2tNZ3cya3V2ZXhkQXczTmFNYmdmaXhtWVc?oc=5",
+      "source": "El Informador",
+      "published_at": "2026-12-04T03:58:10+00:00",
+      "score": 56.63,
+      "corroborating_sources": [
+        "El Informador"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "c6df15d817e96bfe",
+      "title": "What Was Climate Politics? - Phenomenal World",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5LThKMXFrM2tmNTdkN2ltZkF5NlJKa1NVU1ltZWJmT0JQZmU5SDBQQ1ZvczVzV0dRcTkzOWhLU1hjdUlYNFM1RElJb3FxRjF0cFhHYm1mN3owa3dRVzFlQThvbnRadHJZN2YydllObjE?oc=5",
+      "source": "Phenomenal World",
+      "published_at": "2026-12-03T17:53:17+00:00",
+      "score": 56.29,
+      "corroborating_sources": [
+        "Phenomenal World"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "2794db739fa4805f",
+      "title": "Edmundo González confirma que «hoy» regresa a Venezuela - G5noticias",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRmpsOUNTVzJLUkRsUEhuSzlnTWxNUXkweFFreEZPaVdFMEdfRGlpTkxKRnlOTG9LZFRNdFZqVnpHWnk3alB3UnBLTjVqVXYxODZzZzRNTWd3Ti1hNmZUeWh6Z2FJUVMxejkwWVMwWmN0Ym1fMG8wRG1xczNjOXZ6bVJ6UHJjZ3ZXclVoVG9hRUs?oc=5",
+      "source": "G5noticias",
+      "published_at": "2026-12-04T02:15:37+00:00",
+      "score": 55.05,
+      "corroborating_sources": [
+        "G5noticias"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "a60b7e0aff9b850f",
+      "title": "Rosental Calmon Alves recebe Prêmio ANJ de Liberdade de Imprensa - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUlNzS2tCS0dtSmhWNm9RS3pieVpRWGVYQ2czTzZWNVpjTXdfVEN1VEpGZ3kyZC1aenRpMUlRUEFlSEZiSUFBWDJCRU85cWZ4VThsUnprWV8yWFlEQzluNV9tLXlTN1RKTTAxT05fdGRIMnJDNlFOUm43S29ONUN6UzIweVc2Q1Jld2VKWkt3eFZTWEhKRVl0N3NvVXdoVlVDTlpyNWQ3VnpUUFVtbWNMVjAzWWU?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-03T22:06:00+00:00",
+      "score": 54.49,
+      "corroborating_sources": [
+        "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "dd19d810c873eb93",
+      "title": "India's parliament to get much bigger with more women in sweeping reform - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX21VYmxIdFQtOUZrZmN6NldpUkNqSDdfNEZxSV9maVJHWktsc0p5b2Jza2R4VXhuUzl0a3kteERmN01SNzVidGtzdGtLbGVrcXV3amlEX3RHdW1GeEt5Tnc5bXJfMHlRMGtVb3h0NERpRXF2VmJWM0RPaG1yVC1fU1J4aWQ2Zw?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "published_at": "2026-12-03T14:28:53+00:00",
+      "score": 53.96,
+      "corroborating_sources": [
+        "ABC News & Headlines – Australian Broadcasting Corporation"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "d9b4a87fd5b93c47",
+      "title": "Politics - The Economist",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvVTNZa1JpMnpicnZ3MkttNHdZQWJObXNTazJSbTI4eWpWcF9VNDdsTU5UZFFtaGI2dTFIN1VjZERRQUFITU5PZzdoNkF3RkNiTmxBcjZ2eUdwM0hjcjVQNlJPN2poZm9fbldVdlVIbHUtb2s?oc=5",
+      "source": "The Economist",
+      "published_at": "2026-12-03T13:57:54+00:00",
+      "score": 53.62,
+      "corroborating_sources": [
+        "The Economist"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
       "id": "a1aced76cb72b778",
       "title": "África, en busca de su propia seguridad - Política Exterior",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpQ193c3J2NXlDWDFhMXd0d1BrRjlRaGNmSjNfSmtoalU2WlA3SUZ1bXpCM3JkRWdhdTdSSHhfVkNOVGs5OEV6T0ExaFFkZmNKcU1hcldyMWVvUWRndWxQYllvN2FwRUVja2tVc052V3U5eWpNNVV5N3k2UVc?oc=5",
       "source": "Política Exterior",
       "published_at": "2026-12-03T13:45:28+00:00",
-      "score": 63.26,
+      "score": 53.49,
       "corroborating_sources": [
         "Política Exterior"
       ],
@@ -172,14 +307,14 @@
       }
     },
     {
-      "id": "f9b969a2b25e4414",
-      "title": "Changing World Order: From Yalta To Shenzhen – Boundless Ocean Of Politics - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vM2pCWUdpUDNYd25zQnJiUnlZaFl2YTlDMjdPM2VZMHhSZ1VHVHhYOVhscGJZa0pPX1ZN?oc=5",
-      "source": "Howl.Link",
-      "published_at": "2026-12-03T13:25:58+00:00",
-      "score": 62.97,
+      "id": "61e5aac050a24fba",
+      "title": "Trump says Nobel chair’s ouster shows Peace Prize ‘politically controlled’ - The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQamFtMzB4QmY2aTdsQmJvVXVKZkI3MGdGM1pYdm8tcHBncTUweDlGVnZSMkIzRHlrNjZiV2hvX0owWmM5cDZFTmNreE5PcE83bndXYTNtOWxxX2F1UWQxT09GUUJlQk5rMm1oRU56Wkx4TlkzaTJtVUdYQUdXckFVMzBBdTRISG5XOFp2YQ?oc=5",
+      "source": "The Japan Times",
+      "published_at": "2026-12-04T00:27:00+00:00",
+      "score": 53.45,
       "corroborating_sources": [
-        "Howl.Link"
+        "The Japan Times"
       ],
       "signals": {
         "source_count": 1,
@@ -192,7 +327,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVE4OWZNTnZ6YloxWldXbTNxMm5LQXJwZWVodjJpbDZ5QWxOYmg0RkJ4Ny11eWhaXzFRQ2d6VmFtVE9IdlBZNURxSVdHLThNWjFVZHVUdEZ1bkl2VW9fTHNsTU5UWlRqcGVVeF9TNWZOUmdOclZWNmF4ZGdCRjB2elhiMWEyTUJo?oc=5",
       "source": "World Politics Review",
       "published_at": "2026-12-03T13:00:00+00:00",
-      "score": 62.58,
+      "score": 53.01,
       "corroborating_sources": [
         "World Politics Review"
       ],
@@ -207,7 +342,7 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWFUyUmFmVVczd3lkbTlMeWpmOVdlckVuNTFKWlZ0ZGtxTlNrVUE5OVJIRE9uVThVMDMtOTVQdlhTOVlwUFZmUlpMWFMyby1ndTNFd3VaSGNXY2l4bnhkYzN5SnY5Q2tObUp2ZDZTSG1XYjdaYTVXZEJXMnBjcTZYT2lFYUR5bEhKUVJERk9lZVRoWTBVeHdDNjFwZkNDSEsxcFhhc3lETnQ2NDR5MlB5WHNLbVJwUGxVSXJnU0F3Y1YzY3g0bHhFMnlpVmhXUjRhaHkySlBPS0ZTUnBpY1V5cm9iemlXXzZ0OG5ONnFobmI1Z9IBkwJBVV95cUxNUGd3VnhJUEtEcjV0WjllNUpMcmpOdUZxTkNITUVtdjBYMms0X0lsa3hDUnFYOWxsVWVnMW5CbkZHMXlOZlJSMkljZThubTBZSWVZRTZ1UmR0aU1oV3pNODg3RUFhUm05d2xzR05qeGZXUkpseGZWSFpva1dzUVpQemdnRE1QbTdFdjRjTU04ZmJwTkM2Z201U2J3ZzBPbEFSZlE1ZHJIenB2dFRITFVZV1pwdTM2b1VFeHBKR0p6TVVwVExUN1RiVzBlUEp6SmdPOVE5VGxPb0tDa3BIWWVZcXFJS3ZSY19VYUNHd2QtcElwcFR3WTZ1YmFfTnhJZ0Y4djZIOTNzWEIteXJmX203OG94MA?oc=5",
       "source": "La Tercera",
       "published_at": "2026-12-03T12:47:19+00:00",
-      "score": 62.39,
+      "score": 52.88,
       "corroborating_sources": [
         "La Tercera"
       ],
@@ -222,7 +357,7 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa0dhcFZGNzd1cVktQllmUVRzam9TWGM2WGhIZnBJN0RkeUVVR0N4ZjU5WExVVHJ0ZDVhWXU2TTltSlhCZmVhTzk4YkFRb3JmTjJlbjNQOFNjTXVkMXJoRnVPdmk2YWlmNlNGbGNZeFNSSlFIUC1ZaHV2YXRRbGJYRW42WUtTYzY2MXMwa3B3?oc=5",
       "source": "Shanaka Anslem Perera | Substack",
       "published_at": "2026-12-03T10:58:04+00:00",
-      "score": 60.82,
+      "score": 51.77,
       "corroborating_sources": [
         "Shanaka Anslem Perera | Substack"
       ],
@@ -232,14 +367,14 @@
       }
     },
     {
-      "id": "44a31fb52469912d",
-      "title": "A falha da Folha, por JJ - Jornal GGN",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xMGtteVBENEZCU2lPUTBEMXo5enh5SVdiNlhkLXNwbnV5Wkl3cy1mU0gxaDF3UTQ2TUVPRVZoeXF1N2R5bm1BbFFkeWFDa2N6MnQzVy1SNENfOVZGR3AwVUYtRDkybHl3?oc=5",
-      "source": "Jornal GGN",
-      "published_at": "2026-12-03T15:26:00+00:00",
-      "score": 59.82,
+      "id": "2e578f66dca363e5",
+      "title": "Aliados de Lula na Europa: como a queda de governos próximos ao presidente pode complicar o cenário internacional para o Brasil em 2027 - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLZ2hwRkxxMXE5Rm9NNVNUUGhCR1NGUXdMZmUyM05XYmZHSnlnbUt5NnNobFZEVkNSSlRIQVVYU1NVaU9NcFhyTnRKVTJzTTgxNkNVMHZPRndjOGxHRVU0UW44MNIBaEFVX3lxTE85NUVINmRvQVNGemd3X0t6dlhzdC15UExLU0RqenhEOWdZcmpJZEt4Wlg2bkhkQWJHTnJrSjU2VEU2SnFJbHRTYUloWjIySDBZNkhnQUUxLXBzUVdRNEh6VndQMzZTOWJT?oc=5",
+      "source": "BBC",
+      "published_at": "2026-12-03T08:48:46+00:00",
+      "score": 50.54,
       "corroborating_sources": [
-        "Jornal GGN"
+        "BBC"
       ],
       "signals": {
         "source_count": 1,
@@ -252,114 +387,9 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbTZmSjQ3cHZuXzZoeFNCX0pxVEgxajBpakxFNUF5ZUZVQ1pwemplRHNGQjRiQVJjOFcyM3Bzc3V3bTZTS0drcnphX3lUUTFQdXFjVWgtZ2JrSGFCYjdCLVdkRmZxSlJxN0ZEaGFLSnRQRGxqSi1KNzN0aGlhREVKLU44RUpvZmNnRmlNMnctNA?oc=5",
       "source": "Perfil",
       "published_at": "2026-12-03T08:34:43+00:00",
-      "score": 58.87,
+      "score": 50.41,
       "corroborating_sources": [
         "Perfil"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "44f1f322598d8b6b",
-      "title": "“La política exterior de Trump es el suicidio de una potencia mundial”: reflexionan especialistas sobre política exterior de EUA, en la FIL - Universidad de Guadalajara (UDG)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOXBGcUhSRi1UOVNjVzBKeUlPbjlZdE1FZFRMMEh0QlRoemszRDhmSm5qSnE2TmsyS0kxYVVnTjROTFpFYWRCS1lQLTRJd1hUMlVLTUFRSmY4TnR5YlpFQUdpZHQ4X3pWWnYwVHRwblBBMnlMNG5RRVBZaWJuYnNFZXFGaUhqVXhTRWtTSlRxdmJiQWJPZlRrdDBfM2VRRHRtM0w4TU9RRlBBb2UxcC1mcg?oc=5",
-      "source": "Universidad de Guadalajara (UDG)",
-      "published_at": "2026-12-03T08:23:51+00:00",
-      "score": 58.73,
-      "corroborating_sources": [
-        "Universidad de Guadalajara (UDG)"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "db0b8730fd4369e5",
-      "title": "Bolsa Família: pagamentos no mês de dezembro serão em data única; confira - Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1aQmFNVG1pc2YzRm94YjF2cmI3TUZ2UE9WNG55SWhwSnZzLWtOcjZQSEg3R2V5aUpSdUxFLVlRcWdnQTBzRXBmWFBoWkdpcmFtNzR1YkJLajRjWFhmTkhUZ0RKQndPNlQ0YVlWbEtwRUJ5U0pkTElOcG1Da3hNdER2czlIZ19pamRMQVhPRFZRM2w1VXI5VFp4QVhQUk9ob1ZQTjZpU08?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-03T13:57:00+00:00",
-      "score": 58.44,
-      "corroborating_sources": [
-        "Metrópoles"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "3a0a4b4b0d6fb62e",
-      "title": "Janja muda protocolo da posse de Lula e transfere líderes estrangeiros do Planalto para o Itamaraty - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTkRvb21rNnVZN1o3a2hkRGdBTjNFakpoSl9XQVdvQXVUbGJtMFNtanA2VElfcnlrOW9QU3pQd0dxWGVmUGRJQ3RjYmkwb1JyT0FMcHNlUmtsUnpFTUJhR2JkbUlTYXNHSVlqZlVHZEZpUmlvVjBCeHdtYnlpZ3VIc2VwaEx5dGJ2N1llRUZvRzZVYVNvMm12X2JUXzMyc2dvd3YzdzVsREZmbGQyZWg3eDNRd1ZzSHVESjdpZXpRWXpIcWhOWktXc2I1c1ViX0RIdGNUSGZwYndydGE5N0cxV19jQQ?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-03T13:40:00+00:00",
-      "score": 58.18,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "5d617659b0dc4cf4",
-      "title": "Decretão do GDF adiado para 15/1: o que muda nos cargos e a tarifa zero nas posses - Rádio Corredor",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzNpZDdGZlZpT21sZ2ZHTzJ0OGlxWnJuR1JHeTBPXzJnZzgwVm1qQV81VDA1LS11b3FyeTZJMGY1OVZZYldBUnlYZ2w0UENHSXpYVXgyZ1d3S3dybEtLUjNYbGQ3WlhnNnNEZGs3SjVnRjY3bnNGckxNcV9pUlZMMTBaRFF3d2JBQlU1aw?oc=5",
-      "source": "Rádio Corredor",
-      "published_at": "2026-12-03T13:05:20+00:00",
-      "score": 57.66,
-      "corroborating_sources": [
-        "Rádio Corredor"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "79b623279123a72c",
-      "title": "Senado frena designación de Ortuño como embajador - Correo del Sur",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUnFvcm1abFp2SF96ekMzZHV4NVFudWxiUXF3TXRxV1FTQTYzNF8tQURTemprc3dxNDAyZ0lUYWMzZmkzdWhVd0hKdi03V18wckpmUlVPaUgwUDVmZmIzVGRwNEdNNGF0UmZqVEc5X09qZ2pPT2VCWC0tWUw1SUFtalpFRDF2cWZIM1NWVmJxQWw0NWFLMkRJeC1IdDNSdw?oc=5",
-      "source": "Correo del Sur",
-      "published_at": "2026-12-03T06:49:00+00:00",
-      "score": 57.51,
-      "corroborating_sources": [
-        "Correo del Sur"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "cd6366dc5ebaa48b",
-      "title": "Von der Leyen admits that there is no such thing as “associate member” status within the EU for Canada - Eunews",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSjNXQUxRZEtoN0xadWs0SWNsYjA4bFU4UF8tY1BaUVhibl9ERnh6NnNoZzhnWldZTVNvVW5td3ZtWlFwdGpYUVAwenN6czJNTFBiMG5ZMmdxOHIwczdWMnp4aEdVN0dWZThhRmNGNlNfUWl4N0N0MVpVOWNNYnRBdDMtMEZiRGs2Qm9UVEluaGhmNWdRY1JKTDBocjRvZmZQaE94VzgwOGFrbXNqMkE4YW82akI3TkkzdWxKOGVDNTI3SWtHTGRzcGN3Ry1lZWIzVjJV?oc=5",
-      "source": "Eunews",
-      "published_at": "2026-12-03T15:05:48+00:00",
-      "score": 56.5,
-      "corroborating_sources": [
-        "Eunews"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "9ce8c0d0609b9c89",
-      "title": "A father of international relations is as relevant today as ever - The Economist",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdElpcVRmenVHQ1hIRkJTZkJURzZCdnQ2U3lpb2FWN3pVM1V4akF5M3h6UWhZWHdoRE0yQ1E5cU1ES3pkSVJBMEo3Sk80MVlORDItXzQzZUNiSWlCTTVnVmZnYmFWT1RBdEJ4WUdoU05nbllfQWhzS3JfVlNiakNKVm45LVZwclVPZE1rcXZJWTBqc0k0eDF3LUs2MVRJOVJncTRoR0RKZ1VlZHBzbUE?oc=5",
-      "source": "The Economist",
-      "published_at": "2026-12-03T13:57:54+00:00",
-      "score": 55.45,
-      "corroborating_sources": [
-        "The Economist"
       ],
       "signals": {
         "source_count": 1,
@@ -372,7 +402,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcDlmbXJRcWVtaHRGMjRVLTRPM2lCTWRHcW5qNjZDTmhHRWtVUHBBYlZ2NFNDZjJRcVJEdi13MUdZbEV2b1lOZk1KVFFFbjlYNnFrTmR0Rlo2ejVUWTZwZFJMQW5VaFVCaUlVWkNSMjFyYzRCUVNvekQtQWl3SjZWWnhTSld2aWljLXBZ?oc=5",
       "source": "World Politics Review",
       "published_at": "2026-12-02T13:00:00+00:00",
-      "score": 54.96,
+      "score": 50.05,
       "corroborating_sources": [
         "World Politics Review"
       ],
@@ -382,14 +412,14 @@
       }
     },
     {
-      "id": "d636d947d6dad50d",
-      "title": "Como governador, Alckmin viu homicídios caírem e PCC avançar em SP - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSDRBLUs4QThXVjJOX2VUNExtWnpISWJsUXE2SUw2WTAtTkJIVXUzUXQ1WVBuQkViNUtEZkVvMDRXR0lxRjh1a1JUNy1yUjZ0em5rWlJXaFBNaTByS1hwazA5UVNNYk96UTVZZzdRZFBqWUpaRkZwd0NtcTU2U3pQQVh6MlBkWFZVSk5FckJlY3M3XzZEYXI2TXBCNWV2ZWtnRi1jVmNWaXpsXzhCSXk4X1BITWV6VzZRQkE?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-12-03T09:02:23+00:00",
-      "score": 54.24,
+      "id": "44a31fb52469912d",
+      "title": "A falha da Folha, por JJ - Jornal GGN",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xMGtteVBENEZCU2lPUTBEMXo5enh5SVdiNlhkLXNwbnV5Wkl3cy1mU0gxaDF3UTQ2TUVPRVZoeXF1N2R5bm1BbFFkeWFDa2N6MnQzVy1SNENfOVZGR3AwVUYtRDkybHl3?oc=5",
+      "source": "Jornal GGN",
+      "published_at": "2026-12-03T15:26:00+00:00",
+      "score": 49.59,
       "corroborating_sources": [
-        "Poder360"
+        "Jornal GGN"
       ],
       "signals": {
         "source_count": 1,
@@ -397,14 +427,14 @@
       }
     },
     {
-      "id": "34afd1fa7b62074d",
-      "title": "El Dr. Abdul Basit Syed, nombrado académico de honor de la Academia de la Diplomacia del Reino de España - Atalayar",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSzRYZ0gxTHZLZlgwTGJNUU5YZkpWTHN6R1dGUDNmc3dPbXZZWUZHS1BmM20yeV9nLWRVdDA5NGl5UFljamNwQUFuRzh6TGV4cmQ2eHRvQ0Exa3VPYWJ3UEllck1wNFA4TDZoSDg5clREaVJ0TnMtcGZMd2xONlJXakRmaVBFZUxVYjY2TTJFUUUzVkFIMzlzVWZnYThGQ2hxWXBLRlZlZFVfLUczN19iNEdSM1JIeVpZNDVCZ3oteXVpWk1kMWxUQ1NlbG92R0NiSVpv?oc=5",
-      "source": "Atalayar",
-      "published_at": "2026-12-02T23:46:35+00:00",
-      "score": 52.71,
+      "id": "a01f35485193c8fb",
+      "title": "Política externa ganha centralidade na eleição e desafia próximo presidente - Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRGxxLU9yQjJOWGlOTDY0bjdVQXRiQkxsQS1TMmU3UTBHYnEyNmIxeHUzQzk5ZWRDbUU3NDN3dzRWR3VYeGlIS1M4c0VIQk5oazJlZ2ZvZTF3eFp4Wnpxc25fNjhIMHgyNm5CMWh6WjRHZEhhNUpReGFGS1pfYXl2NUNsdmpMcUNPVU9sZFNIWFNCeXdSbHNuMEM3MWkzdzdNVHRQSmNmYS10N1E1OUE?oc=5",
+      "source": "Metrópoles",
+      "published_at": "2026-09-04T07:00:00+00:00",
+      "score": 49.48,
       "corroborating_sources": [
-        "Atalayar"
+        "Metrópoles"
       ],
       "signals": {
         "source_count": 1,
@@ -412,44 +442,14 @@
       }
     },
     {
-      "id": "91194db8225a3af5",
-      "title": "Escoltado por segurança, vice-prefeito de SP usa metrô, aborda moradores de rua e fiscaliza a gestão - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb0lfRjRaaEFudjlQS2FWWWVmaklvaXhKV2NqZ1pNS1RUbUhUbjlQV0pIV1NTNmoyOXVYNkQ5aG9fcjVGd2owT2JlQmRtY19fNndkamdtQnQxRkxPamlVWjh4QWJZSzdvWVQ3eEF3dDFuUlZmM3lQWWVGbXBpNlJFck5lZmt5Zklqci1hQkhjc01UOFRMb1I0M21ZZS1iNHcxLUZQN3ZDbm9zdWY4X1NkcGwwZUJFeTBxbHF2d0xnYWNwMVBKLVlHc3hQblhHVlNPaS1ZTFgwUlVHTlJjMUM1cDBn?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-03T07:00:00+00:00",
-      "score": 52.65,
+      "id": "4257be90acd5b743",
+      "title": "Rodrigo Pacheco, presidente do Senado, anuncia data para deixar a política - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONmZHVlNQcV9neDlkZHoyTHZnbS04RWRQREpoWFJjalNqZEV3cUt1ZTZUZld3dU1pdk5CZFQySjVZVjB3RWNnSlN4dU5KSFBqNUpQTUFfQ1lGc2pLZVRxczZnSzVXclVNM2dYM3J6N2VuRlFRZVk4RUpWamtfMlFjeXVVVDQ4dmprNDBxckFPU1RlVkVSYkgyNmV4WjJoMURVZG9FRXF3X29kT0VfNHhIdTJqSHNpeXR1ajhMZG95dXp5dFdWOFVfQnBRdkVfRERTTkhXelhyd1RkZVhRWnYzS3I4N2ZkOTNIMmU00gHwAUFVX3lxTFBFZWNPeHpiVXdJMzZiT1luWWhJNTY5c1QwT05yOHZwRC1sOXE3RDVoQUFJc1R3Y3hfbW9ROUNNdEtuam00VWNBcHJ5QlJjRGVtVHZrOHFyRXY3NjZQdU9EaXp0a1dSWHZ6dXBkV2xoNHh6NXFnOFhlMHVoekJzaGpKUmVvVXpLOTBxdTBDY0hEcUdGNWtTMTNvZFlSMkl6ZlVMd3JkSWYtWTlQMXdSYlZKNzM2VkF3S2ZrM0tqdm5WZzJ6MWNBamk0Z2hrN3FpUGNMaTBpOUxhS25hUW5Hc0ktTnBkNkQ1Wkotd0JaZ2Rnbg?oc=5",
+      "source": "Estadão",
+      "published_at": "2024-05-08T07:00:00+00:00",
+      "score": 49.48,
       "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "c86b017377071d90",
-      "title": "Día Internacional de las Personas con Discapacidad - Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQalp1cmlicGU2SUNtMlJzbTJjWGRfbHBJSV9jR3l4MFd3alQ4OXE2YTZfRHFsdmx1TW9fQV8zSmhNdnc0RmVTTlR3Zi1UbE03MGV1YjUzQlRxaG5FNlVYcE8zemh6TzdvdTgzdFNFUXIzQmtHbmZkMEJyX1Q1UnpDemh2aklrYzB4LU5mTDFGbURzOVMyc2xzaEVyLUF4TGI4dkc1Z1A0bEMzRHFqeVdCVFh3dXBYSmx4bHRQNHRuYjNMeDFDTUE?oc=5",
-      "source": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
-      "published_at": "2026-12-03T10:23:33+00:00",
-      "score": 52.34,
-      "corroborating_sources": [
-        "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "7bd93511022841e1",
-      "title": "\"Peace is nowhere on the horizon\"; Kallas tempers enthusiasm over Ukraine - Eunews",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRnFBQlAwakEwVVN4cHVEVWNvVjZ2LUJTREVTYWwwNlNzcjZESFlhQ1dOR1REZllRODNtMjFjM1VkVEhPM1UtTU1DRHFuTW4tNlNkZU5vU1UxQ2RIdndsVWczcy1PQ3JLb1NOMUZtMGRsU1RpaVFBSFNXTXkyRUZWTm5kVmhiTkN4bmxkcU42Q0t6UQ?oc=5",
-      "source": "Eunews",
-      "published_at": "2026-12-03T09:48:54+00:00",
-      "score": 51.86,
-      "corroborating_sources": [
-        "Eunews"
+        "Estadão"
       ],
       "signals": {
         "source_count": 1,
