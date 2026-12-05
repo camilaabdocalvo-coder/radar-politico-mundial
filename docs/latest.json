@@ -1,19 +1,64 @@
 {
-  "generated_at": "2026-12-04T23:17:36.123699+00:00",
-  "next_update_expected_at": "2026-12-05T03:17:36.123699+00:00",
+  "generated_at": "2026-12-05T07:55:40.193863+00:00",
+  "next_update_expected_at": "2026-12-05T11:55:40.193863+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
     {
-      "id": "e733b82777c7b838",
-      "title": "O presidente Luiz Inácio Lula da Silva (PT) pediu paciência a um apoiador que pedia a indicação de uma ministra negra no STF (Supremo Tribunal Federal) em uma praça em Montevidéu nesta sexta-feira (4), durante a homenagem que o presidente brasileir - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sek9LYjJJbkZvUk5wQzFKdFVqdV9TYkNXVENlY2tFRExLZzBjNVdESVhXZFVlQVJRREc4N2dRMGYwUVYxSkg5bE1FdDBYYnZkVFE?oc=5",
-      "source": "Instagram",
-      "published_at": "2026-12-04T21:50:16+00:00",
-      "score": 76.69,
+      "id": "5848e7b3faaf03ab",
+      "title": "La nueva política exterior de España - El Correo Gallego",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWVVzNUZkdUxFTG52STJTRTN0S2dfdnpHVDhoaDl5SllubV9obUJuZDYzbExWYU9QZDAtMm1OU2x3Ri1wZnlYemtVZGNvUzk2Yk1CbVF3OVJaWVdVSDhrcHMtZ3F0Vlh4LVlmeFh3OFJSY0ZIWEhmV3haQ0Z2ZGNRRGJQMFF0ZW9fbGxjNWpfOWZ3TVRtUHZLbnQ2WdIBoAFBVV95cUxPckFhZlViNWd3b2ZRYTEwZVBVZlQ2cm9fQ2dycTNzS2dZaGR2ckZPZnJ2ZzIzVDNoalpGckE3Um5pSEVGMGJ5V1c3TUtSM25HNGFBejhlLUhFTUVzZk43RjFzSmlTV054cXdjV1NHOVNlV2JjR3F6N2k2cVpZMnV4ZnIwS3lDX3JwNWdVMU9qTUpXRnUzUzE5ZjJvbDZDR2Ix?oc=5",
+      "source": "El Correo Gallego",
+      "published_at": "2026-12-05T05:00:45+00:00",
+      "score": 71.98,
       "corroborating_sources": [
-        "Instagram"
+        "El Correo Gallego"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "216414f68eae8142",
+      "title": "Kast “no venía con un plan de política exterior” y tuvo “poca pericia” para valorar la importancia del contexto internacional - la diaria",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNU3lDd2ZIeld3dlpSNjEtajdiU2NZcjV2N0hhNkRkaHNfQjZCNDZ5M2JyS0dPUlZPMUNWekp0R3E1MEV5alFvb0dXTU5NdkdGVFdqd0E2REQ2ekNaelFST1kzNGhKSkpRMDdjY3plNkw3S1JxYTNSZi15OThoRHRfUUhZbUpRMVFxNVM5LUt1NmIyNGxtSFBUcU40a2pVdWxTTUlsRGxPaEVWLVJyZF9oNEZnejVQZWhRbjBoQUY1dmF2eER1ckFFeHBqM0Z6aXc0dXpoRFEtclNkQ3RjVXZKR1V5cnAxSGVmZHJDWi1lOUdaYWNtQ1dZV3RMdTlvQdIBjgJBVV95cUxPV0pSQ0RXNVR2V1MyYVpSSnNsbTFpUEJHMG5fWkdEZXZSU0ppSDJVUS1BQlRrZF82aHZNZU1fSFpOc19QM1dQV2JNLTlDUzFVX0ZET2w4TjYzT1NzUzBCLXhfT0pUaVZNOEZicjYwdHBxc0daa282WjZ0eDhFcE4tYXJRNWZEZGRjekVUTXpKRXlUNk8zZ0lIS3k5NUpUcnNja25uMnhRaDVRWFVVMFlPUFl3MTRtMi11V3NYQkdkaEdMOXNQOHd5NzU5enFXcGRXc0FPVUxWZG9oNVlSWjg0NnRjYXlLWTNMWVktLVFBUkRYSjdySGM4Tlo0OVNua0NiUy1telhlbml3QTVtRnc?oc=5",
+      "source": "la diaria",
+      "published_at": "2026-12-05T03:05:49+00:00",
+      "score": 69.83,
+      "corroborating_sources": [
+        "la diaria"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "8e4a21c7346ba39b",
+      "title": "Carta pública al presidente Pedro Sánchez - Acento",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc2UtckxONENhLUdWQ0RNWk42anFtNXBkN1RUSjRXeWZ2NzdISFZTUjU4d2NaUjhvQ2txelVxbHNOelYxenVjQ1h1cW1aVnZrYlpmcVotcVpjYlhUc3ZyMWxSSnBoT0NmVFlSak1QX3pRYzFBejEzTTRuUEs1emE3ZEpPWElCSHV6eXl3eNIBjAFBVV95cUxQc2UtckxONENhLUdWQ0RNWk42anFtNXBkN1RUSjRXeWZ2NzdISFZTUjU4d2NaUjhvQ2txelVxbHNOelYxenVjQ1h1cW1aVnZrYlpmcVotcVpjYlhUc3ZyMWxSSnBoT0NmVFlSak1QX3pRYzFBejEzTTRuUEs1emE3ZEpPWElCSHV6eXl3eA?oc=5",
+      "source": "Acento",
+      "published_at": "2026-12-05T03:03:50+00:00",
+      "score": 69.79,
+      "corroborating_sources": [
+        "Acento"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "cd8def6cbdd5468d",
+      "title": "Trump pierde el Congreso: Estados Unidos cambia el rumbo y México enfrenta una nueva realidad política - NDL Noticias",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbGtNeEZzUm1ONjFyeHlra0hlaXh5bjdQWlMzVkZmVzB1VlQtTlM4WWdsR0VHQXYwNHo1ZHNibW51SUltb2p0UHJEVVZ3ckZWVGdsdWJPazh3Q1VRbnhubGwzSXJlam1ua3FQVFY3ZFdOOXhwMm92S3ZiQm4tNlVJM3JKeVRlV2l5REQ5bWE0X1BlNEpxTnZzR1FHSks2Q0lkajh6SFhZdXpEZWE4OWpTcmx3NHZZMVNTWUFQeWpMRHQzVVRGdE5kcjV3ZWNoRWM?oc=5",
+      "source": "NDL Noticias",
+      "published_at": "2026-12-05T02:33:34+00:00",
+      "score": 69.24,
+      "corroborating_sources": [
+        "NDL Noticias"
       ],
       "signals": {
         "source_count": 1,
@@ -26,9 +71,24 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xS0lDY19icHJXemNWcHNFalQ0dHdPM0VtV1BIN1FHVU5GdU03S3VCa0daS21jTUlETWl4b0xCUHZOMmZWUm5pd3k2NkVvZnJ6NEllWTFyb3REd3dfenMwb0FfMnlibHNOQUFRZHB4Y2swZUNNbkZF?oc=5",
       "source": "World Politics Review",
       "published_at": "2026-12-04T14:16:41+00:00",
-      "score": 73.51,
+      "score": 66.04,
       "corroborating_sources": [
         "World Politics Review"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "34a7cd33dcd1820d",
+      "title": "Malvinas y las consecuencias de la derrota Argentina ante el Tribunal Internacional del Mar - ENREDACCIÓN",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdzRJODVJYU5GMEZZRHJVc2ZJMDAtbE5KQy1YaVJGNlk3eE5LMDR5TWNWSDRPeFdBeklaV0ctOWdyM1hBTndYZHkzWmlsUGMyQmlqQ3dvRkFBdjk4YjRIMWZldDR1Z2l6TFZCVWlRX3RYNk1wOC1IUmZXUmtpSE05YTZ0Z2plamhhTjNmQy0zS0MzNnNHSU93VlR5V3VBSVdXU0dGVzRYVGpnTkZhMnBUUlBybHBDdWZWZm1R?oc=5",
+      "source": "ENREDACCIÓN",
+      "published_at": "2026-12-05T05:25:31+00:00",
+      "score": 64.45,
+      "corroborating_sources": [
+        "ENREDACCIÓN"
       ],
       "signals": {
         "source_count": 1,
@@ -41,7 +101,7 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONzg4UVM1eUZDbDRPQ21pcWR3eXhZQkdJTV9HSkFGUEd2SVhvNWNmbWZrNm84ZTluZ1lISEJjU2pjdGFjOE9LOFZXNW9lN3A0TUNucjBtdFFkVUs2S3JqUFRsa0t4S1cwb3lRZVpnQnVuX2VNQVo2THh2bG1jM1VGM21GRndpVjhvc1NrRmE2d3AtN1BY?oc=5",
       "source": "World Politics Review",
       "published_at": "2026-12-04T20:52:44+00:00",
-      "score": 72.56,
+      "score": 63.58,
       "corroborating_sources": [
         "World Politics Review"
       ],
@@ -56,7 +116,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOVnQyYW9Dc25mTVd3WHU0SDh4TVd4ZENSa3JMSXBPWlBkVDl3bXFSS21VUE1oUGhPQlpHYnhZanRVY2hfbTZTSFFHZE5jcUJpcGN3c09Cd0Y4NktiZm5hY2s5VFVVYWtKRnZjT2JUZ0xmankyTzhFYTBZVEZJSkxTNThRNmZuVGtGWEZ4cVFLeG1sUUoyWTdvWUZrSVNPeEU2aURYaGNTd2hWSDFDN1lTSmFaNFNxUElTUUtyckpybkdJeWs5cHl2VHpZN3U3dktOeDNnM1psWWdocWotRG9rQ3JpZTN3OWVzd050YkhWNXlJcWpqOU5KNnJjbDRFcUt4V3k3LUd2eVVRQzNfa2JSQlcwQXBuY3JrdUI4QUFUNkdtN2FDTkJvdUgxOXVlT3lmMkphQTZha2E0V2E5VW51c09zYw?oc=5",
       "source": "RTVE.es",
       "published_at": "2026-12-04T10:47:39+00:00",
-      "score": 70.28,
+      "score": 63.5,
       "corroborating_sources": [
         "RTVE.es"
       ],
@@ -71,9 +131,39 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNThVUkNQc3p6NHA4cWRCVmZEdVU3UDNPcEpIZzdjQWZlaVNRYWcwbFEzbm56eU5oV3NpVWs4VjVBcXh3ME1URUFJaUpzazU5d0pjTmVJSkRqNFFHaFlvSXFqeWhfVks2UEhNeGhKN3NIU1AxLThfRUd0VHpGYVV0U1cxcFQyYkdwNGhiazhiRGl2aFlVMDlWQmlXVlgtNGd5QnhFTmZvM19TeWxkTXllUDAzM0h0S1FTeWZkODNjc0w?oc=5",
       "source": "The Hollywood Reporter",
       "published_at": "2026-12-04T16:48:06+00:00",
-      "score": 68.05,
+      "score": 60.04,
       "corroborating_sources": [
         "The Hollywood Reporter"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "7d64d69e82081825",
+      "title": "American politics and the fundamental questions of the world order: the constants and the pendulum swings - International Centre for Defence and Security",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcm8xeWlfTE12THVaYjRlcUpsQkpJbHM4MmVYdC1mbmxwQ0VWWDdCcldteC1kXzI0Z2ZiUXVoM1FmUmd1NklKRjZQOXh2eVV1Q1FQWXVVTzdYYXVXZ2xrOUtqOFFmZVlraDUzV3h6N2haSVI2b082MzRYZWdFYmkwVHJWeENrTzFiY21EVXZJc1NJLWJmMXctSGdUNjRDRFpQQjA1U2hIYnROS1NoTzFvNUZ2X1laNVVaQ053UXBUUVp2UQ?oc=5",
+      "source": "International Centre for Defence and Security",
+      "published_at": "2026-12-04T14:28:31+00:00",
+      "score": 58.19,
+      "corroborating_sources": [
+        "International Centre for Defence and Security"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "04e286e50a3d1ac8",
+      "title": "International force could enter Gaza within a month, Board of Peace chief says - Newswav",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdHZoSlp6ZzNMMkxXTE43cWExUWpDN0dmLTJBYUV5YWswQkFPWS1ucTFsaWZXU1JwZHZ5dmpIWng4Z3RsUlp4MU5zNXJDandJU3dBQjdpdzZNektLakV2czdxSlVrRG80MHpuZDc5b0RHUTFHcWw3dWk1MVQ1SVVTenYtRFI3OW9zR1VfeHJvRGd2V2lGUV8zcl9fTDFoNGh1cDJuUGFfWm5LbWdJRTRRMHQ5NkZSOU0?oc=5",
+      "source": "Newswav",
+      "published_at": "2026-12-04T23:07:48+00:00",
+      "score": 57.72,
+      "corroborating_sources": [
+        "Newswav"
       ],
       "signals": {
         "source_count": 1,
@@ -85,55 +175,10 @@
       "title": "Bolivia reafirma su reivindicación marítima en el Mercosur - La Patria Bolivia",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHZzb1h5QnNrMU54NHFRWHFVNG5FOXZvUFA4Ym9GM3E3MU1aUHVLRF9jLTNMNmd4NWd5T0RfSUlzQ3NEeU1UTlhobURnMnlGajZScU8tcGNTYXZZRWJ2WVhwVFRnSzc1ZER0T1dGVWZLeEQtS3lnc0ZzZWVsc1oxbDRnVk12eG1PUndENFVWN0lOQlhsSUpWWUZEdi1XbUN3RkE?oc=5",
       "source": "La Patria Bolivia",
-      "published_at": "2026-12-04T23:06:36+00:00",
-      "score": 67.25,
+      "published_at": "2026-12-04T23:04:36+00:00",
+      "score": 57.67,
       "corroborating_sources": [
         "La Patria Bolivia"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "f597f3e61fa8fc2e",
-      "title": "Planalto confirma show de Roger Waters, ex-Pink Floyd, na posse de Lula - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONUVHTGZHVGRuN1dtZk9EQjhFOEJCMzhhYWc3cXFaNmJ1OVVuSEtFc0kyVXpQMjJvYmdlZWJIb3NHenBadXotd2NKRmhYbFlTZmFlNnR6VDA3ZVNDcVM3TUhQejJsTUhvb3FOTlVTR2NJUTFJWFhYV3VBdWVmSV9nRko2MHBnaVVUc1RUUjhYVHRfZU1UUnNDYy1jU2F2MlNTRk85MVlTeWEwUi1OQS13bnVXd2tfeEVIcXZv?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-04T19:09:00+00:00",
-      "score": 65.58,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "157cd71eae94178e",
-      "title": "Mídia russa “ressuscita” Dostoiévski e o transforma em um comentarista pró-Putin - Brasil Paralelo",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDRYcS1ENU1wWTNZRmRqQlR3YXFCVU5JU2tlVkFycWNtLUxjcnI1T2JsSWp3Vk1XWjdiSHc4TTdQa3E1RERON3AtNnJfUVFObXpqeDQ1LXJweThOMC0ySnVZRlpsX1NfU2ctN0NDbkVHMnRZMGFMbERaVGxhOHRYaC00ZEFkdnh6Y2hGclVFMktycFBSbDB1RDhqcUlsZy0tVlB2YTBzcFE?oc=5",
-      "source": "Brasil Paralelo",
-      "published_at": "2026-12-04T19:05:39+00:00",
-      "score": 65.52,
-      "corroborating_sources": [
-        "Brasil Paralelo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "c917030bd5119659",
-      "title": "Los países del Mercosur ratificaron su apoyo a la Argentina en el conflicto por las Islas Malvinas - Nexofin",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYXRFOEM0ZDA3NmxKa1RNN1JERkVIbFd6RHRqNUw3VkxmbDdPeE5mM1ZKQXlpN3NaUnJFenliZWk2eDdaUzNBX2tjaHRBS2RJV2h2anRUVktWcHRtMUQwdW9TLVZmaE1UYXlRVHRDeFRaRDNBSlJUc2tQZWRtUWVuUnhBYTBDR3dYOUtMVGhOdWt3ZTc0aTlWTDlFYWtRSnNsNE9ITXBlYnFkWlJaR21Cdm9MNWFqWFg2Tm80T2Jua1hic1luSGVMaXduaTE3dHI0Q292VEl5QdIB3AFBVV95cUxPUkE5TS00b1FMTlIxTkpfMVdvOENEQjBqSDhMWkE5a0tIZFIzWndMOXFWYmNmNlZqYVlBcmZJOHRRZk5tMW8wdV9KYkoteXdXWkl0elB2QTZpZm9IRXRHQ0dtdk1oWGdKOTFJMFRpY1RzZ2t1RGpEYUwwYmZid3BNZXNhb3piYjZaOTVhNHR5MTlrZXltT2tsQXJGVmFxVllIUnBKc3FiZjc1dncycGdXR3JycnlQYlBianl0cVlWNFYxVjZ5OVNxcER6TS1iQ2FXeTdyWHBreHM0S0kx?oc=5",
-      "source": "Nexofin",
-      "published_at": "2026-12-04T21:40:43+00:00",
-      "score": 65.5,
-      "corroborating_sources": [
-        "Nexofin"
       ],
       "signals": {
         "source_count": 1,
@@ -146,7 +191,7 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUFzU1Q0NWVYRURVcVM3RTZIa0ppLVpBZW96MlJBS0F6N0ZIVzFSaU1ENTdpRXpSaWIyZVNrbnVCZUJLSDFfSDRfb1o4NHNFSXRyeWxwVmt5OGlPaV9vTVBfSmEyZEpfVDltM3d3eGFpWkdiTExpRDNycnBVbFNzZDhfZ0IwQWhTcEE?oc=5",
       "source": "Política Exterior",
       "published_at": "2026-12-04T13:42:13+00:00",
-      "score": 64.95,
+      "score": 57.6,
       "corroborating_sources": [
         "Política Exterior"
       ],
@@ -161,9 +206,54 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNlh1N0hNNUIzWjNVcDg0TGFEbUk4WFQ0TEh0dXA0UjZYaEJrcHh3QVF4bzN5WTV3ZlpucV92RlYtX2VDaVh1RVRNekV0V1lpVVVKcjRVMFVwSGp1QVl0UUY1Y0lGaVVoUVFMS01LQl9fdW13T0l4VndVSEo5SUtlQm9ja25xRWJLU3dxMGpZNXM?oc=5",
       "source": "World Politics Review",
       "published_at": "2026-12-04T13:00:00+00:00",
-      "score": 64.29,
+      "score": 57.08,
       "corroborating_sources": [
         "World Politics Review"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "f597f3e61fa8fc2e",
+      "title": "Planalto confirma show de Roger Waters, ex-Pink Floyd, na posse de Lula - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONUVHTGZHVGRuN1dtZk9EQjhFOEJCMzhhYWc3cXFaNmJ1OVVuSEtFc0kyVXpQMjJvYmdlZWJIb3NHenBadXotd2NKRmhYbFlTZmFlNnR6VDA3ZVNDcVM3TUhQejJsTUhvb3FOTlVTR2NJUTFJWFhYV3VBdWVmSV9nRko2MHBnaVVUc1RUUjhYVHRfZU1UUnNDYy1jU2F2MlNTRk85MVlTeWEwUi1OQS13bnVXd2tfeEVIcXZv?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-04T19:09:00+00:00",
+      "score": 57.03,
+      "corroborating_sources": [
+        "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "157cd71eae94178e",
+      "title": "Mídia russa “ressuscita” Dostoiévski e o transforma em um comentarista pró-Putin - Brasil Paralelo",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDRYcS1ENU1wWTNZRmRqQlR3YXFCVU5JU2tlVkFycWNtLUxjcnI1T2JsSWp3Vk1XWjdiSHc4TTdQa3E1RERON3AtNnJfUVFObXpqeDQ1LXJweThOMC0ySnVZRlpsX1NfU2ctN0NDbkVHMnRZMGFMbERaVGxhOHRYaC00ZEFkdnh6Y2hGclVFMktycFBSbDB1RDhqcUlsZy0tVlB2YTBzcFE?oc=5",
+      "source": "Brasil Paralelo",
+      "published_at": "2026-12-04T19:05:39+00:00",
+      "score": 56.98,
+      "corroborating_sources": [
+        "Brasil Paralelo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "c917030bd5119659",
+      "title": "Los países del Mercosur ratificaron su apoyo a la Argentina en el conflicto por las Islas Malvinas - Nexofin",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYXRFOEM0ZDA3NmxKa1RNN1JERkVIbFd6RHRqNUw3VkxmbDdPeE5mM1ZKQXlpN3NaUnJFenliZWk2eDdaUzNBX2tjaHRBS2RJV2h2anRUVktWcHRtMUQwdW9TLVZmaE1UYXlRVHRDeFRaRDNBSlJUc2tQZWRtUWVuUnhBYTBDR3dYOUtMVGhOdWt3ZTc0aTlWTDlFYWtRSnNsNE9ITXBlYnFkWlJaR21Cdm9MNWFqWFg2Tm80T2Jua1hic1luSGVMaXduaTE3dHI0Q292VEl5QdIB3AFBVV95cUxPUkE5TS00b1FMTlIxTkpfMVdvOENEQjBqSDhMWkE5a0tIZFIzWndMOXFWYmNmNlZqYVlBcmZJOHRRZk5tMW8wdV9KYkoteXdXWkl0elB2QTZpZm9IRXRHQ0dtdk1oWGdKOTFJMFRpY1RzZ2t1RGpEYUwwYmZid3BNZXNhb3piYjZaOTVhNHR5MTlrZXltT2tsQXJGVmFxVllIUnBKc3FiZjc1dncycGdXR3JycnlQYlBianl0cVlWNFYxVjZ5OVNxcER6TS1iQ2FXeTdyWHBreHM0S0kx?oc=5",
+      "source": "Nexofin",
+      "published_at": "2026-12-04T21:40:43+00:00",
+      "score": 56.33,
+      "corroborating_sources": [
+        "Nexofin"
       ],
       "signals": {
         "source_count": 1,
@@ -175,8 +265,8 @@
       "title": "Bolivia se presenta ante el Mercosur como clave de integración - La Patria Bolivia",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2FPdHhBMWMwVW5lcTZBNFI0anVQRHFtTFBvZmJuOE9LNnUtNkhVT2IzX3NvaUhlWXhFWjctZ3dZYXhYWEJTLWV5VnBXTTlZR2d0OV8xNkxBYUVGNmRhT1oxLURQZkhKQVJmUjhwMkFJVEY2NmRCam8tOVNqVFRKbzVWTld2S2daT2x5Z3NoaXVNLXlzZnIzTWxsSzhta3Vr?oc=5",
       "source": "La Patria Bolivia",
-      "published_at": "2026-12-04T19:20:36+00:00",
-      "score": 62.8,
+      "published_at": "2026-12-04T19:24:37+00:00",
+      "score": 54.26,
       "corroborating_sources": [
         "La Patria Bolivia"
       ],
@@ -186,14 +276,14 @@
       }
     },
     {
-      "id": "cdf981a997b5783b",
-      "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUpDR2NwNmVSUlM0X3VQaGFwWkxPdkpfc19IeUVuOHBIdE9aV3pIX0d3SGRWVWJPQXc5Q0NlcnFKOENsSjlkbVhBa195RV9HamFXQVBRMEtTQ29YUlVwdnM0a2hQUS1hMWoyS2VTanhJaVlsUGduRDBXam9IcW5qdFgtWGthcS1adHhGdDl4VHI5Mnd1b0t4Z0lPbXF1Wk11TDVEOUl2d3NDOHNGOXFTYTRVaFZERjIzNE9pYUtyaERXRGdMOUtPbGlRWXJQS0I5Q0ZhS1FIN0dPSGlNV0FMUEFlZFZ3aUY5NWxpVVFR?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-12-04T09:39:00+00:00",
-      "score": 61.28,
+      "id": "f5efd1c223a78888",
+      "title": "Venezuelans Cannot Afford to Wait for Democracy - World Politics Review",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX093cXppSVRxSk1IekdFb0RZaVU1eWc3YTF6SG5HY1hINW1QNTRtc1ljdkJDT25oMlRmemxSWDZmRjh3X3ctMXZCd3lHZE9jS3JVNGJvYWNLSkQ0Wkt3b1RxVi0zRi1jb2tOdHhVbzN6ZmdkemlHNHhtX2ZyNHdRNjY1Rzc?oc=5",
+      "source": "World Politics Review",
+      "published_at": "2026-12-03T17:44:34+00:00",
+      "score": 54.06,
       "corroborating_sources": [
-        "The Guardian"
+        "World Politics Review"
       ],
       "signals": {
         "source_count": 1,
@@ -206,7 +296,7 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOa05FS0piVjhSS1lPVzJOM016em44X0tWcERtOEN5UjFuQ2JuRVlxLXluNmhjeEZfSTNkbUxOWTEwcnduX3VWOF9oUWhneWhz?oc=5",
       "source": "BBC",
       "published_at": "2026-12-04T16:17:51+00:00",
-      "score": 59.53,
+      "score": 51.63,
       "corroborating_sources": [
         "BBC"
       ],
@@ -221,54 +311,9 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT3hvbE1qQTZOV0lJRi0zYVAwZ1oyR19hd2dJT3VHa1JpZ1FobW5paDhrMHVHdEI3RHZLdGVqSk5hWFJiOVl6bGdwZjhMWXNEQnNGd1ZXY2pyQmNuSGJoNzVkSnIyWEdVaUphbHVnaC15UVRoQ1NWSzZ4WHhFdnI4RTViVWpyWE9kdUxaV1Nub3hQTm9wa2xkY1JYdjVXZVBiRXRXVEtvcHZZR0tFa2ZweTFNaHFjaUZzMHJvcUdEcUdQR0FoOEM0?oc=5",
       "source": "Eunews",
       "published_at": "2026-12-04T15:22:47+00:00",
-      "score": 58.6,
+      "score": 50.89,
       "corroborating_sources": [
         "Eunews"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "f5efd1c223a78888",
-      "title": "Venezuelans Cannot Afford to Wait for Democracy - World Politics Review",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX093cXppSVRxSk1IekdFb0RZaVU1eWc3YTF6SG5HY1hINW1QNTRtc1ljdkJDT25oMlRmemxSWDZmRjh3X3ctMXZCd3lHZE9jS3JVNGJvYWNLSkQ0Wkt3b1RxVi0zRi1jb2tOdHhVbzN6ZmdkemlHNHhtX2ZyNHdRNjY1Rzc?oc=5",
-      "source": "World Politics Review",
-      "published_at": "2026-12-03T17:44:34+00:00",
-      "score": 58.28,
-      "corroborating_sources": [
-        "World Politics Review"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "5add6cbbbecf3fc9",
-      "title": "Borrell señala el poco tiempo para elegir líder antes de municipales y avisa de que las primarias las \"carga el diablo\" - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblk1RGFiMHdSR21fOU05S2JYZTNMOFpuUXpPeDl4NUoyRGVsM2VHQkVKbDFycmFyanc0Q2FjMWU0Uk9VMzhyOHNvcUk0SldxWnQ3TFA1azMwU3Bmc1Z3eW1nb1pBcTNMbzdONmNCai1sYlVvb1ctWWtHOE90R0RpVldKaU82Q1I1MjdabFlRTW1jc1QyeERLZWt5YTN3U1FXbng1Snc0U0E2M1AzdWllUGVEM2pFdnV5QmtLZ2RpNjk2NUxaWWprY1liS2YyaEJ4Y2twc0xDMllEWjdBODJGNXZvbFpPVE8wbzczRWw5Y0JoZGNJdHJQMWlLZkpfUdIBmAJBVV95cUxOOERiTFFjaEVXcDdMM2NWVjNKYzBDUUkyN0NwV0NLb1RCdlp4ZURWSzk0dzhjVWdIWWhkSHQ0RW9zR0M5RkhhT0RkQW9IS1B1b2RqZmMzTm8zRnFZdFJ0Z2RIZG1vRGdzbndnT1h2bGxUMzNZQXF4cVg1MzV0MEJscnF3VzdoWVFVemZqMlgwWWQ0RWtKWEpneTg4SVhxU3Bhakd5ZkRPc19lR0xTMXhhNDBsS2lLMmJkaWhZaTZQTTA3Zk1KdWFQSTh3T3NidzRDSUROdFlQSjUxc1hqSkprLTV1a3B4b3drQjFYNjZVbk80XzlHVzN2N0h2S2kxcldpajdyTUVBbWhSV2NvZFM1M2V3UE1ISGM2?oc=5",
-      "source": "Infobae",
-      "published_at": "2026-12-04T11:17:00+00:00",
-      "score": 54.71,
-      "corroborating_sources": [
-        "Infobae"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "59d88a838db7409d",
-      "title": "Eisenkot on cusp of new Israel government after torpedo attempt backfires - The Japan Times",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVlRxVzdvRk14QUhzSzVzSUpVQW1yZVVvX3lhcWZfZDh2U3JPVjVqaW13NVJKMkdSemxLMU5qWDRpQmVRM2VBcFpDTlN1WUcwaFE1NUUwLTFsS0xsOHFQRFRKWnF3b0JCZkVCUEJpc083Rm9UM3NGbktoYi1ibjM3b3ZqUWF5QXRZUTgxc19BMVBaNW53UWc?oc=5",
-      "source": "The Japan Times",
-      "published_at": "2026-12-04T00:44:00+00:00",
-      "score": 54.52,
-      "corroborating_sources": [
-        "The Japan Times"
       ],
       "signals": {
         "source_count": 1,
@@ -281,7 +326,7 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX1ZaV1NsRjdReG5rS1FSMDBLUEZ5TUFtOVpVb190Q213QWxOdkdJZ0g1Y1M0a3hXakNFbnRyR3lGaFN3X0JDVHdrVDBieDZjOExVVkV4OWVIX3VEdXU3LURRS1o2ZHN5cmMxMEdfdkxRV3RGR1haNGRlVloyc1NmUHhyYzNvejY4c3M2X29GMnV5RmVOMzdqRV9mS0U0eVNPbEpYWG1LNmJUdzBjNEJKcWJKMmpzLWxzdTZlZTk0NA?oc=5",
       "source": "Brasil Paralelo",
       "published_at": "2026-12-03T19:40:33+00:00",
-      "score": 54.37,
+      "score": 49.92,
       "corroborating_sources": [
         "Brasil Paralelo"
       ],
@@ -291,75 +336,14 @@
       }
     },
     {
-      "id": "f00297b93bc1c482",
-      "title": "Opinião - José Renato Laranjeira de Pereira: Política de Lula para data centers exige corrigir cinco pontos - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaUNuYUs0YzhvckVVdUdnUW1IdS1PUVRvNHVzeTF1NFNoXzc3cll2WDQydTJZN0ZZc2lFTHBXZ2V3Y3M1Nkt2UkllMDFOTk44aktzSm5xaHgxNmo5bzRnWW11azNkSGJWRmlwamlITFlLVVdHQ2dZTGY2dE9xcU9RYlVCbkVsWFpXemUtWmtKWHRTaGNIbUZJNVhiMXA3cU5jcWtZLWk3Yml0a2gtbnJIX0ZHeDU?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-03T01:00:00+00:00",
-      "score": 53.21,
+      "id": "a01f35485193c8fb",
+      "title": "Política externa ganha centralidade na eleição e desafia próximo presidente - Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRGxxLU9yQjJOWGlOTDY0bjdVQXRiQkxsQS1TMmU3UTBHYnEyNmIxeHUzQzk5ZWRDbUU3NDN3dzRWR3VYeGlIS1M4c0VIQk5oazJlZ2ZvZTF3eFp4Wnpxc25fNjhIMHgyNm5CMWh6WjRHZEhhNUpReGFGS1pfYXl2NUNsdmpMcUNPVU9sZFNIWFNCeXdSbHNuMEM3MWkzdzdNVHRQSmNmYS10N1E1OUE?oc=5",
+      "source": "Metrópoles",
+      "published_at": "2026-09-04T07:00:00+00:00",
+      "score": 49.48,
       "corroborating_sources": [
-        "Folha de S.Paulo",
-        "Repórter PB"
-      ],
-      "signals": {
-        "source_count": 2,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "840e4579e5cd7dee",
-      "title": "El seminario que volverá a reunir a Boric y Bachelet y que busca que los exmandatarios entren al debate sobre la política exterior - The Clinic",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMklDeHEyNTVUWlc5RnZOU181TEVZZFJvUHI4M2dtRnNvVGhDVERjZVN2MXp2bUVjTjAwOWJ4SWFURHRialZVUE95LW5KQkRHSDh0ZzlDdkNfTEZpU2tPLTlOUllsUjFKZE4tTnJFRmNZQlphN0ZQb3lRWmN3RHdfMlBtRFV5dXhrY1RzekplYUZnd2hSeVpyRWhaV1pveHJoM0xBZDBhR2xDaG13ZTgwYmNmeXZ3MnZOeWtjOVhJRzVkX044M2xLX21qUEh2VGZDUENJRVNSS2pyVUdRWmZDMTBUSFBmaFkzRV9xZFA3V2s3UklzaGo3N0Zxdw?oc=5",
-      "source": "The Clinic",
-      "published_at": "2026-12-03T19:33:21+00:00",
-      "score": 51.3,
-      "corroborating_sources": [
-        "The Clinic"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "777a7d4ba8d0bfea",
-      "title": "Another Boat Tragedy Puts the Politics of Migration in the Spotlight - World Politics Review",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90NU9YSFpZZjF6eXNxV05uLTVmeEctRTBfYVNVTVZTcVRLaDU0cEtYMHRMVTY5ZkRyVFEwMkdQVV9CN1huV3dyVTBMeWp5VWd2aXM0NlZaY0NLSzJzZzVFWWtDa1BIOE15b1lvX3c5VEF2YWY1N1c4?oc=5",
-      "source": "World Politics Review",
-      "published_at": "2026-12-03T18:29:58+00:00",
-      "score": 50.7,
-      "corroborating_sources": [
-        "World Politics Review"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "c0ddfc5862946133",
-      "title": "González Urrutia, el «presidente» aclamado por la oposición, regresa a Venezuela - HolaNews",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFBJZ0lLOFBMTFM2TzJYdTV5THViMHpCeW44U3ctOXdPQ1lHQ24zTVE3SVR3dzVMWEVUazgxaUtkZEF5WURKbmcxSUg0alRwNGJxWnhLNkNKcXItbkh5bURwc2Q2M3BqMFBwN08tSDhQV1piTGp3VlJSSk9fcDlqTW1pb2hkR2VDd0dYVEpKRXdlTGVhYXZMMnJHRThURE0?oc=5",
-      "source": "HolaNews",
-      "published_at": "2026-12-03T18:02:10+00:00",
-      "score": 50.44,
-      "corroborating_sources": [
-        "HolaNews"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "1910a6d5a67ec1fd",
-      "title": "DOJ seeks to revise rule shielding reporters in leak cases - The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeXYzUHNlVDFSTThPbE9LSlJJSmJfdjZKR3Q0c2xnampUTTdTV0dPSU1XNWVySFJLcVRKQUNIQlVwb2dpNS1CTjR5V19hMV93M1Q0cmN2NkthU0swNW5HZEdVaTNGLVNHdkxYQ3liSTVHcWh3elFycXlhUUQ1dnk5ZW95T2pTWlNNSlpJY2lZZC01TjhQMks1RzVIb3pQNTk2bEl2LWNLTElvR04wWXhuSEFXN3gyc1plVHN1T2M4UEV5dW5R?oc=5",
-      "source": "The Seattle Times",
-      "published_at": "2026-12-04T05:49:06+00:00",
-      "score": 50.17,
-      "corroborating_sources": [
-        "The Seattle Times"
+        "Metrópoles"
       ],
       "signals": {
         "source_count": 1,
@@ -382,14 +366,14 @@
       }
     },
     {
-      "id": "4c39440662462e1a",
-      "title": "Politics | Dec 5th 2026 Edition - The Economist",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvVTNZa1JpMnpicnZ3MkttNHdZQWJObXNTazJSbTI4eWpWcF9VNDdsTU5UZFFtaGI2dTFIN1VjZERRQUFITU5PZzdoNkF3RkNiTmxBcjZ2eUdwM0hjcjVQNlJPN2poZm9fbldVdlVIbHUtb2s?oc=5",
-      "source": "The Economist",
-      "published_at": "2026-12-03T13:57:54+00:00",
-      "score": 48.31,
+      "id": "59d88a838db7409d",
+      "title": "Eisenkot on cusp of new Israel government after torpedo attempt backfires - The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVlRxVzdvRk14QUhzSzVzSUpVQW1yZVVvX3lhcWZfZDh2U3JPVjVqaW13NVJKMkdSemxLMU5qWDRpQmVRM2VBcFpDTlN1WUcwaFE1NUUwLTFsS0xsOHFQRFRKWnF3b0JCZkVCUEJpc083Rm9UM3NGbktoYi1ibjM3b3ZqUWF5QXRZUTgxc19BMVBaNW53UWc?oc=5",
+      "source": "The Japan Times",
+      "published_at": "2026-12-04T00:44:00+00:00",
+      "score": 49.4,
       "corroborating_sources": [
-        "The Economist"
+        "The Japan Times"
       ],
       "signals": {
         "source_count": 1,
@@ -397,14 +381,14 @@
       }
     },
     {
-      "id": "a60b7e0aff9b850f",
-      "title": "Rosental Calmon Alves recebe Prêmio ANJ de Liberdade de Imprensa - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUlNzS2tCS0dtSmhWNm9RS3pieVpRWGVYQ2czTzZWNVpjTXdfVEN1VEpGZ3kyZC1aenRpMUlRUEFlSEZiSUFBWDJCRU85cWZ4VThsUnprWV8yWFlEQzluNV9tLXlTN1RKTTAxT05fdGRIMnJDNlFOUm43S29ONUN6UzIweVc2Q1Jld2VKWkt3eFZTWEhKRVl0N3NvVXdoVlVDTlpyNWQ3VnpUUFVtbWNMVjAzWWU?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-03T22:06:00+00:00",
-      "score": 47.83,
+      "id": "5add6cbbbecf3fc9",
+      "title": "Borrell señala el poco tiempo para elegir líder antes de municipales y avisa de que las primarias las \"carga el diablo\" - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNblk1RGFiMHdSR21fOU05S2JYZTNMOFpuUXpPeDl4NUoyRGVsM2VHQkVKbDFycmFyanc0Q2FjMWU0Uk9VMzhyOHNvcUk0SldxWnQ3TFA1azMwU3Bmc1Z3eW1nb1pBcTNMbzdONmNCai1sYlVvb1ctWWtHOE90R0RpVldKaU82Q1I1MjdabFlRTW1jc1QyeERLZWt5YTN3U1FXbng1Snc0U0E2M1AzdWllUGVEM2pFdnV5QmtLZ2RpNjk2NUxaWWprY1liS2YyaEJ4Y2twc0xDMllEWjdBODJGNXZvbFpPVE8wbzczRWw5Y0JoZGNJdHJQMWlLZkpfUdIBmAJBVV95cUxOOERiTFFjaEVXcDdMM2NWVjNKYzBDUUkyN0NwV0NLb1RCdlp4ZURWSzk0dzhjVWdIWWhkSHQ0RW9zR0M5RkhhT0RkQW9IS1B1b2RqZmMzTm8zRnFZdFJ0Z2RIZG1vRGdzbndnT1h2bGxUMzNZQXF4cVg1MzV0MEJscnF3VzdoWVFVemZqMlgwWWQ0RWtKWEpneTg4SVhxU3Bhakd5ZkRPc19lR0xTMXhhNDBsS2lLMmJkaWhZaTZQTTA3Zk1KdWFQSTh3T3NidzRDSUROdFlQSjUxc1hqSkprLTV1a3B4b3drQjFYNjZVbk80XzlHVzN2N0h2S2kxcldpajdyTUVBbWhSV2NvZFM1M2V3UE1ISGM2?oc=5",
+      "source": "Infobae",
+      "published_at": "2026-12-04T11:17:00+00:00",
+      "score": 47.84,
       "corroborating_sources": [
-        "Folha de S.Paulo"
+        "Infobae"
       ],
       "signals": {
         "source_count": 1,
@@ -412,12 +396,27 @@
       }
     },
     {
-      "id": "5d1ef495440d1194",
-      "title": "North Korea Has Officially Moved On From Trump - World Politics Review",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVE4OWZNTnZ6YloxWldXbTNxMm5LQXJwZWVodjJpbDZ5QWxOYmg0RkJ4Ny11eWhaXzFRQ2d6VmFtVE9IdlBZNURxSVdHLThNWjFVZHVUdEZ1bkl2VW9fTHNsTU5UWlRqcGVVeF9TNWZOUmdOclZWNmF4ZGdCRjB2elhiMWEyTUJo?oc=5",
+      "id": "7175ab5a6c78bcc8",
+      "title": "Bachelet y Boric encabezarán seminario sobre política exterior chilena el 9 de diciembre - The Clinic",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMklDeHEyNTVUWlc5RnZOU181TEVZZFJvUHI4M2dtRnNvVGhDVERjZVN2MXp2bUVjTjAwOWJ4SWFURHRialZVUE95LW5KQkRHSDh0ZzlDdkNfTEZpU2tPLTlOUllsUjFKZE4tTnJFRmNZQlphN0ZQb3lRWmN3RHdfMlBtRFV5dXhrY1RzekplYUZnd2hSeVpyRWhaV1pveHJoM0xBZDBhR2xDaG13ZTgwYmNmeXZ3MnZOeWtjOVhJRzVkX044M2xLX21qUEh2VGZDUENJRVNSS2pyVUdRWmZDMTBUSFBmaFkzRV9xZFA3V2s3UklzaGo3N0Zxdw?oc=5",
+      "source": "The Clinic",
+      "published_at": "2026-12-03T19:33:21+00:00",
+      "score": 46.86,
+      "corroborating_sources": [
+        "The Clinic"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "81ed80bfadc901d6",
+      "title": "Russia Votes in First Election Since Ukraine War - World Politics Review",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOblJod1U4cUxMcndPdUlucUd5bDRZRjl5YWxUVjRUSERUdDNNWUl0Rl9RU08yZk15ejVGQnEwU0Z3cXJrcHNrU0dPTGJacGwxWmQtSWdoY3hBbVRROTVMVVRLanZVZy1CX3EzX0RHbjRPNGdSRi1Lc3ctaS1FYjJldk1HeDM4Z3BWOXBBb3VB?oc=5",
       "source": "World Politics Review",
-      "published_at": "2026-12-03T13:00:00+00:00",
-      "score": 47.83,
+      "published_at": "2026-09-18T07:00:00+00:00",
+      "score": 46.48,
       "corroborating_sources": [
         "World Politics Review"
       ],
@@ -427,14 +426,14 @@
       }
     },
     {
-      "id": "0d9ae98732fd2d46",
-      "title": "Pablo Quirno negó haber cuestionado la transparencia de las elecciones presidenciales en Brasil - Tendencia de Noticias",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObElvakJoVzNqaUFwN2lzejFBdno2MzhRX2hPZEFSTjRmakJjR3dQTmx4S0xQODRockcyQmlIVWoyR3QwTWNwc0hoX1lBOUNPTTY3WG92Tk13WndfeDhwb0J4QXU0R3VsbDMwQjFiRFRQZ0dTaFVKMksyaEF4TzFjdEY2LVBNdS1BQlljYnRUYUJybjd3UXhUZTJaTmZZVllGeHc1YlJMZjhoUUxLRVlPSHZwTkZXYnVjeXMtODcxZjY3azZGcm1BYnBNU09DbllsWE9iN093?oc=5",
-      "source": "Tendencia de Noticias",
-      "published_at": "2026-12-04T02:33:00+00:00",
-      "score": 47.77,
+      "id": "777a7d4ba8d0bfea",
+      "title": "Another Boat Tragedy Puts the Politics of Migration in the Spotlight - World Politics Review",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90NU9YSFpZZjF6eXNxV05uLTVmeEctRTBfYVNVTVZTcVRLaDU0cEtYMHRMVTY5ZkRyVFEwMkdQVV9CN1huV3dyVTBMeWp5VWd2aXM0NlZaY0NLSzJzZzVFWWtDa1BIOE15b1lvX3c5VEF2YWY1N1c4?oc=5",
+      "source": "World Politics Review",
+      "published_at": "2026-12-03T18:29:58+00:00",
+      "score": 46.39,
       "corroborating_sources": [
-        "Tendencia de Noticias"
+        "World Politics Review"
       ],
       "signals": {
         "source_count": 1,
@@ -442,14 +441,14 @@
       }
     },
     {
-      "id": "d7641cf91a3561b2",
-      "title": "Chanceleres do Mercosul não chegam a acordo sobre divisão de cotas em acordo com União Europeia - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbnVDTW53WWFZa05Yel9pd2JDeDZyTXZIZE9fempHUE5lUTVCR3JoTFVKdjZ1TWtJN2hBYWltcWp6bkp1WjZhQTNrTW5wUWZabFp4bmh2WmU2RUhkWjB0Z3lnaXJSUDFGbm44XzZya3VGVmsyalJIVWdPbXpteGxIeElTbEw5dW9RNFFPWFBKa0FScTZpU0lwdzR4cGlnaTl6ZmxVR3dUYVVmLTI0VGhjcDhmelhDOFR4Zk1YeFZVZm56MkxhaFNLa3BCX054RUVoMkR3WnRmWUJoaHF3NU5uVA?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-03T20:41:00+00:00",
-      "score": 46.96,
+      "id": "c0ddfc5862946133",
+      "title": "González Urrutia, el «presidente» aclamado por la oposición, regresa a Venezuela - HolaNews",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFBJZ0lLOFBMTFM2TzJYdTV5THViMHpCeW44U3ctOXdPQ1lHQ24zTVE3SVR3dzVMWEVUazgxaUtkZEF5WURKbmcxSUg0alRwNGJxWnhLNkNKcXItbkh5bURwc2Q2M3BqMFBwN08tSDhQV1piTGp3VlJSSk9fcDlqTW1pb2hkR2VDd0dYVEpKRXdlTGVhYXZMMnJHRThURE0?oc=5",
+      "source": "HolaNews",
+      "published_at": "2026-12-03T18:02:10+00:00",
+      "score": 46.18,
       "corroborating_sources": [
-        "Folha de S.Paulo"
+        "HolaNews"
       ],
       "signals": {
         "source_count": 1,
