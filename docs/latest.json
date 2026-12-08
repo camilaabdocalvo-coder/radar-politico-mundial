@@ -1,19 +1,200 @@
 {
-  "generated_at": "2026-12-08T02:10:12.857833+00:00",
-  "next_update_expected_at": "2026-12-08T06:10:12.857833+00:00",
+  "generated_at": "2026-12-08T15:34:14.430174+00:00",
+  "next_update_expected_at": "2026-12-08T19:34:14.430174+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
+    {
+      "id": "99b6d0643a0b5ae9",
+      "title": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-08T14:37:12+00:00",
+      "score": 82.3,
+      "corroborating_sources": [
+        "Reuters"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "0a6eba55d17b43e2",
+      "title": "Far right takes power in German state for first time since World War Two - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
+      "source": "BBC",
+      "published_at": "2026-12-08T12:47:17+00:00",
+      "score": 79.43,
+      "corroborating_sources": [
+        "BBC",
+        "The Japan Times"
+      ],
+      "signals": {
+        "source_count": 2,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "be623346752b5dda",
+      "title": "Brasil e Alemanha promovem diálogo sobre política externa e cooperação internacional em Brasília - Brasília in Foco",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSlNCdWVmTk5NZFVBeWo1RGszeGtHUnVTNW1qVXRQOXF5NUd2M0VtUnFnV2dDMC1xaGE2TjBZSmxrXzhVYndkaHhKeGxpYVVibFREZk9ZdFQ3SjNoVDV3OU5ncWFZT2hhQzNFNElwazcyaHlwb1dWRHVOUWNIc3N0YjNNX2REU29Rc05JbGxfRWtsX0tNdTJNQzIxM3VtYzBMd0xkc2xhRmk0bHRxcm5BdFNNVUJpNHAxbi1VNW8zbkw4QQ?oc=5",
+      "source": "Brasília in Foco",
+      "published_at": "2026-12-08T11:59:28+00:00",
+      "score": 71.22,
+      "corroborating_sources": [
+        "Brasília in Foco"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "9473c9eb80d4a816",
+      "title": "Against the Straw Man: Defending Realism’s Place in International Relations - Oxford Political Review",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcXk3SWprQkV0dnhMTmVxTmVQd3E2Sk41VHI5R1BqTHdzNDVJZ3JBZkU1WlFmRkc5V0pIaWdUMFJWazhPQmNQUFlLNlM5cFpBRVFEZmgzOWpTNmJQeldrd1FHclpIRnlLZTd5dnFVaU5BNG00NnZqaUFTT29zZjhpa0xxSjVVeUp6ckN1MHNvZ3I1WWI4M1pFdGMzem5YTmlsTkVEWkxoM3hlOWtiVHl5LWtYZUNsV096U2FR?oc=5",
+      "source": "Oxford Political Review",
+      "published_at": "2026-12-08T09:30:38+00:00",
+      "score": 68.5,
+      "corroborating_sources": [
+        "Oxford Political Review"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "62b075a931501b56",
+      "title": "Os Artigos Federalistas, a 14ª Emenda, a “Causa Perdida” e o revisionismo tóxico do Brasil Paralelo - Brasil 247",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM3FtQ0RMQmctc2xMcmNDY0FFWC1rWVN4WDZyWUY0TEc4YmRtZ01pT181d2RQYUFXb2VOTDhSdHk3b0poaXBmYzBrLVF0QUhRYnkzYjNuNms3azBCX1JSWDFtcVlqN21IT0RYTzZiUmRTQ3k5QUFUUGlDeHMtNEJvdEUwNTByaVA4bTZIRk5ubTJsVlhmVzNEOWE1SXRaRlZvUV92VTdiWTZSQ2l3MDk4M25MY1RFdlRFSHFBRGpndGJNaUJVc2c?oc=5",
+      "source": "Brasil 247",
+      "published_at": "2026-12-08T13:43:03+00:00",
+      "score": 68.22,
+      "corroborating_sources": [
+        "Brasil 247"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "79b640a6d18d9b3a",
+      "title": "Global Arms Industry Revenues Hit Record $766 Billion as AI Firms Enter Top 100 - Politics Today",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05eW1mUDh2RmtKWUU2cXROTHlPU2t4aDQ0U2Q0ZXczR3ZON21YZGU2LTQ4aVNpMTRzRG1MeWFTYUFDRXBhUHk1WVUwdFduS2FvdGdwQnhOSmY5dVY5Q0JrbV9nb0pheWozYW9N?oc=5",
+      "source": "Politics Today",
+      "published_at": "2026-12-08T08:57:00+00:00",
+      "score": 67.92,
+      "corroborating_sources": [
+        "Politics Today"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "ba0c91764e7b8171",
+      "title": "Lula veta projeto que equipara síndrome de Tourette à deficiência - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRkVSVzJxYzZVSUVsemJtRW1fTjN0SGYwTmZfeDd5UFNqTWUyNjFOYlJRSTUxOVBsemJsVjczRlNSV3pnNmd0cnpPSzhQZWFCbGFUOS0waU5FMUpTQnBtTHNvWk1mYmxsZm1acHNUY0FrYnRuckl0SXJWUkhjM2xfZ21KZ2pSdU8wRFJvb3Uwa0ZNeEpKcUZlNG1MMUVVNlZiZDVmRWZFNnRNbXRfaU1SNVJCWHpKUQ?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-08T11:03:02+00:00",
+      "score": 65.17,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "b5203fdadd3d3f10",
+      "title": "Governo apresenta PL que taxa big techs e eleva tributo dos bancos - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaE9nT1RNYUZqOUstOVZKVVFqanUwem54MHVtY21ZS1gwTW03d2pMY1pRM0FJcWhsNUloTUxZVTAzSHRHZGJMNjQ0cVZlbjhTMThJRkpJLTRXNGJJWHlTVV9QbndTbUtBZmNJTW5Db0lIdFN5d2NJNXV1MDh5OWs4SDg0YndTSEF4aVFGR3FPMWxmLXJKazlZdTVTQnpEckI5endPTnVQcHctTXVWdDB2Yg?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-08T02:54:56+00:00",
+      "score": 65.14,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "3d7847d0f8187510",
+      "title": "Lula quer novo presidencialismo de coalizão, diz João Paulo Cunha - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ1l6WEhPUXRES0cybjJVbm9MRXFnWW1TdGhLVDZSVVhiUElTZkk4Ml9nSjUxWnltUDJZRENERzVMVVYxVVRoQnh2bkZLRTg1M2I0LUh0RnMzaVZfdTVJSWNfemdDQldFTDBtLUpDNHpGNWNNeEFzaXh4MjVFYWh6aGlVWHN1bGdIX2p2VG5XYUU2R2hWb081YlFvSXREaEU0RTFYS0pWZGJuQ1U?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-08T10:54:04+00:00",
+      "score": 65.0,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "c38aa06e187c7e50",
+      "title": "La política exterior que España necesita - El Confidencial",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXk3c2dTeVlublhxMFZsZW83emh1czNXbXdfLUJyTXhkbkpxRVlESzRjLV9lVDhxaEJGaks2NG1BNTQ4Zmw1Z1lMRndRRC0wWEExMk5OSzVuMENuU1NIWWd4MVdtTlNMOGQxMlhwVjlnYXJoeE1WTmU3NGpwdXdGNWhOcXZnZS1EQlJSaDJHb0JtMzNzRHh2bTlzemtpZ25OeDEzcnRBMXdDY0x2aGxONnVsRXh5MHpXTjRObWpfdw?oc=5",
+      "source": "El Confidencial",
+      "published_at": "2026-12-08T04:00:00+00:00",
+      "score": 63.11,
+      "corroborating_sources": [
+        "El Confidencial"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "826b88b83970ded1",
+      "title": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRWNLeTV5bDF4QUhSYmNQS0I1ZUFObWNIT25VeU9EYnhLS1k2U0Y4QzhoaVdJUEUxYjVUa0RSWDg2TWRhS2FEN1ZXX3kxYllzNFNIZEN3TVRKc2tkZWhCY0FYc2QwMWdOSUM5MWZabmJsUzJBdnppRDFOdlMtMzNiLVhST0pxRGFILUhFMnIyS1hJVE50QlU0c0diZUF4WUxx0gGmAUFVX3lxTE5wUVY4SERXdGxSVURrSWlKQ2d1OUxaY2RiZ29fVHlKNmcwdXBXUWR3WkVpS2RuSUNKdGt4bW1fdkFrSkwwZFdnbHRzNURYUGZYWnNrRldicmdvSElwbGpuajBna2RXTHl4WVpxdG1YRWdFYUdDanlTekpSb2E5WTNOSEJSTUZXbGxaTjZKUXNnbWRLQTNPUjd5UjFwaU9ZTTUxX2txZFE?oc=5",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-08T11:16:27+00:00",
+      "score": 62.41,
+      "corroborating_sources": [
+        "Al Jazeera"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
     {
       "id": "04ce7c1fdb60b8a6",
       "title": "More than 100 states sign declaration to uphold rules of war - The Japan Times",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNnlpU1BCOHBiRUpIMFQxM0ViUUFSeXAwU3NJakw2cEkyMTVwdWlpb2U1ZV9aeWo2eUpudDVld2NROE1ZRERoQl83WVQ3Um1VSmNwbGp0bldVdFRLcnAwTS1QVmYtQ1d4bmhCTVAxaTJ3c2NnWnh2bENXWl9YMmxmb3M5MlA4MW8zeVl2U1pTQld2MnRGWkRfem45RjdlbV8x?oc=5",
       "source": "The Japan Times",
       "published_at": "2026-12-08T01:10:00+00:00",
-      "score": 74.24,
+      "score": 60.64,
       "corroborating_sources": [
         "The Japan Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "7ac62e10c8a49432",
+      "title": "Search for Malaysia Airlines Flight MH370 Resumes 12 Years After Disappearance - politicstoday.org",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcU0waHV0UjNpTW1fcEl0aUVPS0NMLTRSQS1faE1fUFhVLWVTZDMtdDFmQnByOTZtWTdiQ2o4Q2FoMUVDYk1CeHhJY0h0bVNkSWdxM05mOG5jRWZPNllQc0hXSmJ6b3BnbnZ1cjBsTmRpX1B5ZkJUVG01UEhieGpGNU5DOWxoNzVsZk5IUmVxcEd2dnNmZDBsRDUzM1l0bVNwVjVPWXFLSQ?oc=5",
+      "source": "politicstoday.org",
+      "published_at": "2026-12-08T09:05:00+00:00",
+      "score": 60.06,
+      "corroborating_sources": [
+        "politicstoday.org"
       ],
       "signals": {
         "source_count": 1,
@@ -26,9 +207,24 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41WjhNQUswWmlSV3Q1UVZ5bWQtMTBQSkFGdGtyVUpCVGZLSmEyWm9Od0FoaHdMYlV2cnFUcXNYTElsRm5rNnktTURCTGRjdVdWTjJ6Nw?oc=5",
       "source": "Nippon.com",
       "published_at": "2026-12-08T00:00:00+00:00",
-      "score": 72.84,
+      "score": 59.68,
       "corroborating_sources": [
         "Nippon.com"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "6e246ee900bfc80c",
+      "title": "El fin de la era Netanyahu pone a prueba la alianza de Milei con Israel - Perfil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZXEweFhUUEI3RGc4TzFzVFRLUFhwT2ppeTh2STc3ZmZ6bm1NdHJ2anJ2dHM5RUN6dXc3X3JZRTNRMnVsYUNMWGRTRzRtZDJCMXdkT2Z1LWo3NmY5U3RjamRqVWFsbWt3X05mZFJPX2tLTWRzMU4zM3ZuZUVLSmVCRkFNNGZFU0NLLUpheUlfekFoQTBKRDZveTRpZDBqck83SFZaOXZCdXFmRHFrbHZSbUdhcEdwcGFTVnM5UFdB?oc=5",
+      "source": "Perfil",
+      "published_at": "2026-12-08T08:32:51+00:00",
+      "score": 59.5,
+      "corroborating_sources": [
+        "Perfil"
       ],
       "signals": {
         "source_count": 1,
@@ -41,22 +237,7 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeDlhcjhmX3YxMGZCMjRNTzRhZmR4QVFhVlJFTEVUV1lWMFpMTGZIZUswNk1ReXVia19TdnBGWHhpcWR0WXAzb1p5QlRyUENfeXRBTEhaNWdNOHN5REtzbW92V3JxNVMtUWV2ODBtbU5DT2pfMnF1Z2FYOUJfTWx0NUlKMkItdlczblBnRjFQRVNQWTNqd21BcGExZnpiQjhzT2dWNw?oc=5",
       "source": "CNN",
       "published_at": "2026-12-07T23:45:56+00:00",
-      "score": 72.57,
-      "corroborating_sources": [
-        "CNN"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "364f079ad167d2d8",
-      "title": "Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down - CNN",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0hUTk1rcGdDeF9IT2kycEJRcUxReGZTQl9zbVNEdHpOcUU1dnVuMFkxbENOYVVTOW44Z0NzdVJ6d094dTJ1cTZrYnk3MV8wUUs3dm5SZWNydkFCeWJYYzRvOHpVLXRLOWNOOEtJVDdoLVJPQ3lhczBsLXFmSEpjYg?oc=5",
-      "source": "CNN",
-      "published_at": "2026-12-07T19:34:34+00:00",
-      "score": 67.94,
+      "score": 59.49,
       "corroborating_sources": [
         "CNN"
       ],
@@ -71,9 +252,39 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfX29BUFJaZWhDaEczLU5kYVFJY3dPbFF3YUZxckhLNnJVd3pjQnF1WEtVUXkxMG5XSFpuSklUX0FjRjhOMlA2ZHMtbjJ4WWhYN1M1c1RNWFNhU0U?oc=5",
       "source": "BBC",
       "published_at": "2026-12-07T09:34:52+00:00",
-      "score": 66.86,
+      "score": 58.04,
       "corroborating_sources": [
         "BBC"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "364f079ad167d2d8",
+      "title": "Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down - CNN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0hUTk1rcGdDeF9IT2kycEJRcUxReGZTQl9zbVNEdHpOcUU1dnVuMFkxbENOYVVTOW44Z0NzdVJ6d094dTJ1cTZrYnk3MV8wUUs3dm5SZWNydkFCeWJYYzRvOHpVLXRLOWNOOEtJVDdoLVJPQ3lhczBsLXFmSEpjYg?oc=5",
+      "source": "CNN",
+      "published_at": "2026-12-07T19:34:34+00:00",
+      "score": 56.3,
+      "corroborating_sources": [
+        "CNN"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "0fff25db1cf8ccd1",
+      "title": "Eisenkot’s High-Wire Act - World Politics Review",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZzliNWhhcUoxbVpLX2g4emg5dENWMllDS0NmTEtEXzFKdk9EX2gzaEZQcTJhM3I3Z2JuRFEzMWI2cnNaQUw3UDVHa0dBd3BIb2VOS00tbEYzYVN3ckl4QmRHNVZXdEtnS0hZX0xCSExZNEVXQTR2RWJ3WHJyY19nWXhhbjZVcXc?oc=5",
+      "source": "World Politics Review",
+      "published_at": "2026-12-07T18:39:34+00:00",
+      "score": 55.65,
+      "corroborating_sources": [
+        "World Politics Review"
       ],
       "signals": {
         "source_count": 1,
@@ -86,7 +297,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZEkyMEtDU1RpaklGTGZqVF9wclZQZkJjejMwNGZLaWJJTS02Q0tCS21KZzVsMVlIeHVQRFRRQkZSZkkwczVDUmF1elBMM1EzM05Ka2R6SS1YQW8tbWVpdk5OeTBrUGZaYkFrU2prbjFiLWF1NHl2ZnBmMDlTNXIza1d0Q2VJc3hzVVp3X0tHTldDVWdoYUtPRDN1WXlLMDFPQXBVaVJnQ09NRFVfZFU4Mi1zakduTjBLVkhZOTE3TVFnVlE?oc=5",
       "source": "El Periódico de la Energía",
       "published_at": "2026-12-07T17:34:15+00:00",
-      "score": 65.91,
+      "score": 54.9,
       "corroborating_sources": [
         "El Periódico de la Energía"
       ],
@@ -96,14 +307,14 @@
       }
     },
     {
-      "id": "fac376689a36b0d5",
-      "title": "Milei posterga el contacto con Feijóo y refuerza su vínculo con el líder de Vox - Nexofin",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWXNYRU4xM1l0YWxnaVFORnBBbVYtVVhVNXhfVzYtZDBNVWc3LWVDajZ4dWxhc1lmZEZabUxnNkdwdnlxYnlyUEttNXJPTVNPdkFxcTdYRVlpcy1KNEJBVDQ2WGVkTG10QTl4VVloc00tT1dCVF9lczc1eExTc2RtbzFieU1JLVhLQU1nemlldUx5dkxTcUg2bVBLSmZmTkZYbUxnNzFKdFU1N3J2MVdweEhXNVFCdGRDVFE5ZmFR0gHDAUFVX3lxTE5Od1RGWk9weFpOYVBIejkwcUZVLUo4U0Y0OWE1RVl6NE1PdlM2QTFDS01BdzF3c3dtYy0wblBRc0g4cUd0VWZVbjlPblhpOXo4aVAtV2tMb1BsSlM5MXE0cEctTnV3ZFdmbUlBMnI2bnU0OFZ5bERQTEk1U2x3MnE3TUhkVjNfMVlLenNodEFpTWdla1Rkdk1pZjhyRFFIazlFSERXYjNXTFQzVXFKV3FpSzQ5X0RjSFZzZzZ0X0h1ZHBUYw?oc=5",
-      "source": "Nexofin",
-      "published_at": "2026-12-07T23:45:24+00:00",
-      "score": 64.56,
+      "id": "15f12b7363f6897b",
+      "title": "Javier Milei dilata el contacto con Núñez Feijóo y refuerza su vínculo con el líder de Vox - Tendencia de Noticias",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOclN0SFhSZXZoUW9OTzBzVTdHWmZSUHV0TVpOazdVS1haU0psSFdyajhSTUlhMFpubGM4UDR6b1lvU2hpR1RHUUFmQzB3ZEdvZEFFcW5DeDc1RVhoM3FKZGd4SXNrOVNUZTFDdnYyZ3VDWHdnMTBkMU44Z1h3aG5lSTlEdXhlb2lqM0w1dWdaWWxDZGpqdzF0STdvbjRhTHNPZ2g3NExoMUMybGplcV9oQ2NsMkdXSklIQWVoMFBYNnM5SXN2aVdzWHc3RHBBV3M?oc=5",
+      "source": "Tendencia de Noticias",
+      "published_at": "2026-12-08T03:43:00+00:00",
+      "score": 54.85,
       "corroborating_sources": [
-        "Nexofin"
+        "Tendencia de Noticias"
       ],
       "signals": {
         "source_count": 1,
@@ -111,29 +322,14 @@
       }
     },
     {
-      "id": "676c5afc4219d6db",
-      "title": "¡Claudia Sheinbaum entre las 100 mujeres más poderosas del mundo 2026! ¿En qué lugar del top 5 se encuentra la Presidenta de México? - W Radio",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVERPMUNrWlUxTXkwOVRtV0dGNTBJdnJMUmVxLVJtXzdaOUZxV2sxYm5MQTZfemx1VFIyMXQyNVVLZ08wVHFPVzVtQzZ3M0xWdElyenBOTE9lVVVfSzcta1hxVW9IOE1YNVJhR00wb2pBcUpWM0llYmxvY0xfaWNRZ3V3S2laQlFRYkpUQnpkVDk2Zjk4dTVqdDJTUV8ta1gxdE5QTjJ6YmRqNnBubGhmZ0xfVXBhRzNQOXlNNVFocnJGajZSeThMZXRfd3FtT1MzbC1RTmlXVXFpVkc3ZDlwWkhlRU5HTUpuaWY4ZnZkdmdQREdP0gGIAkFVX3lxTFA4THVKdnlqTHk0cTZjemFVb1VubkM5YkIyZ2RzQ2x1QjQ1eElpWm1ydzNBTzl2UE1mNFZtcHFRWG9Belh5eGxZVXQzUUo4VWE5d2FjbUpfWWxvSS01RXB5MlhvQzZiMWQ5WUNyTVRfUXFyUVJwXzB0Q3lzRzYxYXVZY1hZZHV1Szk5Tk9UTDZPX0YzMnU3NEs5cEc5WXVQZXFrallCeVhwU3VjM1FtMzROUE1Pb0tUcF80VWVaMVVkRG5PNXRYai1DX3ByY19WSmhuR3JILWZhbkJ0WW1uSFZ4RW5tY2NjbFNmNV9OeWdhWnZuOGtRbFZocmVDc2xQeFpBS3VvYW0xNQ?oc=5",
-      "source": "W Radio",
-      "published_at": "2026-12-07T22:43:17+00:00",
-      "score": 63.37,
+      "id": "3d90b833b5d32e1b",
+      "title": "Delcy Rodríguez destaca la captura de Maduro como un cambio crucial para Venezuela - Cadena 3 Argentina",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPXzZYTHAwZE5JUE9NSVlWdFVOQUJIbzg2Y25OZFNsdFcxNFBSSW4zemVUaWFjYS14LUJDOHFmcDljRG5xTjh6S21xTDdTVEVzRGVHMnBBR2l1RkRUZ294VjVHX2hnbXdXVExlbU1RSlZiSm1EWTl5UkQ5YUN2YkQzbDNYRVBZNTNoNzRUaG4wMlBYRmd2aXF4V0ZfUExVTEFLa3BHLUE1c1lQRlc0T1BTaEFidUxXaUhQZjFGR2syNVdoNnRJUnfSAcsBQVVfeXFMTlhMSnFlOWxuN3F6UTVDa1BzWlJ3aGJhTFkwZlVTQzA3anR4S3UtdTA3RGxoQy11Tm9GdG5DNzRWYVlnUHBnTWhDLWxEV29GTnZQVkFqLTB0cG4xWmRobl8yYkU4ZHNZTEdQLUpmemU1aVA0cnozakQ2cFdOcVVLUFNqWUxwZzhXX2h4OWVqZEppUi02RXhzcmVRZ3lmUjNqeXVPaDJUY0V1VjdPTVZGX3ExWXNvT1RkSVJXN1RhWEpyZXVkLWZUZ2xBdms?oc=5",
+      "source": "Cadena 3 Argentina",
+      "published_at": "2026-12-08T03:16:04+00:00",
+      "score": 54.45,
       "corroborating_sources": [
-        "W Radio"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "39bb1e5cc14ed632",
-      "title": "Iran, Emboldened by Trump’s Midterm Defeat, Takes a Hard Line on Hormuz - World Politics Review",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50OHpHLTNBZnRhQVNjcWdDRUQ1c0dlNGJLSHJFajM5T0VQQzZHMW9SMnl0eXBjYWdHWC15TFNoTi16b1dmQ2s0OTJWRW5DTm9Sam5xeWxXXzd6N055WjFHMFUwNkxSUy0zMGcyal9QQXVMYmFra0dTS01R?oc=5",
-      "source": "World Politics Review",
-      "published_at": "2026-12-07T14:42:11+00:00",
-      "score": 63.2,
-      "corroborating_sources": [
-        "World Politics Review"
+        "Cadena 3 Argentina"
       ],
       "signals": {
         "source_count": 1,
@@ -146,9 +342,39 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdVVlcG1EbG8zbzFlRm5jdW9EOHBvckd2MUpHbTBXVUp3WVhuYzA1eTFZaEpIdW14bXNjaXRVamxRSWlpOEZ0RDVCZmFoaDRyclNHaG5fM3FJRFhxQVQ0TUhhVk1RdTUyNm5YdnZqRVlTTDNQVVBfTzdBYjJneGFRcV9RYmNCTG1NeFlGRjNlQXJjTmlTNmphNC1pNmNLZXlQWmk3YmU3VEZiYUVrb1hVZy1nS1IzaFp6amc?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-07T11:14:35+00:00",
-      "score": 63.2,
+      "score": 53.96,
       "corroborating_sources": [
         "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "39bb1e5cc14ed632",
+      "title": "Iran, Emboldened by Trump’s Midterm Defeat, Takes a Hard Line on Hormuz - World Politics Review",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50OHpHLTNBZnRhQVNjcWdDRUQ1c0dlNGJLSHJFajM5T0VQQzZHMW9SMnl0eXBjYWdHWC15TFNoTi16b1dmQ2s0OTJWRW5DTm9Sam5xeWxXXzd6N055WjFHMFUwNkxSUy0zMGcyal9QQXVMYmFra0dTS01R?oc=5",
+      "source": "World Politics Review",
+      "published_at": "2026-12-07T14:42:11+00:00",
+      "score": 53.03,
+      "corroborating_sources": [
+        "World Politics Review"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "1240a4270aa3801f",
+      "title": "Venezuela, una transición sin calendario - Política Exterior",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWlDY19SNU9WWWVwS3NXTlJLOUVaa1JyMzl2c1FfRjEzTk43bS00ZFp2ZVhEQ0tfb0Nwd3VFd0d1Z1RiekY3RzZZUkVZVGQ0eDRVcDlHNWhGaWxUd3N1LUlmYnduU1JqSWNpM2Rhei1WaGg3QUZVbDBhSzJQbmV2ZHZuQW5ma2tuY2c?oc=5",
+      "source": "Política Exterior",
+      "published_at": "2026-12-07T13:53:50+00:00",
+      "score": 52.53,
+      "corroborating_sources": [
+        "Política Exterior"
       ],
       "signals": {
         "source_count": 1,
@@ -161,7 +387,7 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaTJhT0FpYzFSZ1pmbno5WkdnV1pvTnhBUU5ZZE16VkVuOV84ZVFxM2dINF95NnZtanJuRk90ejF3aFUwVE9oSEtselpnSTRwRmh1SEZJb0h4N2FzNDBaR0pFQ2JSaHN2Uk9NSU5VWWU5WURQUWhQWnhzbDZTcUFLbw?oc=5",
       "source": "World Politics Review",
       "published_at": "2026-12-07T13:30:00+00:00",
-      "score": 62.13,
+      "score": 52.29,
       "corroborating_sources": [
         "World Politics Review"
       ],
@@ -171,14 +397,14 @@
       }
     },
     {
-      "id": "7736521017e67d4f",
-      "title": "¿Qué hará Westcol, el influencer colombiano, en un foro internacional sobre América Latina? - Minuto60",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSWJVS29BUTNibTVSVjhXQnJHZ3JyYXVtVTd0ZE00TlJhUUVVRUlIaWhKU2l6UUtOTGlRQ3A5ekI1SEtLUXdoTUx3Z0dsM3kzUy13RFBpeGNOckoxbmZIVktjdWU0bkcxbUt1U3J4MlZ3Q212TmQtVE8xd2FOQ0lRcVBkVXJpMFI5QlFmRWs2N2NCdER5RG9xWmlVRFZ4YjRwTE5HVmo3U2ItM3hwdVI5bTRB?oc=5",
-      "source": "Minuto60",
-      "published_at": "2026-12-07T20:15:20+00:00",
-      "score": 60.66,
+      "id": "5dacb854be5ccd92",
+      "title": "Saiba quais gastos Lula pretende cortar com ajuste fiscal - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlNwNmxsMzRqcWJnaFB3SlNSWFpYMTdiVXAzZlFNRzl3SWRqSGxha0lhV1Z6MmROUzU4X1NkWGdqNFhneE1fb3diSHAtNlUzdUtQdkdrOGZzMHd1YjJ2SnRTQmwySy1WNmVGOUxraXR5bWpyNzhFVmMycHZxakpWMHluQzAyWlhPS1Uyd3loVU5mM2JaM294LTNEdk8wY1kzUV8w?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-07T19:30:10+00:00",
+      "score": 51.25,
       "corroborating_sources": [
-        "Minuto60"
+        "Poder360"
       ],
       "signals": {
         "source_count": 1,
@@ -191,234 +417,9 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczNVb3FScDZMdldPLXJaaDVmNEc3U0p2bUNJVDlwVEUweUZYQkJKbXJBSXV4cmdHRjQ2dFdIVXBLTEFrejNpcDg1S04zQzBWc2puTTFFR0tCSVFsaFo0M3V2cmJPdzF2NmdmR0N0b2E0bkdzRXA4SFVjbzFQOHpwdkQxWEluWkJRSkpQUlJxaGhXeXhD?oc=5",
       "source": "Informat.ro",
       "published_at": "2026-12-07T09:30:28+00:00",
-      "score": 58.8,
+      "score": 50.0,
       "corroborating_sources": [
         "Informat.ro"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "51ebd3bf1e161982",
-      "title": "Israel's Eisenkot says he has formed a new government for parliament approval - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSmpLVTJrNlJMVlVkcUc1UmFBcjJGYTh1UVRXZVFMbzg1VlNENVVaaE95b2tnY0ZFQVNGQ25mNnJqOFRMa3ZzSE85ODNsR0xvM1h0cUdHMTZMb0dmbDZzT25KVjhQTE5qeWJybVd6elpsc0pQNEp3S3NQYkoyX283R1F3bzJ1MXRxSTRaZzNZdGcyTXZpMTNVaFR5dHlfcHl5U052Ty1pcFE4OFNMei1YLTN6MNIBuAFBVV95cUxQSDd5NjhDSTZRVlctVEJtSDV3SHpnZk1IaTU5ZENhOUlGcEhJczdIYW4wZmFpd1diNGV2Q2t6UlhrOHQwWE1BMnJFdWxoR3JCbHk0UXRWc012YktEN3VvVXRjSkhjY3F3ckpkbzFJUmRNb1pURlBaVGI1WU1nM0pZaUpuR2RFNzl4NHpTZmJFVnU4YWlZOTZHclJRODBjOHdsVTV5cVotRVlheUF4MHIxRlhIRkl3dmNn?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-06T21:19:11+00:00",
-      "score": 58.67,
-      "corroborating_sources": [
-        "CNBC"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "dba51b676429d30f",
-      "title": "Pablo Zurro y la interna peronista: “No hay acuerdo sin Cristina” - ANDigital",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU1RYSnlrcnA1Q0ZpOW1MN2NQc1BBUEw3NG5PYzhTZkM1OFhIVC13dUstSE5HQ3JTLTlvYVYzeHFOcm42UTR1ZmpneTMweFNzWHZXTGdnSWtnUHloaEI1N2J0X2o0NE5aaWtydTVLSnVhenE1X3VsdzRWdGRNMFllU051akJEVlNyc2VtZEx2WS1uU0liMUcwUDA2aUozM3g1SFE?oc=5",
-      "source": "ANDigital",
-      "published_at": "2026-12-07T17:36:36+00:00",
-      "score": 57.95,
-      "corroborating_sources": [
-        "ANDigital"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "15e44831f7eb030d",
-      "title": "Poder360 migra para a Magalu Cloud - Baguete",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DYUswdktuak1VX2VhR09UcDRkb3p4SE9JYWRsNGVNTDVodm53NWtTRkpscURpelV1MnFzMm1xbWV3bFNTMEF0cThxMnp1WmZvcC1kSFlJYjBhT2RRdHZ3RDhSZTVFaWdlVXg4MmN0RzVIM043UVpBUU1R?oc=5",
-      "source": "Baguete",
-      "published_at": "2026-12-07T14:17:32+00:00",
-      "score": 57.83,
-      "corroborating_sources": [
-        "Baguete"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "c3f067f45634b965",
-      "title": "Gobierno anuncia expulsión inmediata de “Pablo Escobar de Goiás” - La Patria Bolivia",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkpWY2wxaGFjcks4aWJJOXlBODhOLUdVdXJPeUJ0MHNfNU5wWXBCRHVyVWlUZ2JJX0RnOGV2OTRhYjN0YTd5aUxDbGF0aUtZY2ZLNmVLY2RvRWtZZ2pXWEgzSWNUdm1kQXlqT1FwMDFkRzdhTnVQNm5BU19DZzd1ZGF6dVl4VFZncFYzTEZEcF9Hdks4YjNSajlvaGtORzdRQXFkT1NGLUdBVGM?oc=5",
-      "source": "La Patria Bolivia",
-      "published_at": "2026-12-07T16:40:08+00:00",
-      "score": 57.04,
-      "corroborating_sources": [
-        "La Patria Bolivia"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "9ad587df0c6b7879",
-      "title": "El alcalde de Toulouse se niega a recibir al embajador de EE. UU., Charles Kushner, acusando una injerencia en la política francesa y una política exterior brutal - Informat.ro",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPalVXZGtqcm9XcmQzMTJ3WGFZSFBZRW0tb053aVhuclloM2ZJaUVsV2hkZXkwVU82Y0NoZDBKaHdLRFlQajBqRjd6T21JazFfWDBWZnpaR3N5dXZ3MTc2UjBqUFBDSEJDZWprNjlCa1E4VDA1SmtKakVFak9RU21ndVdwVFZNLTBqbnJmemdmOHU2aEh2elVyLU4yZ1d6b0gtSk9ESTFLV2RIcXBmWGljMXZfODlRRDQ?oc=5",
-      "source": "Informat.ro",
-      "published_at": "2026-12-07T07:00:47+00:00",
-      "score": 56.91,
-      "corroborating_sources": [
-        "Informat.ro"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "269ff362dadfef86",
-      "title": "Nueve acontecimientos que impactaron el escenario político internacional en 2026 - Caras y Caretas",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSks4NktWRGdPbVRRM29ycU9PYmlxeEMxaWZMUTVNVjNyVkdHLXVVblNSRnBsblkxTjVsaXRnb0o5LTN2RVc2aDIzUC1fYl9qNnQtZ1J4NDJYb2V5bEp4elhRY29lV2RET1lNM28zVnVTM0hPdFdtc3JNSGI5cm0xQzJNbUozSTFUTjlpa284MUpLUHNRTHc3bmFobXNQQWg2OUZqRWxGT05TcGJELTRqejcxdDdLMjJOMVVYdjRvVXhZSWNxM0HSAcsBQVVfeXFMTV9VNVI2aWN6cDVLM2UzWkVqVW1wLWZPRUNPQmRpdHp3MFVpSWMyXzlCbkIxU096VkVmcTNRZ0JGSjVDQ1BvYV9mMERGYmlyallXWGNuT3BLYUhGM080UU5RQnc2cTVaTkd0NmRwZ2FwYXJGejFZTUE2RjBLVERNN1VhaV8wLXA3TDkxSFcteDZDclVXNnBmVmJYOU1fRzlfS0JmTnRINndzLU03NG9yT0ZIQTVaQzZ3b0RMRjNqam5EOGM0YlBzNGE5Uk0?oc=5",
-      "source": "Caras y Caretas",
-      "published_at": "2026-12-07T15:51:00+00:00",
-      "score": 56.26,
-      "corroborating_sources": [
-        "Caras y Caretas"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "4e25cab4d4dbd958",
-      "title": "Who is Gadi Eisenkot? The ex-war cabinet member set to unseat Benjamin Netanyahu - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcU4yNFd6RjF1dXp2SEh1X29mT2lrcFlnenVjZV9TT2Jtb3F2QVFPTGhNTGdPT2V4NDZPeWN5aFRUUDU1TWNVX2hqQkVycVU5RXlSLVJYUVNmTU9IOHhNNU9TV1Nya0phbHd3Z2VKR3NWTl9YWTBIN2xRNXYzbGtSTmlDMnEwZlBzRjN2eUY5RlBwZzdYMFJDVXVzTm4?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "published_at": "2026-12-07T05:50:16+00:00",
-      "score": 56.06,
-      "corroborating_sources": [
-        "ABC News & Headlines – Australian Broadcasting Corporation"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "c056c4d5ddb00565",
-      "title": "Chuck Schumer dejará Senado en 2028 por presión de demócratas progresistas - MUNDIARIO",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSEgzZENDa0lTUGdIU29tNG9IRmRGbFdzQThEWjdsSkZyTTBrTHA3X01jVHAzYUpQdnFYUlpuRmZDdGhXYWhmeGJkR2lNd2VuSzFnd3V5d0R5dVBfOGFncXl3VDYtZ3F2VElYOU52blQ2R01JZVhzQS11LWc1OFFHQXJiZ1RZcEVHeU51Y0tEaDM2OGNwUl9SREJFbGRTNGNhR2ZIbEp6YmlrWGhEeXVuTlhLRzd6M2lIRTdNSGptSW9NeWN4UVhnNFl0RjlvRXJlN2fSAdcBQVVfeXFMTkkzM2lUS3lvTDV5Z0ZaVk9aTzRMbFVMWHp1dTA3cUpCLU1DQlNQUU5mOWdkMHprRTNFakZ6M01vTWNodUduMFMtVUhuV0pvWjNRTlE0bUl3S3R2cjBkX1laV1JMc21PSWFZdHZOLUhnMjJMVDJ5ZGtSNkhsWDJ6Vll0Y3V1MkFmbHhhNm9NWG5TNF9DXzhlVV9QMGtPWjNYQVk1UzJwM0NmQ0xGUTU5V0dRUUNUOTZDVlRsWmRRVVpJeXBCOE04X3dSYkFHcDhvR3M5RE5Oclk?oc=5",
-      "source": "MUNDIARIO",
-      "published_at": "2026-12-07T03:39:36+00:00",
-      "score": 54.56,
-      "corroborating_sources": [
-        "MUNDIARIO"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "23d97f0cf9b1c14f",
-      "title": "Russia Will Never Allow Ukraine to Join NATO, Lavrov Says - Politics Today",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2JsS3VYR1RWWHpKcE5VVFMtZ3lvSjEzWWlib2toMHNzOUhmRXY4WUZ2eTZyMjRYdW5PNndBVzRmdVV6ZmwzRFdGQ2hwUTdIalV1QTJ1YnJmTE1YaUtCQ3o1TFhtamZVU29BRW8xeDJic2JXQ29Eei1udFpkT1I3MFhuWS1zUVMtcEhRLWsybw?oc=5",
-      "source": "Politics Today",
-      "published_at": "2026-12-07T00:36:04+00:00",
-      "score": 52.6,
-      "corroborating_sources": [
-        "Politics Today"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "da8355455a16c45f",
-      "title": "Trump, Putin and the Pope: Uzbekistan’s ‘princess-heir’ enthrals world leaders - The Times",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR1lUMFc4U0RVZXlSMkJKZWh6NHlvQUp4eTctcE9kM2g5SGkwRFNEQll0R1MzQW9NN1FmTUNuWHg3MmtvZk4wMUlrVTExajcxNXlkQWxaVVI5cW8wbXh4QWdnOWNMaWZFOXJmS0VXRDMxdzBCRmM3dE93YVk3ZFlTN3dXQ2VTZVFyVXJtMGRQeUowNFR3T0xVNjdTN0RjSGRrZTM0?oc=5",
-      "source": "The Times",
-      "published_at": "2026-12-07T10:05:00+00:00",
-      "score": 51.26,
-      "corroborating_sources": [
-        "The Times"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "21ca31b6fbac41b3",
-      "title": "Lula acusa a Trump de intentar boicotear las exportaciones brasileñas a Filipinas - Diario Ahora",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdlQxSzJodjAtbzN5S291eFNGSkxlTTJLTXBEU3ZMVnJoeWdsS1hQZzhFckdBSjNoYndGbDhCTl9mVk90MlN2ZkNHajRHY0Q5MXNFZjZlNTE2R3dFbDNfM2ZoZzgwUHVEQWNSYnE1RDVIdkdmR2JnS204aEEwT3I0OG0wemhnclc3YkwtWkt2aGpKMlVjeTctb2Y2WDFtdUU?oc=5",
-      "source": "Diario Ahora",
-      "published_at": "2026-12-07T09:20:29+00:00",
-      "score": 50.67,
-      "corroborating_sources": [
-        "Diario Ahora"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "45aeb81295bc0825",
-      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career? - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUp6Q3lZRWc3dkNQRVNMajhvVHN1RWEyMEtjeFprUUJ0UHlHMVY2NVlvcjhtRmdrU0drYnpqN1hmVkx5U1FlUEV5dW05QUhhVVFTRDlqRkxKb05XSERzNV9VejVCcEY4NGVPVS02SzdYVWFXcUp6c2NpQ19lRFpLLUlhTm44Y2c?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-12-06T19:34:00+00:00",
-      "score": 49.71,
-      "corroborating_sources": [
-        "The Guardian"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "42110d342f53f841",
-      "title": "Eisenkot says he can form new Israeli government - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWFVoN1BzYnJLdDV0dVJfXzlGX3ZEeV9Mak1FdndZMGlzM0JibXJ3dHFNbXpiZk53Y2tjaDVQLWlwanpVZ0F6SlYzQlNZVVl4VUVjdVVGWWJmNVFqeFZ4NkFaVXZfSGNNTVBDSFFtOUVpNlZwSlFUaHBpRHllOVJoUUV6dE9nd28zSUxIV2JXY1ZYSE9mekFPMDNfS3JadEk?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "published_at": "2026-12-06T19:33:53+00:00",
-      "score": 49.71,
-      "corroborating_sources": [
-        "ABC News & Headlines – Australian Broadcasting Corporation"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "ff9601c9f7609ced",
-      "title": "Folha de S.Paulo critica política econômica do governo Lula em editorial - Portal VV8",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWNtZHJ0VDNUMHFnRWFfeEoxMWZ0aExYMTZMYmRFSnVMcnVGVWFTWFdHZ0VGSkJsR0xkOWs5OWJFb29lOWFKYnhhS0xhcFVXQzdxSm1rUW5wOGdkdHdPZWs3am15NmFtNkFYUG8wZmlBTk9TM1pKVTA1eHpsOVpPckpMUGVXczV0bkdnTnpMSGxGTnFwQ1g0SEJNU3NpbF93dlVsWWxvcVRKc2xWTU94Yw?oc=5",
-      "source": "Portal VV8",
-      "published_at": "2026-12-05T12:37:38+00:00",
-      "score": 49.62,
-      "corroborating_sources": [
-        "Portal VV8"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "8d50acd45b8d709d",
-      "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaTVrbU5ZLVl0UXFrY2gyWmk1TTYyckxzemdiNmxtbGplNWVqbmdHRGNEN3o1QnNzQ3BCdmNXVllBRi1KWTI4TS10WW9GUHFxSGU3UGo3RXNDOHo5d2p6cGxNbjkwU0xvaEtERnl5MkpJREZLV1E0ekUzeTg3ZGlpR2V6TnBsdVNCUFNOM3phd0dKMF9rQkpWRTJnT01TOUJhSXQzd2NR?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-12-06T19:22:00+00:00",
-      "score": 49.6,
-      "corroborating_sources": [
-        "The Guardian"
       ],
       "signals": {
         "source_count": 1,
@@ -441,14 +442,14 @@
       }
     },
     {
-      "id": "2cfb4db3390fd352",
-      "title": "Feijóo tiene un objetivo: darle la vuelta como a un calcetín a la política exterior de Sánchez - Diari ARA",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcTk0RTZEblp3SWE5ZE1nbkV4Q3RNeUhmdUxkS2pXaHd2QVY4ZXNwLUZkTFhBUl9YekJPMVlQb25JTHpnVHJTWDl5NFZXbGQ2amU0c1hfaVpxUzQtMzZLZGRZOEM2ZUFzWldaVkJhN0lMRHkzRWYtWUthUlMyNlpRWVM1Mk4tNVdBUWVUOWNjWWU0MTQ3emhHVFo4RUszdkFDZE9hQUc3dzZ3bHgwQ1FsaE8zcV9RTWhEMDJDT1ZFeU51MG43SXc?oc=5",
-      "source": "Diari ARA",
-      "published_at": "2026-12-06T18:06:33+00:00",
-      "score": 48.95,
+      "id": "7736521017e67d4f",
+      "title": "¿Qué hará Westcol, el influencer colombiano, en un foro internacional sobre América Latina? - Minuto60",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSWJVS29BUTNibTVSVjhXQnJHZ3JyYXVtVTd0ZE00TlJhUUVVRUlIaWhKU2l6UUtOTGlRQ3A5ekI1SEtLUXdoTUx3Z0dsM3kzUy13RFBpeGNOckoxbmZIVktjdWU0bkcxbUt1U3J4MlZ3Q212TmQtVE8xd2FOQ0lRcVBkVXJpMFI5QlFmRWs2N2NCdER5RG9xWmlVRFZ4YjRwTE5HVmo3U2ItM3hwdVI5bTRB?oc=5",
+      "source": "Minuto60",
+      "published_at": "2026-12-07T20:15:20+00:00",
+      "score": 48.79,
       "corroborating_sources": [
-        "Diari ARA"
+        "Minuto60"
       ],
       "signals": {
         "source_count": 1,
