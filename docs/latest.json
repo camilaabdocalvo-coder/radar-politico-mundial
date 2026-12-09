@@ -1,17 +1,96 @@
 {
-  "generated_at": "2026-12-09T01:53:26.330591+00:00",
-  "next_update_expected_at": "2026-12-09T05:53:26.330591+00:00",
+  "generated_at": "2026-12-09T17:57:58.800345+00:00",
+  "next_update_expected_at": "2026-12-09T21:57:58.800345+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
     {
-      "id": "99b6d0643a0b5ae9",
-      "title": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-08T23:05:24+00:00",
-      "score": 92.59,
+      "id": "1ffbfff28045778d",
+      "title": "Bachelet y Boric lideran encuentro sobre el nuevo orden mundial marcado por críticas a la política exterior de Kast - MargaMargaTV",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSlJxWC11c3J1SVpreTAtMWtVSmp4Q0o1djhiRjRhQlRlcF9ETGV1ZU9EY1hkMUplTnJ0TWIzUXhTLUxkdTVDdTN1aHliWXZKNTlIS2pNMkNhQXlaOWtfS1JaWlpYYWM1UXlGQTd4SjVwaUl5YXZRVnFYRWxDbFVqSlkzYnJkMVp5ZG9aZUgzdi1ocFJmZnVKMGwzRUtXQ3NtSGVpZnZiUlFDTVdNU05OZHFSQzJ3cmF0aUs1NndsX3c5QXlvbDh4Rk9XeGFyMFdfeVdTVk5fbw?oc=5",
+      "source": "MargaMargaTV",
+      "published_at": "2026-12-09T12:00:39+00:00",
+      "score": 81.09,
+      "corroborating_sources": [
+        "BioBioChile",
+        "Canal 9 Bío Bío Televisión",
+        "MargaMargaTV"
+      ],
+      "signals": {
+        "source_count": 3,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "31001e1f352cb64d",
+      "title": "ONU advierte sobre violaciones graves del derecho internacional por política migratoria de EU - Xpectro",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW04RFkxd1hYZUx1WUs1NUFhTlFHY0MwUHVOTWpUeExybGFjcTVjNWNrS2V2cEdqWUVGc01jQTBxSjV4YUJHMTE2ck1yMWo1a2NtT2MtZzFYRVo3ZVhpRDcyWWdlbDJmNkt1T0xjRkpaXzhXUENjdVF5ZW5JVjh4Q3NZMko1WjFRZ1hMdldVOG5PQmQ1UDd6ZF8wMkU3VnF0bWJmY19uMHB4eUJGTHRQWkFmMEdsUGs?oc=5",
+      "source": "Xpectro",
+      "published_at": "2026-12-09T16:28:22+00:00",
+      "score": 80.95,
+      "corroborating_sources": [
+        "Clarin.com",
+        "Xpectro"
+      ],
+      "signals": {
+        "source_count": 2,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "59dc2dad20257388",
+      "title": "El gobierno de Japón estudia flexibilizar la histórica política antinuclear - Perfil",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNDhXdVFmZndtenRkdWxJWjBlNE5RVFJJaW9MRF9ETXc0WFJIY0tOcVhacnFDR2dPeWQ5Nkpxb1NVSEVxUmM4b3ZVXzVmRHhLUnVPRUdXOXY2LVVYd21HcXctT2lnQWE0QW4yQ3pOaXFQd21ScHAxQmd1Q242bVMxQW1ZWEwwa2NuT21kX1RuWXEwZVRUd1BIODRlNVZUdjgzbDE5dWZuaUNYVmYwSjJJNXEzSXdsUEdoMExJVg?oc=5",
+      "source": "Perfil",
+      "published_at": "2026-12-09T17:19:43+00:00",
+      "score": 74.69,
+      "corroborating_sources": [
+        "Perfil"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "0176f28d8685b101",
+      "title": "The 1980s in the Arab World: Politics, Economy and Society - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdVR4QVcxUWNJbWpBSUVTdTdaM0ZFcFoySzBMSl9lck91eEk3UzhLY3ZfSVFzTlJyX3Z0aFU2d1d4aE5vcWNfV3BRX2RUQjFEQ1hoRG10Q0JrUllfeVhWcG9ybGl2R1dxSTdmdFBjUjRabmpHb29ZdXJKLXVaLWR6WXNBMS0wQlBVOVJBXzBQSFZjN01lTkJHNUZ0dFJBckFtT0pOWGJXM01HLVU4R1RaWnBDMWg3QdIBuwFBVV95cUxOUjd0eTM5UmNDaHJLcWhkeWZ4YmJ2SkxiQnNYaU52bkY5dHBhNlFXZ2s1NjY2NFlBR1EzdXRFemx5UUV6MVNTSDlORTh2Q2VKbjZycXJFQlVUaW1XeDQxS2lfZ1Fabl9kdDVaZk1BNGY2SGQ4b0xQVVJlT2RvYkhRN2E5UWRZXy1RRVd2QTNCTDh6QWxRNVJLV3V3OEZUbHJRNjNtQjYtWFBvRzc4UWpDYlZBVXA5RDg4eUdn?oc=5",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-09T17:15:00+00:00",
+      "score": 74.59,
+      "corroborating_sources": [
+        "Al Jazeera"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "eafc299477bd8580",
+      "title": "Boric y Bachelet llaman a defender la autonomía de Chile ante las potencias mundiales - estapasando.cl",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVZoY0RqOE9iS2w4RXBLSllYQXNyM2pZNGxCZy1GeVZQMG9WM0E4TUxBZjZNc25XU1F2NERuMzJUcngyYjNaRHBNTWxSeGFNT1NKSWRqcjNaaTFsRHJqSU9NYTYtQ3o1VDFRUEVNMVRTeG5RSVR2ai01WEtOUklXdkV4OFNnOFR2MXR6RDREOTNOTEhxQ3RyNXktVElyUlpMU2Q5ZF9TV3Q0VHprTGlHSGRlNzZ5Y2IyY3c?oc=5",
+      "source": "estapasando.cl",
+      "published_at": "2026-12-09T17:37:59+00:00",
+      "score": 74.36,
+      "corroborating_sources": [
+        "CNN Chile",
+        "estapasando.cl"
+      ],
+      "signals": {
+        "source_count": 2,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "961380a6166fcb19",
+      "title": "Germany’s AfD to lead first far-right state government since World War II - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDRraEhTT0ZqV2djalBJRmh1MktvRFk1Z1dZY0oyakNfNVd0YlFnWFV6aG1rTmhpUkJtMVJZTXhhN0dVaFpnVEdkTVhTWWpqNnVJZ0k4WE96RTEwRlhhM1NMLWxCSDMxSkhFRGp2Rkh2dFQ3QnpaQl9kZU40THAzeDFjbzdsRkdJMUJ3MnYyYUJpZlNydF9Sc1NhWU9rMDduZ0lOdFFBUjViSjRkcWk2ZUc4b9IBuAFBVV95cUxPRUNYNldIN2RVZndjUm1YOFBhZS10eDZ6dTVnTnhxYk92MmltdHhmUVZwRG02V0dfOGFKOUhIekNDT2RONVpmVG1xT3Z3dmZteXR2TXJuN2hpYU8wNmhHb0wzTzJ3NExMRUp6V0s2SmJVMHlHeUJfZ3N2NjcxQVdMNEdSWXRMdUVHd2hqZU9rQ3dtQktVa19kTHhDT3dCbEEtTHJwR0RnTHFiZG9fdFQ0VmJLSnVFMkJm?oc=5",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-08T18:04:14+00:00",
+      "score": 74.12,
       "corroborating_sources": [
         "ABC News & Headlines – Australian Broadcasting Corporation",
         "Al Jazeera",
@@ -23,12 +102,297 @@
       }
     },
     {
+      "id": "f52bbe87961e67ce",
+      "title": "'Sonhar a Terra-Floresta' mira política e intelecto de Davi Kopenawa - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS2RwaWE4SGRuLWQwUWRibk9jemI4ZTNVc3hic0ZJTG9aN2llbU5CS3ZVWmdLODVhMlp4YThfUF81M08yUEIyTk5SXzVZbTdqWE9KQVBWWElMOHd6TlI5WmQzd3p1MGFXMGwxMUVmZVdFT1IydGxIM1hFYjRTZFhOalZxVXdERHFoMnlSNC1RTFdOOTg3T241V1RZWld5ZzBzVER6cXNUemNkMWpLejd1OGUzemdLenBaa0NaaA?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-09T13:00:00+00:00",
+      "score": 72.68,
+      "corroborating_sources": [
+        "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "b2f4d2ca28eb6e59",
+      "title": "Como a população árabe se tornou o fiel da balança na política de Israel - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOWVGaWFEd2x4V1l1dWszMmFIejNld1ZVOGVJQU9NQVo0Ti1Qa1J4aFZnY0h2M3ZkblZtOVFzR2RyUHhjZElEZDVyS1NXejBsRURxT0YyNF9ZUHZlTmlKZWxUZkxKSExQXzJWcWpjZGlDTW5KQmp4M0RJNXRsaF9vNm1nUzZNRmdRN0lYWW8yQXBOSFlnOUhBTXpHTVdpMUJVeklaWC02aFg2eHRYbUJKWkFTZzROOGhnUjhiMzRoenRJV3BkZFVpN05KYWlMeTI4SzJfT0h30gHbAUFVX3lxTE5WN2RyczlBRVFHM0x5ZVdxR1J3bVdMVzNlaHJFQ1FIV3dnWkpodUVBX3N1eWFDQ3dKZzJVMmpMczQ4R1Z6ajBXZW0wN2dvRjhTSlFXWDBEdWk0SGE4R24wVG1Ib053N3NhRW1zS0R1cXZrcExqRVpEWnp1Wk04TmFQYmdCMzEyeFV6R2J2Y0JLLUxNeUVGNHF0dWwwREpha01EX3FON05TUUhRM3R5X1JMREt4T1ZDejJXSlJLX1NWTVlLS3J6N2tsVl9SSHFRTkloTHcwbVRHWklqWQ?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "score": 71.92,
+      "corroborating_sources": [
+        "Estadão"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "79ae829953cfac0d",
+      "title": "Samuel Greenwood (’16): International Business - The Institute of World Politics",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ0tkb2VBLWU3aTFqRTNxOHVRYjRBMDlMa0ZaaFFQb3hPekhFRFYwekt2U1FIbkFINjZqMnh0bTB2MDhtTWRqMkQydXpGblFNOU91Y25zYnlNRENvei12UHpPREVsMFZ4TThiX2FxVVNaOWsxQWZuV3ZrTzB3ZjBfdkRGOHNKMnlYVER5X19SQjFQMDhKS0F6X2tlaUdLZw?oc=5",
+      "source": "The Institute of World Politics",
+      "published_at": "2026-12-09T14:45:07+00:00",
+      "score": 71.63,
+      "corroborating_sources": [
+        "The Institute of World Politics"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "cbd3bad9e8824bd1",
+      "title": "Iran declares one-day shutdown as war strains energy supplies - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2VFNVZhUWhnTkhsWlZoZUdlMDlGWmRDWDEyQW9uVUtOcVh1Y2k3VzZVZWV6emlNOXd5d0RGMV95YmFib29rSFBVMU1GZVpPVGxDV3pPSS1tNjhoOHk1cENpbFJvN05SQXNWVl9uSlJnSWgySmtoaDU5TlRoU0VDOVJVV3dhVjAxb1JuZng3ZGcyMGNhcmFfZmR6Z3pMSkdva25IeDF3OXhOWG84RzVN?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "published_at": "2026-12-09T13:47:09+00:00",
+      "score": 70.54,
+      "corroborating_sources": [
+        "ABC News & Headlines – Australian Broadcasting Corporation"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "fedebc605f354147",
+      "title": "Governo Lula antecipa pagamento do Bolsa Família em dezembro - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcXpfVU84TDBaN0xPNzcwcVF0NWp1ZUVCMVBwaUoybHpYdGV5blVLTVM1bTdaTHlpWGV0bVZQajdRcDRVbU1kZ0VETU5CaUlORldKNVlNeTB1d01qRzZjSURZOGxxTFJrZDRzTXNKUkF6bWZxRU4ycXp0bFdrSzFRRzQwcGJvWU1ZajJLRmhONHhzbzdrYm1ncEhsTHViczROTUx2eV93?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-09T09:02:41+00:00",
+      "score": 68.6,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "58e0047acdafb573",
+      "title": "Como a violência política ameaça a transição pós-Maduro na Venezuela - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnc4SXBya3BfTDRUMkJRNmVlNDBGWDFweFRTQmtoc3lPMmEyVVF1NHYtbVpVUktYcHgtYll3RGlvU2tQaGNRYUVLZ1p1bGsxUURNVVFUOEZ5Qmk4LTk1dm5Id183VXc2MXk1WENEUDFKTjlQUV9GZHZ4aE9aU0prRzVxdWpwazBUOGJ3Q1VwdnZYQ1hmR2hqT1F0Vkc5Z2t2WTJQN28wUXpWLTVXT2ZR0gG0AUFVX3lxTE5lZEVzalF1eXdKQ1hybE9ZSW9pSGhpa0N4SEEtS2VCQUc3dkZCTjdRcmpnc0M1UF9LRmg2UUxMY3hMTFN3RDdkbjNXZlJVTV9SV05xdk9xMEhvZkNVWHdzc0VuOGw0c1BQazBmeTRnNTQ0WFVkMERhZHA2UEtHcWVmY29HVlZaamJDelhlY0FDT21mUDNtckoxT2p1VzhkSk5QdTBOTmNXaDJ2ZUJaWWFaSFVZaA?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-09T08:30:00+00:00",
+      "score": 68.07,
+      "corroborating_sources": [
+        "Estadão"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "40075e0c289cc532",
+      "title": "El PPE suspende al partido de Vučić por sus lazos con Rusia y desviación de UE - MUNDIARIO",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSjVHdzd5Znp5SVN1dlJlc1lJNGVWWmpwdGFHdGZkejBZVm9BdW1MVEVudU9FX2tqZEJJbWg5ZGMxUlFYRWxKYXEyN2g0MmFSQ0trQWYyRWlDYm5jU0RVN3ZIWUZUUlVOeVNYdzVxWVQ0V2U5WGhKN1ZQM3FkeDFOeXNpMFE4bmYwZ0JXdnFmNVozZlhraFJWLUpFbTAzaTJhd0FVMHFFVldkWjc4VVM4cHNDUHhYMlJOS3JxcFZjeDdNX3PSAcgBQVVfeXFMTnZaMThleVN1bS1IeTZzdzVlTFVic1d6Vmljek1GclVHRFZmT216eHF3RFAzQmx4Mjl3SWhZT1pxMDRGa0xxMlRXTnFXNERDb3RfUTFHbjZKX1RaSDJHZGNvcWxJUHZ5S0RUV25ENGNUQUVvcHVWUkRpMUEtUkdvbnk2Uk5RZUU0cmdTWTNkWFRtd1kzNGp1d1lON0trYTg2ODdPREdXYkxYZ29kemwycWx0OWJRZ3prdUh5VXRMWjBCcTJlVmJ2NXk?oc=5",
+      "source": "MUNDIARIO",
+      "published_at": "2026-12-09T11:08:01+00:00",
+      "score": 67.7,
+      "corroborating_sources": [
+        "MUNDIARIO"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "f581e771ad8b0bf8",
+      "title": "Le Pen quiere desligar la política exterior francesa de la UE si llega al Elíseo - La Razón",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORGdtWXFtUWtxN3d4aDZvd1FLTGE3ZVQ1Q1FIUEo1RWlXTDJEYUlxOU5qcUY2X093YW1PMEdBb0VQWGE4ckItUllGMEJUWnV3MlVlOW9pQlo4NkFYQXU2WThWOGZLZVJNSV8yQjZBUzc1RVZvTVJLeTB1U1BETFhMM2p2ZE9NZkRiTnhqeEJzSjU0S2taOURTSVk2bXNzUVVWUEE1U0tRbmFQSkJ6YjFHUHNMVDQtVEtvWTVfc3h3MVpfY3lRa2dSaFg3VXpTVm_SAeMBQVVfeXFMTi1JZElVb3pEX0FHZWlBa1VLNDUtQlVuY2ctZGtza1ZBZldrajNHTl9MRlFTNTlTcmpodWVlbVlCNHNLMGhNcl9yLUIxYmp0ZTVvekE5YVdOSXh4MEtOY044bDhzcDNnTXZfMDM2eVhXcVdhQXlYVnJwdHEtSXh4UHd2UHNMSmMzbHluNHQwX3ZSZjdxS2Q0X0xXa083ZU9WZ1hrWmRETHlVQUZEYm9kZWtiVzdUd1Zqek5saUt6a3huQjlleGNSRXB4QUZfTGl6cHVpZGhfbU0yR2x1VTJ5U2UydUk?oc=5",
+      "source": "La Razón",
+      "published_at": "2026-12-09T10:51:55+00:00",
+      "score": 67.42,
+      "corroborating_sources": [
+        "La Razón"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "8903486e065e74c1",
+      "title": "NATO chief Mark Rutte expresses trust in President Donald Trump despite troop withdrawal threat - Plataforma Media",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTXVnSXhLV19BREI3QzJhWkNSa0pCZ2NpNXhiTGZtcTBvUmtIUEg2US02UWRaaTNkSkhNVmNaSmZ3US1TNV9kNnJqX0gwRDIyTVF4SXZrM0RTR1hiTjJKV2VrZGFjNU9uOFVBWFJrNDhvOEV6NjNxX2ZqRTBpLVhfdnVjNEFQanB4YVRCY0t1aWlKaW5McERiQU8tdEJ3a1RwUEI3aEFCdFpXM3JhT1dOQXlfLU5DZUVycWZnOGZia2RIMHA1TjRhWm53Zw?oc=5",
+      "source": "Plataforma Media",
+      "published_at": "2026-12-09T10:27:29+00:00",
+      "score": 67.01,
+      "corroborating_sources": [
+        "Plataforma Media"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "884747d0ae57b0cb",
+      "title": "“Chile no tiene que subordinarse a ninguna potencia”: El llamado de Bachelet y Boric a fortalecer relaciones en la región para enfrentar la disputa entre EE.UU y China - The Clinic",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPQ09WWDZrUVVvc09DMjcwWk1kYnE2ZFp5ZW9YdnhxellWZk5EaGR2cHA1WDl0eG5QelZJSGZieVBLUVJPZFlzenBQbTJReU5oNDZrSGZCaGw5azVfeXJ2YnBNRjVyWl82R2J5WFE0UlliOEkyNW80U1IzUWQyRW95cGJTb1B4UktRVFdFSWxhQ0R2ZW8yalY3cHpDVWtjYmpRMFlSeGdhMEhkNkxVR0tKU2FLSThGbUNoaDZnTGlwdFhvX3ozdWNXMEpOMWZINmUxU1cyelpBZDJJVU1fbDNrc2x4WGp6cm5ZR0RhV0QwWlFuUkYxWmxPa3ZvQU54MTh0bnVsVnBLdlFaUWF1dWhtMTB6Nnd1MktLeGtPZ2l5NDl4bTJ4bmtiMg?oc=5",
+      "source": "The Clinic",
+      "published_at": "2026-12-09T16:30:29+00:00",
+      "score": 65.69,
+      "corroborating_sources": [
+        "The Clinic"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "802505c1ccab3554",
+      "title": "Tres años de política exterior de Milei: las alianzas, las confrontaciones y el resultado de sus apuestas internacionales - TN",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQUdsX2s1NDJfbU1QczNuc0Rqb1lRc1dINmZXd2FfNm9qTlRkZ0VHMHlpbW5fWmRyZEFibEtVZnM1TFF6TUV1ZHlSY0V5cTFmbkVZc2g1N2FyOUw4UTd5czJaV2YzbXQxMEFxQS1YOFpFYk5HRjRyVmZjcXV6ZFRHOWhJcDhQbExLRjBaWFVsMmVHV0NnU1dVbkpNd0FkUkl5b1BiSFFEcVJVXzBNd2hBWkNZV0stSUh3RHBqZnlrOHdBMHo2QXVDWnQzbFB2VW5UbjU4bjFVOWZLa1FCa0pGVDUyUXliSV8xWlJ4SnR1TdIBgwJBVV95cUxOalBKT2pLSVRnMmFXTncxWDJEVHk3STF5elhiT0xIMkNpRmVNY3MyNnRDR19Wa2F4QUREaFAwYkpuTmlma1A5RnhrQS1xOEtNUS1iYmdGNmx0dG96ZDZFUVFZZG5keFlXeFp4aGJJVHNYdHUxakNqbGN4QjBwZGI3OEFsaDAzaVRTRm9FLTRBalQ3cW5QQkdPQ1kyZWNXTmJnUmdGdk9pM1dTTFJqaXlUbGVNS1cxUThsdjk1d3pzM1N6dlVzSzVDUkFuZVI3bkp5Nk9YYkdfSVRDQlNDWmRfbGR1N0RwNFdsWTFNbnY1NjNCczBSS1QxUGc1dXZQaDNibng0?oc=5",
+      "source": "TN",
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "score": 65.56,
+      "corroborating_sources": [
+        "TN"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "e8e6d5e9c866c163",
+      "title": "These documents are missing from the Epstein files | Analysis - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVJ6YTBQT2tmRzZiSWdCbVpxZGNaV243djRxdGlEMUs2S0pYN2d2eVRoeTM4Nk5vTGJ3NE9vSlNST0ltdGRtbXFMN0FNYjZDeDA5NURvVjRMZE1CbkRVc1hrcjlmcU56T2U0ejUwUzc0MXpYbUs2QXF6U1FpTlY0VUQwbGNmRVg2Ym1JWnFWTzByT3lEZzh1eDU3VUxXbDRUU0hvT3I1UmlTR3lwZEFSV1prVE9heUNZT0E?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-09T16:08:59+00:00",
+      "score": 65.26,
+      "corroborating_sources": [
+        "The Seattle Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "0c1142af3649f96b",
+      "title": "Viraje necesario de la política exterior española - Atalayar",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWXZYWEpKaS1jT213Y0kySG5xQlozMEN4NlBuZ3R2WDRXOGg4OE5QZ0ptcXk1UEUtVFBfZ1VyTlpSRnpJbEgxendpWjV3YXQ3ajZubmcySVJmclhJdkF5dlg4TFJLQ1dRUHBWclFhWmdpR19tT1dQTGRFTnE1TlBfeGlkUEZzZndzQWoyNnd3T0EzR25pMHpiZTk4RHpJclVFNnVLSHUtX0poZ011YU81ejBpcWFIRFRM?oc=5",
+      "source": "Atalayar",
+      "published_at": "2026-12-09T07:30:00+00:00",
+      "score": 64.12,
+      "corroborating_sources": [
+        "Atalayar"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "263d802610f7c452",
+      "title": "LA ONU PIDE LA RESTITUCIÓN DE SUS DERECHOS POLÍTICOS A RAFAEL CORREA - REVISTA PPV",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblpnc1llSmdXR01jdUU2bFNsWmlUbXRSWjJBRXlGSldxWjRwR0pLcnFBaWtqaVNHYW1RNW9MRnREb3VKZFVjaWY3QkdPRWpfVDZ0TUc4a0dfZ3BvTHdQejJDSWY4SnNMRWdGem5VRi1OTHdEOUV2bzJVYUxrZTJoX25Zb0hlS25UTXB6NDlBNXBTSEN3Z01KNXZjRQ?oc=5",
+      "source": "REVISTA PPV",
+      "published_at": "2026-12-09T14:51:01+00:00",
+      "score": 63.75,
+      "corroborating_sources": [
+        "REVISTA PPV"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "c0f956e3d5a0b262",
+      "title": "CIA Director: Putin Misled on Ukraine Battlefield Reality - Politics Today",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZlpTM2t6TncxTFAxN21vRVV6WU5uNGw1cDVLWnlvbFg1SWc1UldYbjZNT2FsRHRfdW5Eb0JVdXAxWWNDZ0hVZm1SUFltZW4xQjdTWG1pRmgtTGsxYnVBdjN3Rlh3S2pHMkJTVzNFODNSRnUzci1SZ0RpUjNRUE1NbW9DcDFNaHJlajFBbG9BNA?oc=5",
+      "source": "Politics Today",
+      "published_at": "2026-12-09T06:52:00+00:00",
+      "score": 63.54,
+      "corroborating_sources": [
+        "Politics Today"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "cca5b24b6cfebc6d",
+      "title": "World View: Doomsday looms in tech and politics - AFR",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnVmeWZocjdFUWRLTXRpSG5yYzZ0NGVJdlVuc3RVR0t0ZkNycjQ5MWM0RFBKTk9oWUxuMDFqRGVKRDB4MkZGbkRhQlhIVE5WWnB3QkVDTi00MFFNVDcwYmJ4OS1EZnJITThRRTJlTGlIaFBQcTV5WTYyLWhGekY4OW01WmcyTHlXUm5TdTRTQTNJT21Memc?oc=5",
+      "source": "AFR",
+      "published_at": "2026-12-09T06:00:00+00:00",
+      "score": 62.75,
+      "corroborating_sources": [
+        "AFR"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "50ca8da58c2e0fa0",
+      "title": "Shows da posse de Lula terão dinheiro público e patrocínio viabilizado pela Embratur - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSF9tVTV0bnZCX3d1TDV3Y21tXy1IbnllU00yMkFXeTZVOEt6T2dFSEhkcjB3M3lycEJoMTktamZEZ24xMXpmUkh0WUhNMDNQbDQzTlNHc21XVGk0X2NQWXFDS1NxYzJ0ZjUxT2JPblhiVjhGSTE5ODRUMlhaYWY0X0E3NFBlNjl6NXg5Y1lTUFBqVFdRYmdETExtOENGYnRVZ2dxbjBQajU4eWNBS2lqM25PQV9ZOTF2UGUtMURDWTZpNXB3cXU1RlZVTDRrYmM?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-09T11:10:00+00:00",
+      "score": 62.73,
+      "corroborating_sources": [
+        "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "0d15c18384dd50ac",
+      "title": "China warns EU against protectionism in the face of Brussels’ new trade strategy - Plataforma Media",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaXFxRVdxa3ZPRUFEc0RMUV80UTBEZDdDU05IUThwVDMyTVgtaVZiLXlpNk4yb0duNGNQLW9NZHNJNzJ2NUZPeGhacFlsT3JyWFdBbUJRMTdGVTlDV2c5eTFSajhWenpsU0N4UFZ3bENKZXJnQlVQQ0dERFdBSjBSXzJHZUN1b2k5VTRua2s1MFVORnl1TkZ1bVNMeGJFaE9BVmNKZ3pkT1hMNkF3Vk1fVXFjN2dhaVFWSU4wMw?oc=5",
+      "source": "Plataforma Media",
+      "published_at": "2026-12-09T13:54:12+00:00",
+      "score": 62.67,
+      "corroborating_sources": [
+        "Plataforma Media"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "381c3cb3fa6d7ae0",
+      "title": "Los retos de Feijóo en política exterior - Artículo 14",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcC1lNmVuWVhSY1RiRnlhQ2k5VFFUMGFIMlp3TE94aGxlakNaaEdpSUx3Qno2REVjTTlNMFVRdWZTTTAtZUR1azBvckV5NHpVY05tLVFpZW00VjR5cWdIeDBTRjRucjZsZlVnOU50SUlTclJONElsejZycGJNQkFVOGxSN2tsdDlVRHU3NzdMZWhZRU12SGFhNXZBUGlJUEZMNGNYUHVpbnA4U2RLR1lB?oc=5",
+      "source": "Artículo 14",
+      "published_at": "2026-12-09T04:15:00+00:00",
+      "score": 61.22,
+      "corroborating_sources": [
+        "Artículo 14"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
       "id": "0a6eba55d17b43e2",
       "title": "Far right takes power in German state for first time since World War Two - BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
       "source": "BBC",
       "published_at": "2026-12-08T16:56:50+00:00",
-      "score": 72.88,
+      "score": 60.23,
       "corroborating_sources": [
         "BBC",
         "The Japan Times"
@@ -39,208 +403,12 @@
       }
     },
     {
-      "id": "9a93937aa9102e54",
-      "title": "Eisenkot said to reach coalition deal with key ultra-Orthodox party - The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObGxHTDR5dUZfcXdBSzNxRUdVWGR0UzJhc1FMdGt4Z3F0dTZBY0pBeVZIUFV1eTU5LVRlcjg0a3JEVVRHMTFRR0RKWHBuNXZxdGk4dGVMam4xOWlnN0JUYzlvYmlWQUNHZEdSUnFmYzVRSUhTdzJ6V25oaG5FV29qek9ld203RGEwTElqY1VSSUF5V2RVZTBDRUYwcWtHWmw4cHF2VEFQV2hxNE0xc1BHa0ozNUQ0QldhNE1KbFEwYmRhSGJB?oc=5",
-      "source": "The Seattle Times",
-      "published_at": "2026-12-08T23:14:51+00:00",
-      "score": 72.29,
-      "corroborating_sources": [
-        "The Seattle Times"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "f515d5c00f0d3f0d",
-      "title": "#EnVideo📹| Internacionalista Jeanpier Anaya analizó la política exterior de Venezuela en 2026 y proyectó los escenarios para 2027, destacando la reinserción del país en foros multilaterales. Asimismo, subrayó la necesidad de consolidar una nación fuerte y - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XRmdiODUtRHB4TGhtVEFHQXMwUF9NWTB2ZV9nVzVhWGZJNXlJTmp5ZUNMc1R0WHc0UEE1eDdLSnBWakxvNWpxdHJ6WkJaaC1tR2tzRHJR?oc=5",
-      "source": "Instagram",
-      "published_at": "2026-12-08T18:00:55+00:00",
-      "score": 66.63,
-      "corroborating_sources": [
-        "Instagram"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "a1ef6d81f810e8a7",
-      "title": "La ultraderecha de AfD conquista su primer Gobierno regional en Alemania - MUNDIARIO",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeUtydXhNTFpXcDRyWUlDNUY3VlA5QWprRGo4QkhkNjlCQnF0TktQb2ZpblBXLXZBOVJnb1pmbTRmd1BjU2ZaMGxxVEZsejd4cE5tczZIOTJxR0EyVVlzQ3RDY2hOLU0teWI2anV1NUJaRkhXdll4WkxtU0Nwclh0LUgwc3pTd05wTkRaT3BlVGVQbmtwa3BPQnVmUUFZRFh1dnpTV1Z3d0kyRjJiV2o5SFY1QXQ1ZE9KbXNwdTFYRnlCVlh2VFdvNWVMLThPZ0pDZFl2b1JEV1JIM2hB0gHiAUFVX3lxTE00MnBOYUhNeVR2T0htSHY5dzR6MFNYTFJhSjlWZ3RQaTlOSFB1ZlVxb1U2YVFLVDlST29NVkJGOHJIR240QVZDOVRBMUhJQVR0M0E1TlhRWjBKZk5xdDFCV1Q5SkNxVmJqdzBHZmZyTjJCN21PcU8tYzBVTnRham1sTDM5c0tKcU5FNTJFZ3oyZXVHWFVPVVRQR2Vlc245TVhqVUxwNV9zY2JCdlhuU3ZWX3NMbzl6VGwzMURVcEtXUXQ2a0JrTTBROExFMDBwVnBtWVRzVUQ2NXhuRWlJWWpLcnc?oc=5",
-      "source": "MUNDIARIO",
-      "published_at": "2026-12-09T00:21:34+00:00",
-      "score": 65.6,
-      "corroborating_sources": [
-        "MUNDIARIO"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "18164d3af5416570",
-      "title": "Projeto que criminaliza restrição bancária a políticos ameaça combate à corrupção, dizem entidades - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPemExdVpSWEhDWFQ3ZXZFMmd2c0o4eVI4SFhDMDBIWGV5OVpRaWlndU1IdGVleDdQUjVRUGhabEhKNzlwdHhZaDFxTHJLdjRTYzA5Umd1cW1VdHV3aXBQN0hKTHFwQmd2dE8tYU44NVE3NXM1cDZHdWdNWTY4R3RzSkxCUmtFWUxwUDVFN0tSZHRBME5mVXB3TkxHNVg0UkYyeHlpdWNTQ0V2QlFqTDYzUUt2VWVaSURmNG9ac0hGREFULWV6eHVmZnhFaWlYcFM2LWtONWJyNzQwRmthRlB0VQ?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-08T21:00:00+00:00",
-      "score": 64.76,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "e24f694c841ca556",
-      "title": "Ulrich Siegmund fue investido como jefe de Gobierno de Sajonia-Anhalt, el primer político de extrema derecha en dirigir un estado alemán desde 1945 - El Universo",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQX0MzR1Y1UEdvekJfM3FwbEJfZmlsR3V4Nk8zR2o1MXotTGJuXzBCb3Zqd2dNaF9TdTBvOFJmRTVDeWlYUHRaWS1lQjNqLW9VMFYtTW8xOTJLZjM1MXdfclJLUUlmTThvOUZ5SnRfWDY0RzdtNHNIRi1xUkFwRjYtOWpmMVZ6dUpZNmNqdmVxWmk0Y3VjVEtXQXFOTWx0YkxQSGJOOU1scDE3czRISlhzblJBbDhxY0hBbzRJSWZ2ZC1Fc09TUWZ3TUU0ZEJFX3NFRGZsZEdhMEJRWjJEa05UckdsVkFYRVFnUkVaSEwteTYzZkNRYXpWUV9kUFgyYVZnci04R2owcEQ5ZWVSRUNLM1NkYWlwXzVLVHAwYjZoU21aZUk5NDFR0gG7AkFVX3lxTE43UEtJQ1NJM3lfM0tRZjYwS3BSaDNWVWw5X2txMktzOEVmQ1lQVFlROHU3UFNQcTcwWVBYaTVGY1ozRVB3UFgxOXNjWkFFdmwwd0tSYU5NMlJoWmIxcEM4MUROc19WZi03ZTJucDhPQmJHS2VCb0FmS3Y0ZjMtdTdlSHB5UWRTZWJTUUhUaTBUZWtaMGhTUFhkRll4TDk3RjRQcnJvWGxHNUVSUGNCZlBKQmJTakd3a2IwRzBDYnp5ZkNaWFVRaFg0VF9mSVYwTExpUzhVdnFnWldFTDZpV1laMlZ6ODlxTlJ1LVVEdjg2cGxWYjloOXN1RTMyTjA5N3N3OFFXVEpOcnJGYUlqU192bWE3Y3VNd3gybXRodTZmOV9LUklTTlA2V29HMlFnY1pyLTFvdTIwZGRsMA?oc=5",
-      "source": "El Universo",
-      "published_at": "2026-12-08T21:20:00+00:00",
-      "score": 62.13,
-      "corroborating_sources": [
-        "El Universo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "be623346752b5dda",
-      "title": "Brasil e Alemanha promovem diálogo sobre política externa e cooperação internacional em Brasília - Brasília in Foco",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSlNCdWVmTk5NZFVBeWo1RGszeGtHUnVTNW1qVXRQOXF5NUd2M0VtUnFnV2dDMC1xaGE2TjBZSmxrXzhVYndkaHhKeGxpYVVibFREZk9ZdFQ3SjNoVDV3OU5ncWFZT2hhQzNFNElwazcyaHlwb1dWRHVOUWNIc3N0YjNNX2REU29Rc05JbGxfRWtsX0tNdTJNQzIxM3VtYzBMd0xkc2xhRmk0bHRxcm5BdFNNVUJpNHAxbi1VNW8zbkw4QQ?oc=5",
-      "source": "Brasília in Foco",
-      "published_at": "2026-12-08T11:59:28+00:00",
-      "score": 61.06,
-      "corroborating_sources": [
-        "Brasília in Foco"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "1040bcc1942305d2",
-      "title": "Trump threatens removal of US troops from around the world if government shuts down - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzhKTHFPTDE2Wm1BcUtESUozZ2dRdFFoUnRnUk51SjRWV3RTSmNDbFV1d2NvaGtwV3JPeVhsN0hHUGZXc0kzZ1ZDeU5JVUgxRmxHQUJOVWhFYnJWczFYWkZFRzNjRGJGNGxqMnV2cldySzBZNjNJNzRwdnJyX05ibWo5bVFUUTNnQkx6aTRaaElDUlBHd1hRNk9xcElKUDh3eXU1ZTVLTdIBrAFBVV95cUxPcjJLaXRwUGlBVTI3RHE2a0swZmtwMU5FTldIX1BxbEdjUTJ3cUsxcmo2MXRwSlRRMU9kMFpXX1NfSUlYU0l6MVltQS1iTkctcnd4TUNsMmtWajh5dFpTOEx6YWFQNHlrbE5iRmJqNnpTRUljNE1NUHkzQlZrQ1I1d0ZXY1F3UVJWQUltVmZCX2RJdnRtRnpBRXdCd1JvdDFQUzdFVTBfYmllZGdr?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published_at": "2026-12-08T00:38:07+00:00",
-      "score": 60.09,
-      "corroborating_sources": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "CNN"
-      ],
-      "signals": {
-        "source_count": 2,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "4d3ddddf19e4c938",
-      "title": "Johel Orta: Hay grandes avances en el restablecimiento de las relaciones internacionales «Hay avances inmensos en el restablecimiento de relaciones internacionales con muchísimas naciones«, aseguró el analista político Johel Orta, durante una entrevist - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11VEFGS3dmVm96NHNLMlJVZFJvWFFGVDcyZElHLVBJcmZWU3FwYjdleEkxSC1mX3d5N3FMWDJjajFRSHF0cHlsTFZlR0p0Zl92aFE?oc=5",
-      "source": "Instagram",
-      "published_at": "2026-12-08T19:02:36+00:00",
-      "score": 59.68,
-      "corroborating_sources": [
-        "Instagram"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "9473c9eb80d4a816",
-      "title": "Against the Straw Man: Defending Realism’s Place in International Relations - Oxford Political Review",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcXk3SWprQkV0dnhMTmVxTmVQd3E2Sk41VHI5R1BqTHdzNDVJZ3JBZkU1WlFmRkc5V0pIaWdUMFJWazhPQmNQUFlLNlM5cFpBRVFEZmgzOWpTNmJQeldrd1FHclpIRnlLZTd5dnFVaU5BNG00NnZqaUFTT29zZjhpa0xxSjVVeUp6ckN1MHNvZ3I1WWI4M1pFdGMzem5YTmlsTkVEWkxoM3hlOWtiVHl5LWtYZUNsV096U2FR?oc=5",
-      "source": "Oxford Political Review",
-      "published_at": "2026-12-08T09:30:38+00:00",
-      "score": 59.03,
-      "corroborating_sources": [
-        "Oxford Political Review"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "74dddf332b153a0a",
-      "title": "Search for Malaysia Airlines Flight MH370 Resumes 12 Years After Disappearance - Politics Today",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1ZXNW5LOEVWOGE0MGZad3JRaFo2NURlbll1TDE1eHI2MVBzNHpFYXFSb1IxcUE5MEtTWFhPQWp6SGtWeXRUQy12YUVyZFFaYVFxQlRobVBwYW4zMkdnLW9MNXlzTDRqczRDYldHeWxXai1HSDE0SEFuZ0o4cmZ0S3NFZTZKQzlLMzJ3aFUxUm5oajd5bXhndWJXMEdUNElGNkNzcmVYdUU0Qjhu?oc=5",
-      "source": "Politics Today",
-      "published_at": "2026-12-08T09:05:00+00:00",
-      "score": 58.69,
-      "corroborating_sources": [
-        "Politics Today"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "79b640a6d18d9b3a",
-      "title": "Global Arms Industry Revenues Hit Record $766 Billion as AI Firms Enter Top 100 - Politics Today",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05eW1mUDh2RmtKWUU2cXROTHlPU2t4aDQ0U2Q0ZXczR3ZON21YZGU2LTQ4aVNpMTRzRG1MeWFTYUFDRXBhUHk1WVUwdFduS2FvdGdwQnhOSmY5dVY5Q0JrbV9nb0pheWozYW9N?oc=5",
-      "source": "Politics Today",
-      "published_at": "2026-12-08T08:57:00+00:00",
-      "score": 58.59,
-      "corroborating_sources": [
-        "Politics Today"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "7a58ec80bd296511",
-      "title": "Líderes procuram Lula para tentar barrar nome do Centrão no Planalto - Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUNOb0RfWVQ1SjJtb1h6UlZKYnRIcjZ6ajhRb2hSVlpmRzI5Z2dGVnRVYWtrTmRTeFllTURyZzJrVU9KcUJLcmYzWkdLTmd4TVB5UWNtY3lfZ18xWk5JcFJEeE1QMlhuR1pHVTRoSnhLZHZwRGIzZ01INVVtNlk0c3QtTUFVQjJnX2lGbXR3NGVieTVGSS1XSGlXSkxCbU9yOVFtN0dscUpGazg0UDZOVFBuR1IwY3dpbGpZ?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-08T14:33:00+00:00",
-      "score": 58.32,
-      "corroborating_sources": [
-        "Metrópoles"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "62b075a931501b56",
-      "title": "Os Artigos Federalistas, a 14ª Emenda, a “Causa Perdida” e o revisionismo tóxico do Brasil Paralelo - Brasil 247",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM3FtQ0RMQmctc2xMcmNDY0FFWC1rWVN4WDZyWUY0TEc4YmRtZ01pT181d2RQYUFXb2VOTDhSdHk3b0poaXBmYzBrLVF0QUhRYnkzYjNuNms3azBCX1JSWDFtcVlqN21IT0RYTzZiUmRTQ3k5QUFUUGlDeHMtNEJvdEUwNTByaVA4bTZIRk5ubTJsVlhmVzNEOWE1SXRaRlZvUV92VTdiWTZSQ2l3MDk4M25MY1RFdlRFSHFBRGpndGJNaUJVc2c?oc=5",
-      "source": "Brasil 247",
-      "published_at": "2026-12-08T13:43:03+00:00",
-      "score": 57.57,
-      "corroborating_sources": [
-        "Brasil 247"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "46393fe51c174e7b",
-      "title": "Zelensky says Donald Trump is not his \"friend\" and accuses US of putting more pressure on Ukraine than Russia - Plataforma Media",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZWNOYVJtVGhIU24xR3Y1ZVZyc09BLWl1dVBkU3NGWXFaVU11MDdPWW5fRjNMLXZZMTlhQWFNMEpXUmdLT1FlUl91VjJuckVqVlE2UVlhb3M0Q0pBYkZydEQwUkl2a3NXRk1SbERYQllxdWV4LU5oeXNEelVENkd6cnp0WTJMXzNQV1B5Tjd4RlZzYnJVYTNoVkZYSXk1V0xzcm1aUXhCNXdySXhNczI0T1U1R3JGc1JvcmRkV21fNGhGTlNWUGk5TlRCdk5JYll6dVVxb0ZNcjVkTFRYejNTRFkzbzlFNWJOa3c?oc=5",
+      "id": "d959fb860ad1fcb8",
+      "title": "NYC Mayor Zohran Mamdani: Bezos and Musk are terrified of $8 billion tax hike - Plataforma Media",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM3E4VHVJMzkybnM0N19QdlBIN2luajBMUmxMS1NsWk02RDdFa1h3UXJFeDd5bS1ReXFLbml0S1N4SlcwOWh6UGZXU28yMmdTUFI5Wk51aU95T3Q1T3hSeGUtUm4zbzhJb3NaeDhLMDRtcXNIeWhyYllYdXFZZWF5dzdjUEw3RUtiZFdSX2pILWlEdko5eXZIOWdPNU9iclpYYkFxR05ud1Z1UzJsMi1nWEUyaWJfVkxhWk1tOWF5Xzd0dGFSYmZoQjBnbmowcVF6UU5XWlhR?oc=5",
       "source": "Plataforma Media",
-      "published_at": "2026-12-08T16:02:49+00:00",
-      "score": 56.71,
+      "published_at": "2026-12-09T11:04:33+00:00",
+      "score": 59.64,
       "corroborating_sources": [
         "Plataforma Media"
       ],
@@ -250,14 +418,14 @@
       }
     },
     {
-      "id": "1acb25780323e1ea",
-      "title": "Quem está do lado de Nikolas em meio à crise com os irmãos Bolsonaro - Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmotYTRCX2k3bm5PUzlkRzI1SWMzUWhQdnZhQUdETFpILVQ5OW15MThjS2pzWHJobFFvOGtRRXQ4SDlfRjQ0Ul9kdFFBbHoycmtJaFlhOUJhS2cyYWdpT0p5dDlvdFhUTWh3eTNjUkgxd3JWQm1qWGkzbGtkdkR2dnlSWWZieU5heHZqZjVsWkl2ZUxPb0VOcDVDQUtEX01mR0N5WUZIWXRFRWRu?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-08T11:01:00+00:00",
-      "score": 55.25,
+      "id": "71857c81676f5419",
+      "title": "Treasury Secretary Scott Bessent says US military and economic campaign has crippled Iran - Plataforma Media",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa3dSU0ItVDdXMzh2TlJ6V1B2M3RrWVdaNmo1cTRNby05X21lOXJpdTNBa2pIWmxHcE1Uc1BfaGFuMFJRaWprNlQxdEFuaThqZjZMYXp5ckdTNXFKMTBDRC12a0p0Q3JETERPc2xWRUl4ZGw1Q1ZqUmZDa08wb05mZ0dFdFEyYW5zUUhBbUpsN1BiSVBsM3YwX2ZQZHVRU2k1VnRnTktKWDB4TzVDRTU0emVaZWw1SW8tSXBON0hjNmV1RTR5UTZkTGoxemlxVF9kZnc?oc=5",
+      "source": "Plataforma Media",
+      "published_at": "2026-12-09T10:21:32+00:00",
+      "score": 58.9,
       "corroborating_sources": [
-        "Metrópoles"
+        "Plataforma Media"
       ],
       "signals": {
         "source_count": 1,
@@ -265,14 +433,14 @@
       }
     },
     {
-      "id": "c38aa06e187c7e50",
-      "title": "La política exterior que España necesita - El Confidencial",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXk3c2dTeVlublhxMFZsZW83emh1czNXbXdfLUJyTXhkbkpxRVlESzRjLV9lVDhxaEJGaks2NG1BNTQ4Zmw1Z1lMRndRRC0wWEExMk5OSzVuMENuU1NIWWd4MVdtTlNMOGQxMlhwVjlnYXJoeE1WTmU3NGpwdXdGNWhOcXZnZS1EQlJSaDJHb0JtMzNzRHh2bTlzemtpZ25OeDEzcnRBMXdDY0x2aGxONnVsRXh5MHpXTjRObWpfdw?oc=5",
-      "source": "El Confidencial",
-      "published_at": "2026-12-08T04:00:00+00:00",
-      "score": 54.97,
+      "id": "f60475a41b69803a",
+      "title": "Saudi Kingdom Tower damaged and 13 injured in latest Houthi attack on a Riyadh landmark - The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdnY4LWpybG5ZNnluVG9vQmVZUDZQRXA5dHN4NWFjX2xMTTRKUHJOSDdxaE1aMnNMcnF4UkJVSEpNSVZfT0ROUWtubGRUcDVIVEYyZXFydEFwNVBzY3VtSEVOVWVQTGxJTkRkdU03cjBGeUhRSFF2RGRKNV9Pd2dtemNWa0J5WF9KdUxHY0c1Z1BmdlhTdkE?oc=5",
+      "source": "The Japan Times",
+      "published_at": "2026-12-09T10:14:46+00:00",
+      "score": 58.79,
       "corroborating_sources": [
-        "El Confidencial"
+        "The Japan Times"
       ],
       "signals": {
         "source_count": 1,
@@ -280,179 +448,14 @@
       }
     },
     {
-      "id": "dd08fef26ca475f5",
-      "title": "Rodrigo Caetano é bem avaliado no Corinthians e recebe sondagem do novo presidente - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYjNjdFhIZS00cTU2OUJUR2F6N2hwdXdEOUdCazdZU05VR1JwOHhZWVZfRE9QNnh3QmV4bFFKR3g3TUZ1Zk91b09XY0hETUYzV2NudElmQ1hYWnRhS2k4M05OUzFPX3kySDdqdW9IREZYN1hEbnE0a2ZlN2dpcmoxNUJ1TnlVT0g4eHNTSXJwTmRaWHNyV3MyZnZxT0NUMHN1REpOOXNTLU05V3BKRHc4UjdiU09NVW5PZnVwb0JpV1ZjUTRfTzJCa0o3MW1Td9IB0wFBVV95cUxQcFQyelBocnBHSjgwNXlnX0w5bFYyRTZUc1EzSFpsY3BYcUtENHZPTWR6U2VwS2hWb0syd1VPOUlUbG94M3JvYjFvOU1SdVlSempmeF9TM3Q3QndLV0pKUkpHamR1OUdLV1BnRmdqQm5MLVRfQlRGTFk1ZXJHV3lPVHNrYWhSMVdpRGZMZTMtdkdScV9UeFNxclVuU3FvQnhfekNYZVgxb2w4OWJFQmJzMEZ1c2tpZVE0a1Y0N0JUTGVxZWZKR2pBcGYxRkVKT2FaMkJ3?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-12-07T22:34:00+00:00",
-      "score": 54.54,
-      "corroborating_sources": [
-        "Estadão"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "f918c7cbc521ddc0",
-      "title": "Israel election: Eisenkot says he has formed a government to replace Netanyahu as Israeli PM - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfX29BUFJaZWhDaEczLU5kYVFJY3dPbFF3YUZxckhLNnJVd3pjQnF1WEtVUXkxMG5XSFpuSklUX0FjRjhOMlA2ZHMtbjJ4WWhYN1M1c1RNWFNhU0U?oc=5",
+      "id": "dcc33123257ab625",
+      "title": "Global News Podcast | Chinese executive accused of smuggling Nvidia chips to China - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xQV9CY01qTjFEekJPbGRIVHlRT21vanU1ZEU3dy10TldaeHNUQmJlaVpxTFFRYUV4TElXdHpfVmlReTRVWGtzaTNXMVdoZGFS?oc=5",
       "source": "BBC",
-      "published_at": "2026-12-07T09:34:52+00:00",
-      "score": 53.16,
+      "published_at": "2026-12-09T06:06:57+00:00",
+      "score": 54.85,
       "corroborating_sources": [
         "BBC"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "826b88b83970ded1",
-      "title": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list? - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRWNLeTV5bDF4QUhSYmNQS0I1ZUFObWNIT25VeU9EYnhLS1k2U0Y4QzhoaVdJUEUxYjVUa0RSWDg2TWRhS2FEN1ZXX3kxYllzNFNIZEN3TVRKc2tkZWhCY0FYc2QwMWdOSUM5MWZabmJsUzJBdnppRDFOdlMtMzNiLVhST0pxRGFILUhFMnIyS1hJVE50QlU0c0diZUF4WUxx0gGmAUFVX3lxTE5wUVY4SERXdGxSVURrSWlKQ2d1OUxaY2RiZ29fVHlKNmcwdXBXUWR3WkVpS2RuSUNKdGt4bW1fdkFrSkwwZFdnbHRzNURYUGZYWnNrRldicmdvSElwbGpuajBna2RXTHl4WVpxdG1YRWdFYUdDanlTekpSb2E5WTNOSEJSTUZXbGxaTjZKUXNnbWRLQTNPUjd5UjFwaU9ZTTUxX2txZFE?oc=5",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-08T11:16:27+00:00",
-      "score": 52.46,
-      "corroborating_sources": [
-        "Al Jazeera"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "75dd556558b1a50a",
-      "title": "‘Chiikawa’ y la política internacional: ¿por qué empiezan los conflictos y cuesta tanto ponerles fin? - Nippon.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41WjhNQUswWmlSV3Q1UVZ5bWQtMTBQSkFGdGtyVUpCVGZLSmEyWm9Od0FoaHdMYlV2cnFUcXNYTElsRm5rNnktTURCTGRjdVdWTjJ6Nw?oc=5",
-      "source": "Nippon.com",
-      "published_at": "2026-12-08T00:00:00+00:00",
-      "score": 52.4,
-      "corroborating_sources": [
-        "Nippon.com"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "6e246ee900bfc80c",
-      "title": "El fin de la era Netanyahu pone a prueba la alianza de Milei con Israel - Perfil",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZXEweFhUUEI3RGc4TzFzVFRLUFhwT2ppeTh2STc3ZmZ6bm1NdHJ2anJ2dHM5RUN6dXc3X3JZRTNRMnVsYUNMWGRTRzRtZDJCMXdkT2Z1LWo3NmY5U3RjamRqVWFsbWt3X05mZFJPX2tLTWRzMU4zM3ZuZUVLSmVCRkFNNGZFU0NLLUpheUlfekFoQTBKRDZveTRpZDBqck83SFZaOXZCdXFmRHFrbHZSbUdhcEdwcGFTVnM5UFdB?oc=5",
-      "source": "Perfil",
-      "published_at": "2026-12-08T08:32:51+00:00",
-      "score": 50.27,
-      "corroborating_sources": [
-        "Perfil"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "364f079ad167d2d8",
-      "title": "Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down - CNN",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0hUTk1rcGdDeF9IT2kycEJRcUxReGZTQl9zbVNEdHpOcUU1dnVuMFkxbENOYVVTOW44Z0NzdVJ6d094dTJ1cTZrYnk3MV8wUUs3dm5SZWNydkFCeWJYYzRvOHpVLXRLOWNOOEtJVDdoLVJPQ3lhczBsLXFmSEpjYg?oc=5",
-      "source": "CNN",
-      "published_at": "2026-12-07T19:34:34+00:00",
-      "score": 49.86,
-      "corroborating_sources": [
-        "CNN"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "0fff25db1cf8ccd1",
-      "title": "Eisenkot’s High-Wire Act - World Politics Review",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZzliNWhhcUoxbVpLX2g4emg5dENWMllDS0NmTEtEXzFKdk9EX2gzaEZQcTJhM3I3Z2JuRFEzMWI2cnNaQUw3UDVHa0dBd3BIb2VOS00tbEYzYVN3ckl4QmRHNVZXdEtnS0hZX0xCSExZNEVXQTR2RWJ3WHJyY19nWXhhbjZVcXc?oc=5",
-      "source": "World Politics Review",
-      "published_at": "2026-12-07T18:39:34+00:00",
-      "score": 49.38,
-      "corroborating_sources": [
-        "World Politics Review"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "d8b4932c0c4b2789",
-      "title": "Governo regulamenta regras para hotéis e prestadores de serviços turísticos - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdVVlcG1EbG8zbzFlRm5jdW9EOHBvckd2MUpHbTBXVUp3WVhuYzA1eTFZaEpIdW14bXNjaXRVamxRSWlpOEZ0RDVCZmFoaDRyclNHaG5fM3FJRFhxQVQ0TUhhVk1RdTUyNm5YdnZqRVlTTDNQVVBfTzdBYjJneGFRcV9RYmNCTG1NeFlGRjNlQXJjTmlTNmphNC1pNmNLZXlQWmk3YmU3VEZiYUVrb1hVZy1nS1IzaFp6amc?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-12-07T11:14:35+00:00",
-      "score": 48.86,
-      "corroborating_sources": [
-        "Poder360"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "bfdd2a4201fcedbb",
-      "title": "Birol recomienda a la UE ser independiente en su política con China, basada en pragmatismo - El Periódico de la Energía",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZEkyMEtDU1RpaklGTGZqVF9wclZQZkJjejMwNGZLaWJJTS02Q0tCS21KZzVsMVlIeHVQRFRRQkZSZkkwczVDUmF1elBMM1EzM05Ka2R6SS1YQW8tbWVpdk5OeTBrUGZaYkFrU2prbjFiLWF1NHl2ZnBmMDlTNXIza1d0Q2VJc3hzVVp3X0tHTldDVWdoYUtPRDN1WXlLMDFPQXBVaVJnQ09NRFVfZFU4Mi1zakduTjBLVkhZOTE3TVFnVlE?oc=5",
-      "source": "El Periódico de la Energía",
-      "published_at": "2026-12-07T17:34:15+00:00",
-      "score": 48.81,
-      "corroborating_sources": [
-        "El Periódico de la Energía"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "39bb1e5cc14ed632",
-      "title": "Iran, Emboldened by Trump’s Midterm Defeat, Takes a Hard Line on Hormuz - World Politics Review",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50OHpHLTNBZnRhQVNjcWdDRUQ1c0dlNGJLSHJFajM5T0VQQzZHMW9SMnl0eXBjYWdHWC15TFNoTi16b1dmQ2s0OTJWRW5DTm9Sam5xeWxXXzd6N055WjFHMFUwNkxSUy0zMGcyal9QQXVMYmFra0dTS01R?oc=5",
-      "source": "World Politics Review",
-      "published_at": "2026-12-07T14:42:11+00:00",
-      "score": 47.41,
-      "corroborating_sources": [
-        "World Politics Review"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "1240a4270aa3801f",
-      "title": "Venezuela, una transición sin calendario - Política Exterior",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWlDY19SNU9WWWVwS3NXTlJLOUVaa1JyMzl2c1FfRjEzTk43bS00ZFp2ZVhEQ0tfb0Nwd3VFd0d1Z1RiekY3RzZZUkVZVGQ0eDRVcDlHNWhGaWxUd3N1LUlmYnduU1JqSWNpM2Rhei1WaGg3QUZVbDBhSzJQbmV2ZHZuQW5ma2tuY2c?oc=5",
-      "source": "Política Exterior",
-      "published_at": "2026-12-07T13:53:50+00:00",
-      "score": 47.03,
-      "corroborating_sources": [
-        "Política Exterior"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "7a714059dd408664",
-      "title": "Mercosur’s Wins Are Being Overshadowed by Its Divisions - World Politics Review",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaTJhT0FpYzFSZ1pmbno5WkdnV1pvTnhBUU5ZZE16VkVuOV84ZVFxM2dINF95NnZtanJuRk90ejF3aFUwVE9oSEtselpnSTRwRmh1SEZJb0h4N2FzNDBaR0pFQ2JSaHN2Uk9NSU5VWWU5WURQUWhQWnhzbDZTcUFLbw?oc=5",
-      "source": "World Politics Review",
-      "published_at": "2026-12-07T13:30:00+00:00",
-      "score": 46.85,
-      "corroborating_sources": [
-        "World Politics Review"
       ],
       "signals": {
         "source_count": 1,
