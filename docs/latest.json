@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12T19:44:14.542933+00:00",
-  "next_update_expected_at": "2026-12-12T23:44:14.542933+00:00",
+  "generated_at": "2026-12-13T08:40:01.137417+00:00",
+  "next_update_expected_at": "2026-12-13T12:40:01.137417+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
     {
-      "id": "4faf404b541de823",
-      "title": "Misiones busca abrir mercados en todo el mundo con una política internacional impulsada por el gobierno Provincial - Noticiasdel6.com",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb0lEOWRRMWpjUml1aHpiUWdKdE5Sa3JaNERfY1kwdVI4eXMwaU0zbFlmNTZ6MnA2cVBDdE16T2dXczFpdUV0UFJoSDNyNGE1WnljVXB6UWxJTzZ4U0Y3VV9RczZPQngtQUZQZU5aNm1MbnJaZkg5VjlWeUU2S09rMk9XeTBHVEtvYlBRUExGVkVOSjNEbzVsclNlUmV0dXJBcUw2UUVhN3JvUzJIQmxxRkNDOVFoeFk5MVJHRHRrNUR3YzltaU1UXzltNzJIb09sRzJ5NTNiVQ?oc=5",
-      "source": "Noticiasdel6.com",
-      "published_at": "2026-12-12T19:12:11+00:00",
-      "score": 74.81,
+      "id": "1b621c85e79b9f84",
+      "title": "De Sánchez a Feijóo: cómo se fija la política exterior en un traspaso de Gobierno - RTVE.es",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLU9sZDZVU2VJd2VGOXMzT2xPQmd3NUJVakxGSG9TZ2E1cHZaY2g3YmhQYnM4R1Y3Sk9USjNma24yQ1lVSnUxN3ktTmFYZF9pVzlmYXRSRTlod2pYNXpXcjBLSnc1OHhraTRicUNETzE3eFJaLTAyU0RDeGYxbUlRTVU2UmgyWUU0QU5MOTFORkx1anpsYkxOSDViSkNvTjVGZXlhdGdpZ2t0a1lKT25PTFBTdw?oc=5",
+      "source": "RTVE.es",
+      "published_at": "2026-12-13T07:49:05+00:00",
+      "score": 74.43,
       "corroborating_sources": [
-        "Noticiasdel6.com"
+        "RTVE.es"
       ],
       "signals": {
         "source_count": 1,
@@ -21,14 +21,59 @@
       }
     },
     {
-      "id": "32fbdc765e5ca05a",
-      "title": "Mass protests in Rome and Berlin over Italy's government and Germany's far right - Newswav",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGFBV3dIZFR0Qzk1cDNXblJFeWhWYXlrM2ptczRDcXdET01vOVFnMGQ1RmptRnJpX2EwN2kzQWFMTGFrNUM3SE9xb0lnQmgwSnE2U251ZW84OHE0VDkxR2Y4dG1YUm9DT2xmVlh0dWJxRUNJU24yQ2FpZXdHSjVDN1dnQ0hkbGhSQjM5Tk5XbVNEam5oczhhSEZpcnFhOG0xd2JOOWpLY204MGpWWHVsOER4bDQxdw?oc=5",
-      "source": "Newswav",
-      "published_at": "2026-12-12T16:09:08+00:00",
-      "score": 71.21,
+      "id": "c4cbaec564be4580",
+      "title": "Congresso negocia pautas de interesse próprio no fim da legislatura - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV2xtSlJGc3VVcFZMRFBHUi1oMThWZTQxeTJOSE5BUnZKWHFtTnViMjdFaVo4RkF4MHZxZTVWOTRHX3JJSi1nTUhIN09kTjMxSVRNOWJHNEJRQk9vMUxoemk4T3c1SHlUakxSSlJYZTJuNmtEYlJFZVBYdThCaXBfOXN3Qmg3QnRJaTdUMWNSdVRqQkN4ZjNfVDVPSE5yVUtLMUFya1lyUFluU3djLVQ5NUwyR0dlZWs0?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-13T02:00:00+00:00",
+      "score": 70.87,
       "corroborating_sources": [
-        "Newswav"
+        "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "33765e215fed4c33",
+      "title": "PP y Vox multiplicarán los contactos mientras chocan en inmigración y política internacional - Artículo 14",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcndGN04tbHBuUUc0OFVIekdiNmNZU01HSlU5MGtneVNDaVJ1OWtTZ205aFhqVWIyZ0ctUk83dklkMFZ3LXk3bFBVV2hhb29PWVF6clFsaHNUdWROLU91ZVQ4MkNzbkpaNVpBMXdwYVoxV1hBTkJQNXlXS0JiMDh0VFdZRHh1WGJHQlJJZ1ByUU1HcDh2WTktd2V2WkxlT1F4OXRoTTJmOXY0Vm1lT3JVWWpOTHk4cWt1UUVpdmtKUVg1Rm9ERnVjTEE4b01KUEg3MzNrMGU2Vms?oc=5",
+      "source": "Artículo 14",
+      "published_at": "2026-12-13T04:20:00+00:00",
+      "score": 70.37,
+      "corroborating_sources": [
+        "Artículo 14"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "630b2bd3644a0b11",
+      "title": "Trump expands use of political appointees across federal government - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZkl0RUs5ZG1wTkxudlEyUmRIM1JNT1k4YzhhelNfbG9MNzAwSzNXMW53TWFOcTN3c1dxZDV6RXJOanM2U1VjSy04RF9SUzdFMGlxUmZTQlZjT3pFT0xPTkxrWF9aUWprOE84dzFIUkVhbUFQazZYNDFienJXc2Fqam1OYngtbDRMUktMcmFaa2U2T3l3clgtQlIwVmhlcE52ZHE0d3BpX01FeVZGU0tDRWNzd0NpTTBreWpEZmVnaFZnUnhw?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-12T20:08:34+00:00",
+      "score": 70.25,
+      "corroborating_sources": [
+        "The Seattle Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "453a65d437c9d8b3",
+      "title": "Chile ante las grandes potencias: soberanía, autonomía y política exterior - Diario Constitucional",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMUxfNHhaN1B1aDZWNFZHUzFodVdSaUhkVDVXZXhoQUFwMEtORmZaaDN0ajJuaVZUSlJMa2VXOGZ0X3FfaVFqVGc5Y0tvWU5HV0lzUTNlbTgzQ09fU0tqMWV3ZEJfb2lHRVlHQzRFUGU3bUE2Um5MTENka3VqWFowd2JCTlQySFNPeFdGZGQxRk04TlVKRUJWQW10YlhxTTNKQzhrVC1Db0JEZ2wyRFViTmpLcnQ2VjdwYmQxdnZnOG1GYU1wckE?oc=5",
+      "source": "Diario Constitucional",
+      "published_at": "2026-12-13T03:25:38+00:00",
+      "score": 69.38,
+      "corroborating_sources": [
+        "Diario Constitucional"
       ],
       "signals": {
         "source_count": 1,
@@ -40,8 +85,8 @@
       "title": "A ‘crazy’ 2027 looms in New Jersey politics | Mikie’s World - NJ.com",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcW1xaXlhRmdoend4RTRadXlJa1dVT2Zyc0ZibTE5ZG5GU3N6aEQ3amFUQ0oyMkJMLUNzNm8wckpTYk95S0xzLWZibDBMdVQzTVNfSWN6alg5ajM4Y1RjNkREZjRlNS01a0lIZ2dvMENrQ2ZCY0hFYS1vSktYOFNvWVdqa056dzJBSmhfWGRObERZS3V5Y1E?oc=5",
       "source": "NJ.com",
-      "published_at": "2026-12-12T15:42:00+00:00",
-      "score": 70.7,
+      "published_at": "2026-12-13T02:35:00+00:00",
+      "score": 68.48,
       "corroborating_sources": [
         "NJ.com"
       ],
@@ -51,14 +96,14 @@
       }
     },
     {
-      "id": "df6bdfa9a1ddd9c1",
-      "title": "Senado Cultural é inaugurado em Brasília - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYnprNFpQLWNTdGkyRk1yM0VWSXBEcE13N250ZUJXZXFoalNTalFDaUlmMDAtU0F5cGI2Qm00UVV2UkcydGhHX0lwWkV4SUZxSEk0d3JXZ3hpcGI5TmNPYURTQVFNOUMxN2lNbkJBYldSU245SWoxdlV6YnZ2WFVVNVBZRlQ?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-12-12T12:14:49+00:00",
-      "score": 70.02,
+      "id": "5dc17de1d0f99bc9",
+      "title": "Thousands join Tel Aviv rallies for and against new Israeli government - The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeHhIcmlhdmpucTZLaXdOelp0aF83SGpBMUN6bFVBODJwRjFMbDNzWmpadkhzeHNQWFo5Q3ozZkx5NVdmY1RZWWtJRTdxWUF0UXBDT1UxMVVRTHRMWGRyYTBBRlo1dmFRUzUyTXZhQnZPM3NULWZTTDlNUmdfTmwzS0ItcC1VMTIxT2ZNc3kyOFc2WUh5SWxmYWpRblE?oc=5",
+      "source": "The Japan Times",
+      "published_at": "2026-12-13T01:52:00+00:00",
+      "score": 67.73,
       "corroborating_sources": [
-        "Poder360"
+        "The Japan Times"
       ],
       "signals": {
         "source_count": 1,
@@ -66,14 +111,14 @@
       }
     },
     {
-      "id": "2ed63ecf90fa12d3",
-      "title": "Aliados veem Lula preparando volta política de Haddad em 2028 - Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSTBGWkZWaHpKaW9mUUZDVTlGVnhQVWY2ZVVxZThGcm5vRUZyVzFzMUxhWW9RRG83TTZzUnd1SzM3S0g4eXI4MVI2NkNwd0JIWldNaFpjem9JblpfTzZBUW5yQ2tELUlHZ21jNVExVHJIUUFrOHlwYUNwWk1BRk9WT0h6SGVUQnc4UjBJeVhKSE4tUzJWblFVSDh1OU03YTJDRzF5OGpXY0sxSVpBVTlxNQ?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-12T08:00:00+00:00",
-      "score": 65.96,
+      "id": "1ad8fbf800f06606",
+      "title": "‘Who will be next?’ Race for president is the most wide open in generations - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRVBiYnVsOFV5cXR3VmdReVpyN2ZmSjJRcGh5a0FNSXg5Nk1zUGY0VVdaV0tvZmhwWGNXNFNQNmVFd0JrekNqdmI4cktLc2ttbzdCQ2tYMFE2UktxZGhTZjR5TWM4cnJzb19aN1ZqTk9FdWVxOGNNMk5yQm01ejVFLWRFZ3M4M2VxaHJsRkVBWVBYNUZYTDdaZ2ZPZ3ZtZVVBYV9rQ1NFelFSeDlPc25xMndFazhNX2wxYTVXQXpYSkNsczlKdGQ3R1E3cw?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-13T00:44:08+00:00",
+      "score": 66.58,
       "corroborating_sources": [
-        "Metrópoles"
+        "The Seattle Times"
       ],
       "signals": {
         "source_count": 1,
@@ -81,14 +126,44 @@
       }
     },
     {
-      "id": "3f8842b70c89e7cf",
-      "title": "Feijóo y Abascal proyectan sus visiones propias sobre el futuro Gobierno ante sus socios en Italia - El Correo",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdnc4VVlBYmJ5SE1KMGhGbkxjMk5kTXFONF9NVjJvaDg4djVPUVliLVNEX3VDeUtnWS1ZZ19EcUQ3X1M2dEk1RTB0aWlQaEZ6VnNIU252UkJaY1NTbEtjdy13bnVWYnVCYkNNZ1k2X2Q0SGN6ME1MVTRycFR2QU1hSTBpb3lvVjNLb2xub2V2VGhVZ0hMX1hNNk5Ob3h5YUF3N3lEaEhvS0MwNkF0U0pVazNIWdIBuAFBVV95cUxNYmE4cXU0T082aGs4OEJXZmFqeXhYQnNVdnctcWswNDlrVHQ2Qk5SdWlHV1hjVDRaXzdOLVo0TjFuSnRhOFJzX2xiSF9nazFTR0tVMDJfelJPRlp3b1ZjdXN1OVFBclFsVHR4WmJTOExGcWxnUUY3SWRYem5wQzRtLVdxbG1PblVERVd5eDlRa1NOSmp3SWVxRjlFX0FtZFh2SXdoeFVUbmxLeVptcDNQdmFnUnRTb3FV?oc=5",
-      "source": "El Correo",
-      "published_at": "2026-12-12T18:27:57+00:00",
-      "score": 65.91,
+      "id": "c3927386268df8d9",
+      "title": "El G20 toma el pulso a un orden internacional en crisis - infoLibre",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX245UTZEYTlrNmVKdFNHNFM3V2VvZmtXSTR4bTFyVWRac0E3ekJZbnhLRDFkY2NlVFFJS2lNRWt6VXA1aDdZSmlqNWs4c3RNOXVydHBxS3QwS2lKWFhvdkRSUXV3OVNkd00wOFRiel9TMFQ3Skt2STcxMG56RUg3c0t5LWdDc1oxU3dwRHdKbWVCUGFO?oc=5",
+      "source": "infoLibre",
+      "published_at": "2026-12-13T05:01:25+00:00",
+      "score": 63.15,
       "corroborating_sources": [
-        "El Correo"
+        "infoLibre"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "4faf404b541de823",
+      "title": "Misiones busca abrir mercados en todo el mundo con una política internacional impulsada por el gobierno Provincial - Noticiasdel6.com",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb0lEOWRRMWpjUml1aHpiUWdKdE5Sa3JaNERfY1kwdVI4eXMwaU0zbFlmNTZ6MnA2cVBDdE16T2dXczFpdUV0UFJoSDNyNGE1WnljVXB6UWxJTzZ4U0Y3VV9RczZPQngtQUZQZU5aNm1MbnJaZkg5VjlWeUU2S09rMk9XeTBHVEtvYlBRUExGVkVOSjNEbzVsclNlUmV0dXJBcUw2UUVhN3JvUzJIQmxxRkNDOVFoeFk5MVJHRHRrNUR3YzltaU1UXzltNzJIb09sRzJ5NTNiVQ?oc=5",
+      "source": "Noticiasdel6.com",
+      "published_at": "2026-12-12T19:12:11+00:00",
+      "score": 61.44,
+      "corroborating_sources": [
+        "Noticiasdel6.com"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "8b779838ffe2932e",
+      "title": "Belgian prime minister resigns after failure to agree cost-cutting budget - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEhRTWUzNTEtZ1BkNkJkR1FxX3JVYzNPamlyY1R1dkEyamRlN1BrRWNUd1F5OExTVkdUMDJ4YURKS0FTOG02T0dsdE1uVURyb3Y1MVd3UTJZcDk3di1GaVN3V003c0s0aXFnRUE3MU5EU2NQZURPM0ZlTTN3Y2NwU2pBcDJhc0FjVWZXOWY4ZUJUanIxLUJCcE9SUUp0VFMyWGVNaC1STEVsQQ?oc=5",
+      "source": "The Guardian",
+      "published_at": "2026-12-12T17:09:00+00:00",
+      "score": 59.72,
+      "corroborating_sources": [
+        "The Guardian"
       ],
       "signals": {
         "source_count": 1,
@@ -101,7 +176,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZDZOMFFaZzdXNW5ndHctd0dzWDNUMVFfR1dxSWtoclNhVjhramZzVjNSczkxaFd5SVFUS1dxakhEaU1FbWg3X1VYVmx5V2JpdUlWcUNjUGFYRWpKNnRHRG1HSHlQN1RWME90NUNnM2YtT0lCWjRQcjVGakZ5eTg0ZXRRN2FMY1dWQTNTQ1BpZEZhS0J2d3MteHB1d3JLVlNZZ3RVZGFWNk1HWnhXS0ZIcWh1MEpqMUREaDRZbW91M0llZw?oc=5",
       "source": "PanAm Post",
       "published_at": "2026-12-12T10:39:48+00:00",
-      "score": 65.45,
+      "score": 54.9,
       "corroborating_sources": [
         "PanAm Post"
       ],
@@ -116,9 +191,39 @@
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZmdQZ1NxVWZzeGprcW5fRHJNWHpGeTRPWDdwQ0lWVVp4TzhHOFl6YmNfa2ozdzlBaUNjb1NPUDdlUUhkV1dsa1h6SXhPRVpWUDc1VHEwSGVCcW9QaXFtaE5Ib3AzUjFmMTh6emstZU5uc3JGSGdfTHNJUVpsVFo2eEc2MGRYRWlXajNNb3FDQ1dPMDhrYVE3QVBUcUZNcEpIX1U1NmlvTzlxTVVCOVBLZGxCbGgzd0xTdENnWUZZMHoyWkE4RHNYRm5pbmVHbFVzdXdPdDgtWF9uRUJJOW5sSkhCeG1ScEs2UzZPeXJ6X0diUDJTdXhLUzN0Y1g4Zw?oc=5",
       "source": "COPE",
       "published_at": "2026-12-12T10:26:41+00:00",
-      "score": 65.24,
+      "score": 54.75,
       "corroborating_sources": [
         "COPE"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "3f8842b70c89e7cf",
+      "title": "Feijóo y Abascal proyectan sus visiones propias sobre el futuro Gobierno ante sus socios en Italia - El Correo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdnc4VVlBYmJ5SE1KMGhGbkxjMk5kTXFONF9NVjJvaDg4djVPUVliLVNEX3VDeUtnWS1ZZ19EcUQ3X1M2dEk1RTB0aWlQaEZ6VnNIU252UkJaY1NTbEtjdy13bnVWYnVCYkNNZ1k2X2Q0SGN6ME1MVTRycFR2QU1hSTBpb3lvVjNLb2xub2V2VGhVZ0hMX1hNNk5Ob3h5YUF3N3lEaEhvS0MwNkF0U0pVazNIWdIBuAFBVV95cUxNYmE4cXU0T082aGs4OEJXZmFqeXhYQnNVdnctcWswNDlrVHQ2Qk5SdWlHV1hjVDRaXzdOLVo0TjFuSnRhOFJzX2xiSF9nazFTR0tVMDJfelJPRlp3b1ZjdXN1OVFBclFsVHR4WmJTOExGcWxnUUY3SWRYem5wQzRtLVdxbG1PblVERVd5eDlRa1NOSmp3SWVxRjlFX0FtZFh2SXdoeFVUbmxLeVptcDNQdmFnUnRTb3FV?oc=5",
+      "source": "El Correo",
+      "published_at": "2026-12-12T18:27:57+00:00",
+      "score": 52.81,
+      "corroborating_sources": [
+        "El Correo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "c9911709ca46e76e",
+      "title": "Dia Nacional da Limpeza pode ser celebrado em 20 de setembro - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYm9FQ3NKVU92b2pMRW5BWkFxWF9QdlFrUnVWZk1TQ1g4djRCY05pNFJDNXR6ekZydkh2alZwczRWcXNQMEhwQUJfbkZKSUtrQXc0QmZFbmRYblJiME1oZ0k2dTB2dTRad1g5NzZwQ3RrdUZVNGdCbEt5Z082eUt2NTM0d2xmeG9aOXVZclVBSGR2NnA2S29NLVNPQ0E?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-12T14:11:27+00:00",
+      "score": 52.41,
+      "corroborating_sources": [
+        "Poder360"
       ],
       "signals": {
         "source_count": 1,
@@ -131,7 +236,7 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjZWVE1IaDVhTDY2NDRwYjhPeHh4OTJJSDd4bi1QX0NIY2FBeTlFcmJOSU1vcnlvWGJmbVB1dkNFWVhIUEhzT0Mwb2pyNUhwV19KOHdMbHJRVGhXY1hQc1dIN2QzX1ZpRDQwT3BiSHVNeS14R3RFQ0JTTDVETnlkT3haaFTSAYoBQVVfeXFMUDBSeHMtN1hSY0I0c0JXSFZLX0tmNzVhalkzaU1PYmZ4ZEtxZGZrQ0pIYnJYakE3WmMyYWR2bkJpMWx5YWNwcXhlUVJYbk4ySzJ0eTNYX1I4ZG5vRnJ3QkRXb0d6NWwwVlBoc29udlBMVDU2aEplQWtGam5zRTV2MkNqUFZrakFvSVJB?oc=5",
       "source": "El Economista",
       "published_at": "2026-12-12T16:43:35+00:00",
-      "score": 63.87,
+      "score": 51.38,
       "corroborating_sources": [
         "El Economista"
       ],
@@ -146,24 +251,9 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYURnX01oNTZnNW1hbEE0OUpiLWQ0M2dsZG9jU00zV1VVTEg1aGc0YlhibEpueFNDWTRWSGljbWZ6NEswUlJYUFlRM0xMNnJFRXFRRVo4WVZ6MDExclA3c09JeUM1SXlzNGZvXzRfcHNkREFkQmY3eVNvODFMaHBqVjhlNjZnZ1haeTl3N3Nud1R1djktSXJ4U2ZqckNwWUpYS2V6UXNUVERHdGZsQnVxN2hoTEdhcXBEV25pTnJSekxsUXVhWHg5bFFKYWlaenN0YU5aWg?oc=5",
       "source": "Universidad de Chile",
       "published_at": "2026-12-12T16:33:20+00:00",
-      "score": 63.67,
+      "score": 51.24,
       "corroborating_sources": [
         "Universidad de Chile"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "9e4898dd845fad0b",
-      "title": "LA RIOJA REUNIÓ A LÍDERES DEL ‘GRUPO PUEBLA’ EN ENCUENTRO INTERNACIONAL - Rioja Virtual",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONkdxbDdSSHREbkhEMHEydGk4TjFSdjRKZEZoeE93eEdXMnd3d3k4bVdPQ1YyNllZZ0lFd1c2STZ1dzBrMXlQNDFYeUl1aDN0TEgyNVNpRWNWVlBNZXlPMTFCSV8tM0VYeG1LUF9XMGphYmpjcHc5NF94WFVla0hHd3BtbnZvbmFZTFcwZmNQUkFKaVk4eGVKRmtOMnBBRmxCNHY4?oc=5",
-      "source": "Rioja Virtual",
-      "published_at": "2026-12-12T14:52:00+00:00",
-      "score": 61.78,
-      "corroborating_sources": [
-        "Rioja Virtual"
       ],
       "signals": {
         "source_count": 1,
@@ -176,7 +266,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR0NBODB1YnJnbklZa0YwNDBUaWozeTZiUHh3Rm03VkJoVHE0cUNrZFIyRmcxcDRDZUd4d2N0TU5jX0N3d092NmRVMjgxdnNmcEFVYlh4c2M3SXNCQVV3aGRidGs1QlZ0ckVWSk4teEl4bk5wbWthU2g3QzIxRmZZM05YYnpQcUYxUGxOZjQ3WURLTjNYRmcyMHpzcUlCSXU0OTRXTnlCYjI?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-12T11:08:54+00:00",
-      "score": 60.93,
+      "score": 50.23,
       "corroborating_sources": [
         "Poder360"
       ],
@@ -186,74 +276,14 @@
       }
     },
     {
-      "id": "dce5e008facb09ad",
-      "title": "Cómo erosionar tu propia democracia - Política Exterior",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTYxN0xVR0lGQjFzXzlKaFdjc01fNEhId1lDWEt4V1h4UUg2MjNlN2JOQ2xpbnpObURiUVVtTExpODhiV0FyMDQzblk3OVhQbU9fTmJTdk5hM3N5SHctWmU1cGM5ZDctS0VCaTNmT1gwRWdPTFJIYVVaRms2cTFpU0pzRFk?oc=5",
-      "source": "Política Exterior",
-      "published_at": "2026-12-11T18:07:31+00:00",
-      "score": 60.57,
+      "id": "9e4898dd845fad0b",
+      "title": "LA RIOJA REUNIÓ A LÍDERES DEL ‘GRUPO PUEBLA’ EN ENCUENTRO INTERNACIONAL - Rioja Virtual",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONkdxbDdSSHREbkhEMHEydGk4TjFSdjRKZEZoeE93eEdXMnd3d3k4bVdPQ1YyNllZZ0lFd1c2STZ1dzBrMXlQNDFYeUl1aDN0TEgyNVNpRWNWVlBNZXlPMTFCSV8tM0VYeG1LUF9XMGphYmpjcHc5NF94WFVla0hHd3BtbnZvbmFZTFcwZmNQUkFKaVk4eGVKRmtOMnBBRmxCNHY4?oc=5",
+      "source": "Rioja Virtual",
+      "published_at": "2026-12-12T14:52:00+00:00",
+      "score": 49.92,
       "corroborating_sources": [
-        "Política Exterior"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "64dbe17a719822a8",
-      "title": "Oliver Blanco presenta lineamientos de política exterior y reconciliación de cara al 2027 - Noticias Venevisión",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ0JCZTcwWVhlNEQ2M21lVHdiVFlSM3J3Z2lIUUlHZi1IdEdTcUdWUWR0blBtVkc3bTlkSUZVYkN6ZDVmcG56ZExTS0EyR3Fob3VmWkQzTVV4X21mRTE1VWFaa2dzaTJKZUVYWGdacmhKSWYwTW04N0pRcDE0bDU1d2tPTGZQanJfemlwSi1zQlpzUDFJRlg4T1hZdmYzZmI0MVpOLTBmZVpoN2tlXzFQWlNiOEhuSWNaTXByVFZZeXlUcF9JbXZxa2ktOTdFSEY5NVMzNg?oc=5",
-      "source": "Noticias Venevisión",
-      "published_at": "2026-12-12T01:57:00+00:00",
-      "score": 57.93,
-      "corroborating_sources": [
-        "Noticias Venevisión"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "5c4ad5c7ca2dea2a",
-      "title": "El Futuro de la Política Exterior de EE.UU. bajo Mayoría Demócrata - Partido Por la Democracia (PPD)",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVJ6VDZsYzhqYU8wRzdOZnYza3hwdnlLcGt4VWJFNF8xWTJCaXJJZk15czJXVGdheGRjVG1rZUJSMTUybnl6T09LWGIxcDZuNzFxYkl2cUtDSFRnOWh0Qk1Ed2JFb1B0bkVrZVlJRXR2dWdaRmNTOWJnSU1rMFBHOW1Edl9mNEdiWG05QkhDaWhybXVNS2tN?oc=5",
-      "source": "Partido Por la Democracia (PPD)",
-      "published_at": "2026-12-10T13:19:11+00:00",
-      "score": 56.4,
-      "corroborating_sources": [
-        "Partido Por la Democracia (PPD)"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "39adf41d8b6caec2",
-      "title": "¿Será 2027 el año del euro global? - Política Exterior",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKVk4wZS1rYlVaTjlQeFdHZldBbnI0QWhuWGZvWW1rQnJxNDFZbzZBYmgzbFY5MExsNmo3akZkeVhrelViR0JQMTlHbzFXdUc0Z0FXdnNrVjZpSUlLdmJ5NkVJeFJOVjgwZzhYMkwyVTJ1XzZG?oc=5",
-      "source": "Política Exterior",
-      "published_at": "2026-12-11T21:37:38+00:00",
-      "score": 54.83,
-      "corroborating_sources": [
-        "Política Exterior"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "f8c9fcc3ea70de5a",
-      "title": "A Câmara dos Deputados aprovou nesta sexta-feira (11) o segundo turno da PEC de ajuste fiscal do governo de Luiz Inácio Lula da Silva (PT). Ainda estão pendentes as análises de novos destaques para retirar trechos do texto. A proposta foi validada por 3 - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PZWlaWmE1dl9yZE41c1BJQWVja2Nwc0lPZ2J6Vkpwb2s0WHhRczZlQXc5eXFZdVJPa3F4SjdlZy1kc1Y5bkI2c2lnZ19hd1c4NHc?oc=5",
-      "source": "Instagram",
-      "published_at": "2026-12-11T16:45:16+00:00",
-      "score": 54.74,
-      "corroborating_sources": [
-        "Instagram"
+        "Rioja Virtual"
       ],
       "signals": {
         "source_count": 1,
@@ -266,7 +296,7 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOVBLbFhaVktpR2ZvN3VTcnNGd1NUdzRWb2w0MUdrd3NCMDlyMVFlQm52Qy02SXlaWS0yd1hzRnRCUzA1Z3dqRTVxOGk5OG9aa3ZwQU9TV1NoTDVCbEJWMXZ1ejdsUnF3dTdLdXotZHJxWmFleVdkT2ZDMkw2SVZuS0xtQVAxejlKakRlS1hWY0FWcUdFeHRVQ0Uwa0c?oc=5",
       "source": "Politics Today",
       "published_at": "2026-12-11T06:40:00+00:00",
-      "score": 54.55,
+      "score": 49.7,
       "corroborating_sources": [
         "Politics Today"
       ],
@@ -276,134 +306,14 @@
       }
     },
     {
-      "id": "8e6448c68d29f616",
-      "title": "Eisenkot under pressure after forming coalition government - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSmN3MXM1VHJuQTg4OUdYQmlEM0ZCOG5WQkZXdUZQVnhvQklLMFkzd25KTS1HaVRrZjY1STdHMFFaVERWekU2SDY5c0hoOXpBcG4xTzNmcUd2YnJDc3ItRFhKSURZZ201RHNRM0FEcm84c2o0blBseFpsaHNlaklKV0Q2QzNKVlJkX3gwREtpZXp1bENZMUlBU0hXV0J1Zw?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "published_at": "2026-12-11T21:09:34+00:00",
-      "score": 54.51,
+      "id": "64dbe17a719822a8",
+      "title": "Oliver Blanco presenta lineamientos de política exterior y reconciliación de cara al 2027 - Noticias Venevisión",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ0JCZTcwWVhlNEQ2M21lVHdiVFlSM3J3Z2lIUUlHZi1IdEdTcUdWUWR0blBtVkc3bTlkSUZVYkN6ZDVmcG56ZExTS0EyR3Fob3VmWkQzTVV4X21mRTE1VWFaa2dzaTJKZUVYWGdacmhKSWYwTW04N0pRcDE0bDU1d2tPTGZQanJfemlwSi1zQlpzUDFJRlg4T1hZdmYzZmI0MVpOLTBmZVpoN2tlXzFQWlNiOEhuSWNaTXByVFZZeXlUcF9JbXZxa2ktOTdFSEY5NVMzNg?oc=5",
+      "source": "Noticias Venevisión",
+      "published_at": "2026-12-12T01:57:00+00:00",
+      "score": 49.65,
       "corroborating_sources": [
-        "ABC News & Headlines – Australian Broadcasting Corporation"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "3fef60b7229093f9",
-      "title": "El control de la política exterior irrumpe en la negociación de PP y Vox para un Gobierno - elDiario.es",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS056RGk0M2k4eHYwejlXWk1UOWtrNUY5TGdhYjBibVowUC1NZjdWWWkyS2FpeE5VMU5zdWx5NVFVZ3ZUR3NuNENZdkFtMVVwb1FwdHhwN0NFSHBOckp3eVVpV3BJZWRqWjEzOWtUZjlBQUZOUlFxTzJERmJjTFJRLU5jYUgxT2dsNlNLNkh5QkcwNjBKWkNPZkFQVlpSd0hIMWQ4MC1Zc3BTek1lNlFn0gG0AUFVX3lxTE9nSmRCZE5HTXhhVVlFYkprTVEzZS12d013RzVJck52dHRIV0VvYmR1Y0picDhGYTBoNWFoWlNWZTgyYWtjNEFHU1pxLWlpU3RkOUxiMTU1dld2T1YyWlh0UzJEU0MtUUZNRk0zMlI4eXRvTEd1RXEtVHVUbzdXazhQMWtYMU0xLWRKUEpaUk9mYUhWN3EwRE5KcVJjaG1rTUozWlUyN0UxdzVEREhuVVYxMHdsbA?oc=5",
-      "source": "elDiario.es",
-      "published_at": "2026-12-11T20:23:48+00:00",
-      "score": 54.01,
-      "corroborating_sources": [
-        "elDiario.es"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "c2d145b7faef3076",
-      "title": "La batalla política española pone en riesgo el levantamiento de las sanciones de la UE a Delcy Rodríguez - EL PAÍS",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMzE0QVB1dHhhMW5RdElqb2pYVDlFSk90WFpha1c5OW1zcTZTUklnLUItN1h0a0czWGhPNVFzd0ZiSVJQdmdBeE5RWi00TGVpNXlRQk1LQl8yS0hEOC1kMERhbEpvMGJxSThQWHFVS0ktZThFLVNjbHJKeml1QUMxMzBDUlBwMWstcHdsQTV3S05WZ29jZ1NzM0VqRVJmRm9SbjZFdzA2Q0Q0M1A4d25xdElQeVBwTTlmYkIwZVNLOWJhWFprR2FVaGduT25CWFY2cjM3NldEWTZDT2tFTHJnWHNNM0JNWXB30gH8AUFVX3lxTFB5MWtwajIyV0hHUjRqZFE2SjlQS29HQ3dwSmVGQXJYcU5DelRVNDREcjlYVS1ERDFpb3RKQ0lJVmJxQS0yejQ4dkFvcm9DTThVZGtKeGVJNUd2al9fbWppd21SVmlSTjNrT1ZkWTVfTGZCV1BTeXB6dnBfMUxjZ2U1OTRjZlRTZnh1Q3E4ME9TS2g5Ry1WUHpYTTdrWERCaTMzcFRDX0RmUWVYX0Y1UEtLcW1aYXJXWU13MWF2VVRVSjFZSXNTczQxbHN2Q2R1TUhuaTJhWE5TdGpNMV9ZT1EwQnBYY2poR0V0bTlNMU5OMk90Q1VydFNOamF4RA?oc=5",
-      "source": "EL PAÍS",
-      "published_at": "2026-12-11T19:15:36+00:00",
-      "score": 53.28,
-      "corroborating_sources": [
-        "EL PAÍS"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "6ac9dfd3b0ed5685",
-      "title": "Vox presiona para tener peso en la política internacional del próximo Gobierno - Diario Público",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkRETDlGcjlJdDlrMjlGc0xXeDVGbVo4VWhiS2ZGampxamk3WUpxYjUwcF9NZl93Um16Q0stbjJFcTE5UVRwNWpDVGNhTFFtdDZBa0RwdXRqMHdETms2R0xzMFpmcWl2OEc2aWVRZzh0aC1zNjJCdnAyakFJQWpGRTBRNVFfbFJiM1k0ZlN0MnhrQmYzU2RzTEpZZ1lHQ1pmWVHSAacBQVVfeXFMT0xZcUQzdy11OXVSTzUxUUp5VU9lUU5HNGxtc2FfSXhkeC1BYTFtNXFLamQ3Q0VNdU9YRDYwN3lFa196LWxQNDAxYk5VRzd5T0dnS0VLQWVUa1FXWDJKTENBVGJCdEVOeVdLVG9ITEFMU2ZRWGE2c19mbnRPdEV2SE01X2w3RTZxTFFzeHpTRmZwRUMzR0NKMkdJQjFPY0NWZ0RWZ1BMaUE?oc=5",
-      "source": "Diario Público",
-      "published_at": "2026-12-11T19:10:00+00:00",
-      "score": 53.22,
-      "corroborating_sources": [
-        "Diario Público"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "5d83f98ff2952099",
-      "title": "Vox pone Exteriores y la política exterior en su punto de mira - El Periódico",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaV96cS1oR21YNVBWUVdfUkJfY3d5cmxuYmdEMnNxOV91bUV5TDN4Mi1KRC0xRUJqYk1TWWVEY2RnUHFDZG5PUDhzSlV1dlgxYm5BMVVJY1hkUHFaOU1qZjZwLUVGTlJ4aHZxcXF0ZXRzdGZmcWRvQWhZUDU4ZTlFZHFJMGdtVi1TMVhNRnVvMTVtX3dYNkZTTWZNTGXSAZwBQVVfeXFMTjhMM3Q3M25jR1RDOGppQ0ZmektJbW9hd24xbEkxTjZpLVVIb3RCd0pWUUE2SDNsOXQzVlByQTVoRE5HYlJUejJwczFtZ1ZVWkdKRUxhSmpqbkJXNEV3Rk1GTE50Z2hBdzBoaXJRMjhFWUROamhGOHdCSUZxWnJtUGtiNWN6SXl0ZTNtanV3Vld6aTJaT1pPYjE2bnB5?oc=5",
-      "source": "El Periódico",
-      "published_at": "2026-12-11T19:00:19+00:00",
-      "score": 53.12,
-      "corroborating_sources": [
-        "El Periódico"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "b13db3db48b38116",
-      "title": "Mais de metade dos conteúdos eleitorais com IA não foram sinalizados, aponta estudo - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaERFaGFmQXhySVJqRWtMbklzUVBwNnlrZ1JvcU9FSlN5RFM2UkNOVmRlYXloZ3d0X2M0Vk1EYThybFdFajJpUFR5SlVGTURZbWE2MmN4bzVmV056TW5ZR0pVWFJ0TkVrWWM0SjlwT2lFQTY2MDdLdEZ6WXRwUWtIYUdnVkltT2VOdFhpanQtUURXWGZ5N2VRVktrQWRxZzgxVGVUTWo5NmRZZkhCMDZ6ZGlucHZxRWloYkU5VHd4NUJxeWZvZVR2WmNZeDE?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-12T02:00:00+00:00",
-      "score": 52.97,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "8e40bd9430f0d352",
-      "title": "Governo restringe uso de nuvens externas para dados públicos - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONlNNMjY2RHJoVmZuZGQ5Nkg5TDBqbkxQRHpZZHhBYkRrVGpmODhpNnowT2Z1X2pmTXdTNUdvekF5c1QyZ2hrMzlIUjJ4c1B5VVUtbVUweHNfdHBYaDRXanZIX1lJNUVyX2JFV2xDWFlIbFg5cUN2NzJlOUJ6ekhKTHVKQTFObWZCQ1JERllWdkdqNmlWRDJCeWVyOEVMZFdzVDlQLVBn?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-12-11T13:13:25+00:00",
-      "score": 52.76,
-      "corroborating_sources": [
-        "Poder360"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "279f4496a42ffea7",
-      "title": "La política internacional de la CTA es Poder Sindical - CTA Autónoma",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wai1kamtNek1rQ0ttOGRMMElMbFF0ZV9nTjRiZDNUX1RxQ2xsNnlRcjNaTVE2NzlPdVIwdF9MXzF3MDNXV244MG1aYS13OE8tQndjMEh3dW5DQ0haaUZBeEZCZ2ViYUxIb2h5WTRoLWNyWGlDSUlTWUdMLWRxaE0?oc=5",
-      "source": "CTA Autónoma",
-      "published_at": "2026-12-11T16:34:00+00:00",
-      "score": 51.63,
-      "corroborating_sources": [
-        "CTA Autónoma"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "1abbbb973e338ede",
-      "title": "Court orders Trump administration to release California highway funds - The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVF9qa3hqd01WMHd4N2Y3MzFEWWc1aDYzNU40TFZvUVU2S0dnZ1hRVldVVVplNTNLRVR0ZmJFLW05THAtR3pSSXp3THZGd0ZuMGk0cmVPUHV3Z3FZSlVyTl9GV0JmcklJV2hpU2ZPMWloUnc3UDM0X1Naa20wQW93RHVNLXFjTThTVVQ1emUtdkhnekNvb1BLd0NBbWJxSUpyLU9nVHBWbGZlZm8xNmtOYW9tbTJCTlVDUGo0VmY1QUQtelNFN2xv?oc=5",
-      "source": "The Seattle Times",
-      "published_at": "2026-12-12T02:26:18+00:00",
-      "score": 50.31,
-      "corroborating_sources": [
-        "The Seattle Times"
+        "Noticias Venevisión"
       ],
       "signals": {
         "source_count": 1,
@@ -426,12 +336,72 @@
       }
     },
     {
+      "id": "f8c9fcc3ea70de5a",
+      "title": "A Câmara dos Deputados aprovou nesta sexta-feira (11) o segundo turno da PEC de ajuste fiscal do governo de Luiz Inácio Lula da Silva (PT). Ainda estão pendentes as análises de novos destaques para retirar trechos do texto. A proposta foi validada por 3 - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PZWlaWmE1dl9yZE41c1BJQWVja2Nwc0lPZ2J6Vkpwb2s0WHhRczZlQXc5eXFZdVJPa3F4SjdlZy1kc1Y5bkI2c2lnZ19hd1c4NHc?oc=5",
+      "source": "Instagram",
+      "published_at": "2026-12-11T16:45:16+00:00",
+      "score": 48.33,
+      "corroborating_sources": [
+        "Instagram"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "8e6448c68d29f616",
+      "title": "Eisenkot under pressure after forming coalition government - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSmN3MXM1VHJuQTg4OUdYQmlEM0ZCOG5WQkZXdUZQVnhvQklLMFkzd25KTS1HaVRrZjY1STdHMFFaVERWekU2SDY5c0hoOXpBcG4xTzNmcUd2YnJDc3ItRFhKSURZZ201RHNRM0FEcm84c2o0blBseFpsaHNlaklKV0Q2QzNKVlJkX3gwREtpZXp1bENZMUlBU0hXV0J1Zw?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "published_at": "2026-12-11T21:09:34+00:00",
+      "score": 47.26,
+      "corroborating_sources": [
+        "ABC News & Headlines – Australian Broadcasting Corporation"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "8e40bd9430f0d352",
+      "title": "Governo restringe uso de nuvens externas para dados públicos - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONlNNMjY2RHJoVmZuZGQ5Nkg5TDBqbkxQRHpZZHhBYkRrVGpmODhpNnowT2Z1X2pmTXdTNUdvekF5c1QyZ2hrMzlIUjJ4c1B5VVUtbVUweHNfdHBYaDRXanZIX1lJNUVyX2JFV2xDWFlIbFg5cUN2NzJlOUJ6ekhKTHVKQTFObWZCQ1JERllWdkdqNmlWRDJCeWVyOEVMZFdzVDlQLVBn?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-11T13:13:25+00:00",
+      "score": 46.94,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "768cca52a549dca2",
+      "title": "Escolhido para Educação, Fonteles teve política educacional do Piauí premiada pela Unesco - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaU9DZkNWdFh6anpFZGhZYlFiWUZHMkl2aG52RmE1aXhLa2poWTJRdktZWmJDUXljMTFQRHZLa1RNMC1MZVpGekNBVm9vc25zV2hVM1BPQ1Y1NDg5LUJtWkMxRlhILUdlSS1Fbklxei00SlUxTlBySU8tZ3MtZ0NJNE9iVUdIZU1EX3ZpRFRJdkstdzg0RGJoU1dqSHBraVMtc3VwaXFYeW5laklhbzREVXVyTmptQTlmMlNBTjZnZEdULVBKdUhEYm94V3VYd29SbS1nQWN3M2tJcTDSAeABQVVfeXFMT1poOVNDSXlKU1Vwc3lPVzRSdWlxNnJSMGdnb19ZNnpwUGZwZ3hBM3NCUnRlVVVERHN3T0otazBtZlllOHlFV1NZWVJaRDExWkJsY1J5dmxxYUhPRG11dVRXenJqUzcwakQ1TDVqZVFqT05ucjlic3h3QXhzQnN2c3k0amdxWGdpVDFxZXFJeUdCRHJBeGgzS3U4ak5wNzhPaFJ3TFM3S1RxaGJBMzZaY0IyN1ZsQm1MaFJGdzkzR2l4UlVoOWRpS0Njb3Fub2VpVllGR0Vyd21KaTlfa00tV18?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-11T12:30:00+00:00",
+      "score": 46.67,
+      "corroborating_sources": [
+        "Estadão"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
       "id": "8f00ce3f78d9c1bf",
       "title": "Lula recebe presidente do União Brasil e fala em zerar relação com sigla que havia rompido com governo - Folha de S.Paulo",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOV011NkFBQmZBNG9PV1Vfb1hraFowQklBUU1DVkFYYlFTVVJwa0ZDOGhjdFZhR1JKVDFQaVNRVjdIaVIxenFIV3NvVnNObWQ2SWxWNmV2aXluZVoyZVpOM29tZmJsZnRHcGxkbUpMVlFaZEZoNURtTGxIcEo0ZDhxX3pnM1JlcUtXMVRzZFZZYi15RlpJLVdCMGtZY1I2NnVGRHV0a0VLNUtwSlhCOUw1cFhoSDRTUGZubDh0bllxUjhmOVFDMHo0X0hrVnJZaHloSU9RMmxNNXkyTHQwMmdfN25sZVp1akU?oc=5",
       "source": "Folha de S.Paulo",
       "published_at": "2026-12-10T02:00:00+00:00",
-      "score": 48.72,
+      "score": 46.54,
       "corroborating_sources": [
         "Folha de S.Paulo"
       ],
@@ -441,14 +411,44 @@
       }
     },
     {
-      "id": "57e291a8db0b9015",
-      "title": "Lula recebe lideranças do PP e MDB no Alvorada para tratar de ministérios - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbDVZa21uSnI0MDhqS1ZxNEVNUHlfLVJZcUlvb1dpcktjMmhPWE92R1hhUWNuOVBEMnJ1LXNVNnJKLWdCS1VVN3A2MDNjY2c3UDRYUm8tME8tYUhBNzZjRVpqMXMydlUyd1lpY19uLWlPYTFYNGtsTmFYbzVQUk5CZ005eHBkNVpSUGdRdW5uQmhVaTk4dXdMdnVhVV9EZ0p5SVRBNS1MN2h0TEdyNmsw0gG0AUFVX3lxTE5KVGpWM09xVEdqTlNPTXpuemw3bl9Bakc0Yk5ZcHJkdlNTOHFWbmR5RC14dkFoMXNRalc5SXotMUhMaWU4VE1oaTlsT1RfaTZCWk80aWY4N2hFZWhGU05FdEJLc0RDZS1XOG1aU2laNFZPcUZQWHJkVkE0bC1zY21FM0kwYlNpSHZHeDNkT3RTRWd2Z203VExwUF96cG9OZnM2Y3pmS054aDNlTml4Vzh6YVViQg?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-12-11T18:13:29+00:00",
-      "score": 47.63,
+      "id": "c2d145b7faef3076",
+      "title": "La batalla política española pone en riesgo el levantamiento de las sanciones de la UE a Delcy Rodríguez - EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMzE0QVB1dHhhMW5RdElqb2pYVDlFSk90WFpha1c5OW1zcTZTUklnLUItN1h0a0czWGhPNVFzd0ZiSVJQdmdBeE5RWi00TGVpNXlRQk1LQl8yS0hEOC1kMERhbEpvMGJxSThQWHFVS0ktZThFLVNjbHJKeml1QUMxMzBDUlBwMWstcHdsQTV3S05WZ29jZ1NzM0VqRVJmRm9SbjZFdzA2Q0Q0M1A4d25xdElQeVBwTTlmYkIwZVNLOWJhWFprR2FVaGduT25CWFY2cjM3NldEWTZDT2tFTHJnWHNNM0JNWXB30gH8AUFVX3lxTFB5MWtwajIyV0hHUjRqZFE2SjlQS29HQ3dwSmVGQXJYcU5DelRVNDREcjlYVS1ERDFpb3RKQ0lJVmJxQS0yejQ4dkFvcm9DTThVZGtKeGVJNUd2al9fbWppd21SVmlSTjNrT1ZkWTVfTGZCV1BTeXB6dnBfMUxjZ2U1OTRjZlRTZnh1Q3E4ME9TS2g5Ry1WUHpYTTdrWERCaTMzcFRDX0RmUWVYX0Y1UEtLcW1aYXJXWU13MWF2VVRVSjFZSXNTczQxbHN2Q2R1TUhuaTJhWE5TdGpNMV9ZT1EwQnBYY2poR0V0bTlNMU5OMk90Q1VydFNOamF4RA?oc=5",
+      "source": "EL PAÍS",
+      "published_at": "2026-12-11T19:15:36+00:00",
+      "score": 46.4,
       "corroborating_sources": [
-        "Estadão"
+        "EL PAÍS"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "6ac9dfd3b0ed5685",
+      "title": "Vox presiona para tener peso en la política internacional del próximo Gobierno - Diario Público",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkRETDlGcjlJdDlrMjlGc0xXeDVGbVo4VWhiS2ZGampxamk3WUpxYjUwcF9NZl93Um16Q0stbjJFcTE5UVRwNWpDVGNhTFFtdDZBa0RwdXRqMHdETms2R0xzMFpmcWl2OEc2aWVRZzh0aC1zNjJCdnAyakFJQWpGRTBRNVFfbFJiM1k0ZlN0MnhrQmYzU2RzTEpZZ1lHQ1pmWVHSAacBQVVfeXFMT0xZcUQzdy11OXVSTzUxUUp5VU9lUU5HNGxtc2FfSXhkeC1BYTFtNXFLamQ3Q0VNdU9YRDYwN3lFa196LWxQNDAxYk5VRzd5T0dnS0VLQWVUa1FXWDJKTENBVGJCdEVOeVdLVG9ITEFMU2ZRWGE2c19mbnRPdEV2SE01X2w3RTZxTFFzeHpTRmZwRUMzR0NKMkdJQjFPY0NWZ0RWZ1BMaUE?oc=5",
+      "source": "Diario Público",
+      "published_at": "2026-12-11T19:10:00+00:00",
+      "score": 46.36,
+      "corroborating_sources": [
+        "Diario Público"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "5d83f98ff2952099",
+      "title": "Vox pone Exteriores y la política exterior en su punto de mira - El Periódico",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaV96cS1oR21YNVBWUVdfUkJfY3d5cmxuYmdEMnNxOV91bUV5TDN4Mi1KRC0xRUJqYk1TWWVEY2RnUHFDZG5PUDhzSlV1dlgxYm5BMVVJY1hkUHFaOU1qZjZwLUVGTlJ4aHZxcXF0ZXRzdGZmcWRvQWhZUDU4ZTlFZHFJMGdtVi1TMVhNRnVvMTVtX3dYNkZTTWZNTGXSAZwBQVVfeXFMTjhMM3Q3M25jR1RDOGppQ0ZmektJbW9hd24xbEkxTjZpLVVIb3RCd0pWUUE2SDNsOXQzVlByQTVoRE5HYlJUejJwczFtZ1ZVWkdKRUxhSmpqbkJXNEV3Rk1GTE50Z2hBdzBoaXJRMjhFWUROamhGOHdCSUZxWnJtUGtiNWN6SXl0ZTNtanV3Vld6aTJaT1pPYjE2bnB5?oc=5",
+      "source": "El Periódico",
+      "published_at": "2026-12-11T19:00:19+00:00",
+      "score": 46.28,
+      "corroborating_sources": [
+        "El Periódico"
       ],
       "signals": {
         "source_count": 1,
