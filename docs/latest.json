@@ -1,54 +1,464 @@
 {
-  "generated_at": "2026-12-14T03:48:28.209721+00:00",
-  "next_update_expected_at": "2026-12-14T07:48:28.209721+00:00",
+  "generated_at": "2026-12-14T20:59:20.007180+00:00",
+  "next_update_expected_at": "2026-12-15T00:59:20.007180+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
-  "items": [],
+  "items": [
+    {
+      "id": "76002f0688eb012a",
+      "title": "Membros da política nacional e internacional lamentam morte de Raoni - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNFVibnJkM2c0MDc3UXBfRVh4eXh0MG5XVE9sVnJnZFRnU0JpRlk0eTdhSzlIZ2hxb2NDZGtNWDM3U0k3RVJtMlQzbEhrZUtDelE4SDdEb3hkNzJtSUdCOUVhZTBKTzhXbVZ2UGdhZDZsRUthZXJLTVlEVFFNaUJ4Mmw3cXpSa0MxQWw5d1JvTGNmUmhKRU5sbmMtYXg4NU9YaUtCTnhydWNLN09WU1E?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-14T20:37:26+00:00",
+      "score": 75.02,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "deec39f4b0c4e8d1",
+      "title": "\"Antes no se veía directamente cómo afecta la política exterior a la vida\" - RTVE.es",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFFLZ1BlOUI5YXBhYzg2d2NvaWZjTUF6SXA0VjFmUjhKSGNxbDNRWU5DMWNvQURmR21PcHpsbjF1bDkyQ1oyMG1zdkdEb3J6bUxBZThYRFNjTFRBbjZmall6VmZXa0ozQW81RTVPMnY4Z2M5dGluTm1EMEQ1WTFlYjBXQ3Foc3lic1lqZ1NvSnVEem51Xy1pRjZNRElfZzg?oc=5",
+      "source": "RTVE.es",
+      "published_at": "2026-12-14T20:15:00+00:00",
+      "score": 74.56,
+      "corroborating_sources": [
+        "RTVE.es"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "d057b62ef03894e7",
+      "title": "Pedro Rodríguez, sobre la reunión del G20 en el campo de golf de Trump: \"En la política exterior de EEUU siempre hay oportunidad para el pelotazo\" - LaSexta",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObXNLRVRrWXdWcW5TZ2FMS083VlZhOWtnSXk5SmNkQXlFODBqd2xHUmNqLTJ6ekNTYmdMN29iV3VzZWFaMW9YUVlBNEZyMWY2OXR6UWxUeEJfVkJ1ZDhxemlCV1c0QzROWHk5Um1kRWJrVm9RMVNDbmdMSjR4X1BSRHJCWWowVXJXODcxOEktamhIQkZ1XzBidkV1YkltOEt6YUZJdW1QSlRScXozczUyT01jb3luVEduWDQ3eDdSa1JEUTFlNERocnJQWDlfLS1lOVNYNUNIUDZLSWFvQzlQOFRvNjVoUTFYMktYWEIxaWRlNm9xd1AzdU1fMXRfMHo0RnlXR1JoM1ExQkxtZlRTVG9od9IBkwJBVV95cUxQT3dWand6UHcxYzVqRFZtTFhzazZuaTh2QXdHLWxyeWZtNkgzamk5SzlhWlpEdnpKQnRtcGZmbk15dW1JbFA1OXhxLUlHcWJWOE9wX2wwejNlTmI1QzJvMTFMbXozODVPX285bHE3eEhWaUw4MzNuTk1nS2FQVk9UQmthSHdlS1pyenZZN0lqbGh4ay1jdE5rRFpLWlA0NEhyWGhpWWVncENHdmFDNGhQVVpMMXJ4YXQ2UmQ3enR0b1lDTkxJSXpCSFJyN3V4ZzduaGN4RjhIWXR0N2V5R09IMTZTald2aWhlWnREVWtVU0VnZDZ6MEtwaXRJYjNPNW93NTBWdFdscW9TMGoybVZkNC1DYw?oc=5",
+      "source": "LaSexta",
+      "published_at": "2026-12-14T19:46:38+00:00",
+      "score": 73.99,
+      "corroborating_sources": [
+        "LaSexta"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "f99daf81ad78bd52",
+      "title": "Política y deporte: la frontera que se rompió por completo en 2026 | El Colombiano - El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmZJRGZ6ak5RNmtrWE5RSDhqSEVVNzBITlgzV19fRG9zMXE5TzBxbUowM1pHWFN2dE9jLUxIcjhJcGVXejVPdGxweTZYODRSMDJzdzBPLW5aVm9CS1gtdlA3bzdvVXpJVFpKbVU5VUJFS1R2WWROV3lmWjNaRWtqWXdFaDI4bVZsTmZ3dHJxbjhJT2xlZVHSAZsBQVVfeXFMTVZSb2swdGVUTUhDOGt4WlZlWnBRUXM1Sk1lRXA4SnhzZnBCNzViUGNXUU1vaVI0T1NCVFAxWFhBRWFNZ2t2TTJiQVRYVnJuaFBvOGlCeF9hdHZ3ZEV1LXdDVnlWRVh4X1UweW4ycnNuYzBjV1hBNXFLREk5RVNVU2NzZXlPV0E5Wi0yb09ZMmlWNk1oRGpaSkFVX00?oc=5",
+      "source": "El Colombiano",
+      "published_at": "2026-12-14T19:02:35+00:00",
+      "score": 73.11,
+      "corroborating_sources": [
+        "El Colombiano"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "1b514e19180ac5cf",
+      "title": "El G20 de Trump: cuando la política mundial se mezcla con los negocios privados - CatalunyaPress",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVhwS0Fwdmt5eXY3M2xXSzJydm9fRDBOVU0tVVJQcGdQVHlWNHdNU2Z6NllaWGFYd0s0c1h0RDJaSHk5TWw0WlRLcGZLU1pPb3Q1VkRrVkZrcjFKR2ZmcWxUalJFQ1pPTTYwb0I3T051Z3ZjUFFnX3dvX054cVRjNk5fc3JIXzNfRzEtU0JiZ05ZOFJEX2d6SWF3anN6Zk9IbHJBeVJlOEJyd185SlRxNUQ0Y0xnSGxZU1RlVTZQU2s2eXZmZ3YxUWln?oc=5",
+      "source": "CatalunyaPress",
+      "published_at": "2026-12-14T17:30:00+00:00",
+      "score": 71.32,
+      "corroborating_sources": [
+        "CatalunyaPress"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "ec6be4d48f09cc80",
+      "title": "Putin is now zooming into the G20. He says, \"world politics are at a crossroads at a fundamental level. What awaits us is either growing economic chaos, or world development based on cooperation.\" - X",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VdFdvWTB3MTAtU2dSVE50Q20xcVZQSWZHQWlhcUlrNkFzY1RxM1ZNMFZGM01xY2RyWmlvWDRheGROdlhfZnEzUlZnNXphN2hZS09wWnZqMFU5dHl0QzhfaFRZa21XTXM?oc=5",
+      "source": "X",
+      "published_at": "2026-12-14T16:51:01+00:00",
+      "score": 70.59,
+      "corroborating_sources": [
+        "X"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "9d89b6a29494755c",
+      "title": "Ni Yalta 2.0 ni reparto del mundo: Shenzhen y la gestión política de la guerra mundial híbrida - Perfil",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU3BQblpFV012Nk9DbmtndGxKS1Etd3hPY3ZhOUVzWG50MWZGa0tCM1hrZHJhdjdrdWI1OGM2aDYyQ2tTMDR4ZDZnRkFZN0xWWUYwajVRanZCdDVTYVlmU1BWTWVXcktqakFldGdWbWp6SjMtX1gwUlU5SmduX3psZGpEc1lJZ3dmY3hBM0lRNmhiWkdhaHdIelVFeFdkdzNVSHlyUEJ2cEM0WnhNUzh2SEstT016QmRyRzV2US1iOVhHZ0M3NWREaVVlb29Vbk5qTW1Z?oc=5",
+      "source": "Perfil",
+      "published_at": "2026-12-14T08:35:47+00:00",
+      "score": 70.37,
+      "corroborating_sources": [
+        "Perfil"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "cf4154802f82ec94",
+      "title": "Cumbre del G20: Cómo Trump convirtió a Miami en el centro de la política mundial - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaRzVzRlpaM2tSTUkzZ0dKa3E4X3pndWN1Wm91bDdQQXJhZTZqQWR3SDlyTWM3WjJsRndsdEZjdTBiaHo4ekdnRU9fRFFLb1dYUUNPbHVxY05kVnRB0gFiQVVfeXFMT0VtY09sUjZtRFZPNlV5bnVva0tmM3VvVURGWGhXMVludWpIYTNyVHFRWXVET0tnbjQ5bjVFZTl1enhqUjQ2R25xQ3d5Wng2MlhUbDZZUEt3d3VZNlZLNFJIZmc?oc=5",
+      "source": "BBC",
+      "published_at": "2026-12-14T14:19:40+00:00",
+      "score": 67.88,
+      "corroborating_sources": [
+        "BBC"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "1aa8ac58466fa21a",
+      "title": "Lula chama jornalista da Folha e GloboNews de “imbecil” - Política JP",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTzFTd05oMjdwZFVadHEwc3o3bHVnTEpTRmJmblVUUlBRZFBkNG9hU0RxNWxxbjZ0TllsOFcyUXV2SldYaG9vUDdpZ29fSFZDS2g5Y1FpcEFkOU5tUjlyZ1EzWnRCajJrNG00NE5NWDVxNlZNUTJlUGVRMzk4aHZQVS0tOE8xSVlYQkQ0anE1ZUthR2JiaWhaLUZGRDlBb1FZ?oc=5",
+      "source": "Política JP",
+      "published_at": "2026-12-14T10:54:00+00:00",
+      "score": 67.48,
+      "corroborating_sources": [
+        "Política JP"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "7e42af02cb3be996",
+      "title": "Política exterior: \"Estamos ante un conflicto innecesario con Chile\" - Cadena 3 Argentina",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOVV4MHExT0NnY1R6c0VtM1h2YVIxZjFlMnpZVHZYeFR1R0pHaEJoSEpKVUVZbEw4WFpraUtia0dneWtXMXpNV2tmQWVwOTg2eUlPQW1LVTd4Vno5M09RT0ZBRzlwQ1BUdFM3OHVmWjFTaWt5V0ZBWS00U0pFbjBZbVBhYmZqZUdHbVlVX3ZPQzZEd1g1YlA4UVBVVFRYeUFzRHVhNVc4cHVKT2tNVWVER0djbTl2RHV1NWRn0gHAAUFVX3lxTE5KaExBNjVpVjJLdElZOWFtdWFzNUwxdFlVMlM0MUotUFNDYlFNQjR4VDRVeUJOM0QzMUYwOXBCTDdRZUJua21yRHJJV0F0RzRlSWJLdVVaaDlGSzNub2VpejNuR3psQkE4cUlsQThrTjM4VTZOVGVhRURuVHVJNE9TVjhySXNZdDlNdEMtaEN4bDJodVZreldoZlpfa2gyMFk5RkFRbEM2M0s3RVBGamJub2trdlhzMUtSYXZtbGZwbg?oc=5",
+      "source": "Cadena 3 Argentina",
+      "published_at": "2026-12-14T13:32:11+00:00",
+      "score": 67.06,
+      "corroborating_sources": [
+        "Cadena 3 Argentina"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "b82dd1fcbbb51afe",
+      "title": "Brasil | Lula buscará promover cambios en la política internacional y respaldar la cooperación entre países durante su participación en la Cumbre del G20 - NODAL - Noticias de América Latina y el Caribe",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxONWVFS3BmSG5yTFFtX0V0djdxczhzcTR1Q29YbUFhQ2VkYmJHZGFmMXVkUWpXc2cweGF3SzRuVzk3d2RLUVZ1UnJrSVNiSFNTTk40X2Vuak1XbEFHOTkwaHZzMXFTa1k4eW9ERlFtaFpxeTQ3LVBqWDY3RG9LeGFqTmdBTkxYeWhLTWY4Z1ZxVUo2cjdoRnhHX19tVEVzVEl4dGlXeWRpMDl6aVc2cHN3dC1tYWJvWHNRaW1SMUM2U2NiOUIyVV9GTHhuZC1HNElMbExVM2hISF9SNW1QSmxCZFpJSVJTMmRBQ1Q1eEY4cEJEdmhoZ0FHZ3E2LWdOSXFUM2UyQmJVVnR6TFNjY2Y2bDlkNnhQNXJJQXFVSlhkR2E4MzRVVk00?oc=5",
+      "source": "NODAL - Noticias de América Latina y el Caribe",
+      "published_at": "2026-12-14T12:16:59+00:00",
+      "score": 65.81,
+      "corroborating_sources": [
+        "NODAL - Noticias de América Latina y el Caribe"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "efcbf42680cd7a61",
+      "title": "México | Claudia Sheinbaum llegó a Miami para participar en la Cumbre del G-20, donde defenderá la soberanía y los principios de su política exterior - NODAL - Noticias de América Latina y el Caribe",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZlhwRjRVb1RSVUpXUTd3MmlBMXF4aFJnQ08xcm9uX1RseFZOekRXU3FPTVE2cVhjM2cxU2t1ZmhBYnlMMmV1R0NZSjZKZm8xVlR6c0sxQnBlUVAyNGxuZnNWd3ljUDdCcnJkSjdnSEpFbnd2Y29TZmUyYVhhd1RsQTFrTndLN2Vnc2RQa1NfRW9zbkh3WFdyMGdjRmR0RHRnNDVHcllwZUpYN3hzX1RFdGJUdTltc3F3Tm9NWTVSNXJWYWhwSFdRYy1FazFHX2pLQ2JZcHd5aVJkRzI4S2w1UEFtd2tGRjVQbThCY2s3NUpyTU5PWmxOcDlQMnRDXzFvZmxFZWQ4dw?oc=5",
+      "source": "NODAL - Noticias de América Latina y el Caribe",
+      "published_at": "2026-12-14T12:07:52+00:00",
+      "score": 65.66,
+      "corroborating_sources": [
+        "NODAL - Noticias de América Latina y el Caribe"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "8d78532a865e7bec",
+      "title": "Argentina, crece el temor por el impacto de los conflictos internacionales - Il Globo",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3lyNEdkQ21BWGVYR081cXpDaXo4VGtfd1RQajRPY19FYTZEMDRaaFprZlAzaHVoeHdqcEl4dU9PZUpXdW43ckFDMnlvenRNWnVYakk2TjEzZ2hMUkcwSWN3QU9zNkRsMFlMVE9NUHE2X1h1dUk0QmlaRDhrUktnMGlEcG9VQk9vTFlKQ0JtOWNEUDNLOHY2UUNDTTQ1cXpzb1NZR0JDdnBfdENmWFE?oc=5",
+      "source": "Il Globo",
+      "published_at": "2026-12-14T19:26:57+00:00",
+      "score": 65.59,
+      "corroborating_sources": [
+        "Il Globo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "7954bf3c61318a31",
+      "title": "‘Bond 26’ Could Take Inspiration From Real-World Politics - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaFBKSzBDZ2xUbFg5eElJUVgwMG5yRjlYNkZlb29YTS11bmFiS3d3WW1wQVFkMXNsaHZfRmhRenVMQk45cTV5VW1mcEZKN1JYcElfdUFUZWpvRmNieEJEUzNhTzVSc3E3S0VVZDdyQTZQZnFjbVdGQy15MzhvZEoydk9wRG82OWFRdGU5WjFfQQ?oc=5",
+      "source": "Gizmodo",
+      "published_at": "2026-12-14T12:00:47+00:00",
+      "score": 65.55,
+      "corroborating_sources": [
+        "Gizmodo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "56f17e767cf7aeb7",
+      "title": "CGU e GSI negam acesso a informações de visitas de Roberta Luchsinger no governo Lula - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLWJ3a3JvQk50Ykt1RXFiMTk2bm9WcFlCT2FEQmg0X0tzY0FMZnk5N1A3ZzhnWEJ0cTVXdXNWSkdzTklHalNDczBPTVZfQ2VzeHFfbmJkS2xBYlAzdmxwYnAzbzRmM3lPajhaYTlpbFA2TUN0LUgzUlpCcFpfQUNPNWpVTjI3YXNQM3dPRHAwZWJNRWo0WkN4dmVJd3Y0WjU3Vm1rRktaVEozYkk4aEdQUV9lbkpDcWROQnFNVFV5Z9IBxAFBVV95cUxONmF3eU5JdjRvS1FPaWxjTkRVWHdKQ3lBdlFTdFJZNTBob2hTMXdsdVRraV9ra25mMWttdHgxRW0tbGVveXFQZkwzam5wNXdUVkJZR3B2RXk4RS02ZVh1M29EVFQzb1Q3XzdRUTIxcnVnR0tuSnBCaElreHR1ODF1WVhfaXdXNWVsUTN4TDdzZnlmUGNGbl9mbG94bklQLTNkQ0gtVkhNLTdDZy1ETlRUN3dnZVJaMEtvakRmN2E3YW9oU2tU?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-14T08:30:00+00:00",
+      "score": 65.29,
+      "corroborating_sources": [
+        "Estadão"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "e750e13a601daafd",
+      "title": "La Unión Europea pone la primera piedra en las exigencias de Feijóo a Sánchez y defiende levantar las sanciones a Delcy Rodríguez - Elplural.com",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcy1MN2JuVE5TVXIwaVQ4WlVFY1FYa08xNU9Ya1ZWZ0FlVm15RkVVdGVyQWRsZ0JNaThQRTNBSEVkakR5bGVkQUloQW5XbEdWMDZPWWRfcHljRnh6SzhkRTBJUk13Z2VCTXNZNEw1WVJEZ21jcW9EczJvLTBuU1Vfb05ZVHBuSWo3VnVpckIwRElPUVdORkJKVXAzam1hRDd1cVRzNlVoZE1TdmNxVlpXYlZuSGtoMTNRWFdJcEI3WG9rZGJCdVgzMWNqbXRSQVNMUE1Nd1FabEotOGZnTS1xMzlHZ1dndmFtWFhPWi1WMkxoclHSAfgBQVVfeXFMUDdkaC1TRDRMb3pJUXBqZUItcnJ5aTNwZkpfUkYwdDQyWFd5Y3hScGNmb0JtWVlZbU9Ub2RFTWtRbnNWelgzYzBTME13R0JfakpKdm1WTnN6M1JSR3BZcFZaTzdEZUhsZ09GR0dIazVXejhZSHhXdGhxLTRNSzRBcS12dkNBNUI1cEJoZThEZzhKS04yc3hxR2ZJdDA5bW41VGdLZW1aTm4wZUoyekV0b3J3RHNkY2Q3XzlYdXA5cDQwQklHWW4tbEI3OGhXTVhRZURvQVd3cG53RzREdVc0eDZOOENPSHVSMHNXbTZNQ1JLdzc5b3F6UjA?oc=5",
+      "source": "Elplural.com",
+      "published_at": "2026-12-14T19:00:34+00:00",
+      "score": 65.07,
+      "corroborating_sources": [
+        "Elplural.com"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "773fd1a4e445ade5",
+      "title": "Latest from Miami as world leaders gather for G20 summit - RNZ",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZDJMZ0FzWXJrdmQtWmNDbVVPcVprMUh6VU95X2VOSVBvSUM5V2VEejlEMVVGOWx1TTMteTlYc09heDVnQkJuOE5FU2FRRGlKNXMyNnVKcDVrbzBKZUxUTEg4UEZodk40bWlDZkFiRW5XdnV0cGVsbXR2OFJJZzE1NXktOEhmVVNvTTdWSGJYN1daZTBFeDc2ekdKSmROcWw1cEtacmJUSjREQkVpZUswdFp6eVdrM2tmWWlEMFhpMndpMG83cW5NSQ?oc=5",
+      "source": "RNZ",
+      "published_at": "2026-12-14T17:45:49+00:00",
+      "score": 63.62,
+      "corroborating_sources": [
+        "RNZ"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "32d28937d9150159",
+      "title": "PP y Vox ante la política exterior española: coincidencias estratégicas y diferencias que condicionan un posible entendimiento - LISA News",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPemNVVzQ3X1dkT1I4YjJvRmVqc0FHZlUxVmNzR1JHZl9HRWNCb3I0NWZQa0VxY3NQRG1SZ2pYaEZlN2VsQzA1RHZ1MTltY1BLOWJEUjltZ1lDSVZleUU0T3VxeFpUeTRxZXBkUlFhQkQzMDBKVlozTVpOdjdOR1hmOVlwVjhOczhSbmR1Q3BCV2x6YTA1em84VzJINVczN1pDajNkQnExTkdDVVhGTWRUQTBGY3dEVHgxelpiMW9tcXFuX21KZkRabnY3QURfeUV2UGhvSHhiRXFKUmVVUm5XbVBCcWxNUmZYMDBBdERPWm9JSUY3QTNwONIBgAJBVV95cUxQNW5hUXpzVnoyZ05WRkVKQ1JlbEN0WHNfYUdlMk5pTVlmLVBIWEpyb2JwS19xRHNJWjhBZmhFSzNocDJ2OGJycGQ0LVV2ZUZlS0cySHpOY2xqU3RDbEU5NzhpR1YxYmZTOS1ReW1VakRQVGZCMnZVMUlSTUVfY1c5UzVQbUVIaE9leHA4dmFjSzZScUIwcHdmTkpQeWdwcTFRRW1iMlhmakJXR3VLbHBLZTlINXkyNUxKNW9RUjBYUWhiVE1vZ2V4LWgzOFJCR0pVR19xS1UyM2o3MFVRMkNaWHN1bUlmeHVpSTliUGI1SldKS3dTbURxNXJNMWhQSVdK?oc=5",
+      "source": "LISA News",
+      "published_at": "2026-12-14T09:35:27+00:00",
+      "score": 63.26,
+      "corroborating_sources": [
+        "LISA News"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "5197cd7b62d72e6e",
+      "title": "His power waning, Trump summons world leaders to his golf resort for G20 - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOVpjY1FhMVprVXJ4eVhVQk5YdV8zMUJ1Yll4LVNDS3FkdkVCdG1ZNXNsN1ZueHlPZVZHZ3RvX0pkc2ZieHNiUXlCNklUQ2dvVlVidFR4SFVLWHEyclpqVzB5dUVOZFIwWFBPOEVPbWxLbXExaEkyaVpha0hjcVR5WFpiMFNia0dSRjhaRkIwQzJIcElxVndjelIwcw?oc=5",
+      "source": "USA Today",
+      "published_at": "2026-12-14T17:03:00+00:00",
+      "score": 62.81,
+      "corroborating_sources": [
+        "USA Today"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "02160d32776aebcc",
+      "title": "Trump Hosts World Leaders in Florida for G20 Summit as Trade and Geopolitical Tensions Take Center Stage - Politics Today",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY2FHRnJrOGhzaGNfY1NJbmxpaUdNY1ZOdzZwVFkwcUtzcVU5VzFKcFRfRHp6YlVCLWNjNGhKd21uWkNCc3hoSXdPMWlaYS1SNkF1di0tbE5ZVlBhVGhHX2RZMDh2eG81TncySHo5SFhFZC1iQTVHOWt6T1ZHbXU5YnJqTDBtd3VVSDlrUWU5MXVkQjNXYkNXU2Y5ckpQNFB1bHk0ZXNkb3FLMU1vMVJzYnJqb01ra1NUei04bFBHdUJkcG5YOU1haTZR?oc=5",
+      "source": "Politics Today",
+      "published_at": "2026-12-14T07:21:00+00:00",
+      "score": 61.29,
+      "corroborating_sources": [
+        "Politics Today"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "9e6d8a14527d3302",
+      "title": "“Milei se sobreideologiza y termina beneficiando a China”: la mirada de un analista internacional - 617 News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMzhFdlNTYW1Kd24yVExSVGU1QkxkdFl4ZVdKaXptRUc0eUhWR3htdkZZQU1Mb2dsZmJueEdPSTJ6S2xrTHNvLVVVTTBocE5VQU0xNEJlaE1SQVNXMlJaRWhiNGRjbDZ0cUt1NDgwSU9GMWdwY1paYU9od0k1NkwtQnBiRktRSzFsamR3dHF3OVdQTVh1ZmZSRGt4RUNCTDVHZDhpZmVJeTE4cG1QX2FQWjln?oc=5",
+      "source": "617 News",
+      "published_at": "2026-12-14T15:39:06+00:00",
+      "score": 61.28,
+      "corroborating_sources": [
+        "617 News"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "70ec20eb1688b72a",
+      "title": "¿Qué tan importante es Colombia para Trump? Esto dice ex subsecretario de EE. UU. - La FM",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2N6VVQyQlhaSnBhRXBHeXU1SE4yS0lwZnljbFBfTUxodXlDbzJ5R3h2WjJRSVNLRHlaUFBoTVJiUzZkRl9JWWRRNDlnS2NST2VVeU52bFdxQkZLRE04NEY1OXg5ZTdEMHYtckJyVWxHMlRkbVdNd2VxajhuVllVYTJLblJCOXdYRXRyTEJFeEpvNlJMZ2dvd3d1RlF1amxFalNuRmpuSXBsM1JCOFdHZU9ob1BRX3BrX25z0gG7AUFVX3lxTE9UOE9qTnk3aW0yM0RrNy1lSjR4allobjcxYVNoUml0QjR0OGpyTTVEVmpueEZNVXR5R1RsVUZ5OGdWZ1BvZzg4NHV4UTdZa1M1bjIxak91aDNKSWJFdlR0S2R6eldqTUdmLTBjZ2QyVG9xeWp2U2tfY055bkdwRVdMVmpNajVnbWpnZG0tZ2xUVTk1NmFwOW1DbWVoNTQ2d05LS0VOal9fMld2YnREb1NTSkFpT2dCaVhrd28?oc=5",
+      "source": "La FM",
+      "published_at": "2026-12-14T14:46:32+00:00",
+      "score": 60.34,
+      "corroborating_sources": [
+        "La FM"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "35385e5eabfa6a0e",
+      "title": "Feijóo reprocha a Sánchez la política internacional en una reunión tensa a la que acude con escepticismo - Libertad Digital",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPLWNBd09Qb2RDZnVtTmdBcE5WaldSclZfSjhnYW4zYXZqZzl1R3B4RU1JTW5sbmJSZVlUWXU0cmtKdnc4cDZCeDBGaW9EVHVtTjd4RDk2NzkxdHRzOHg4M05UOVVNRE1oTGpqcXlLb0lLeTBDQlpTdkdxVk9JNmhaZE9Xcm10V3pjdUNZOXZZMWhpWGVqMEFzWVI1d3l1QV9vX1MxV0hrNVJSQ0lxekE2Yy1aLWVqaWhnODlVY3hjZ1VQTUR4dTl1dUZzM3JQaFdGZXpHNWI0YzZ5X1BXUzZnRmxUVWg3eENhVzJ3X2gxdXpQTlVXRDVQVFFRcDNkSlAwMTJ5TtIBjwJBVV95cUxNRldNb0wxeHpnOW53LVp3YzN4anA0UGpfS0dPZDFrd2dmbVJlWG1ZM0NkYVJHeUpvQjVxOW5tc1N3WW00YlJzYmdRakNYb0Y3bVoyQzdRTzNTRnJIUGdKbEZ1Rko1XzExaDgwNzZYc2M4cFZBb2o1a2FQOTRZMXFZWEpoSDMybVg0UGJuNFhVQlFJUlJscEdYdjNmZ2I4eDhDb0NmVnpnUVJsYlBTdWE2eHYzUlFUaUt6R1N0c3FtNEpQenNiYVdtYXpGd0hyR2lnYVFkSHhxaTl6TkF0VVlRYjVvalhRWmJ1aDBZRVJjY205Ynp0MmtRODlscXNGZ0FWZnJlS2xLTjU3V1EzOE44?oc=5",
+      "source": "Libertad Digital",
+      "published_at": "2026-12-14T05:50:49+00:00",
+      "score": 60.03,
+      "corroborating_sources": [
+        "Libertad Digital"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "7158a4dd6121fbb5",
+      "title": "Agenda da semana: Lula no G20 e fim da escala 6 X 1 - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTWFNY2Zhd2tjUnlVOEE5VjUxdWRLcHVHeFBYYXU2SG5ma3ZMRVNRc1RReU41ODF5N0NUQk5nN2dHTDNSSHRFTTZHcUNJMUZvRXJBSGlZam1YcV9DM3hGa3hlMjhNRDhrN2VMckV3Zk9rVXFMVVBQX1VzbXJFZ0NzT05yWU9IUDRpRGUtbUZQT1ZVYk9sZWFWcEtiaw?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-14T09:04:43+00:00",
+      "score": 57.8,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "5b9845285a27ced8",
+      "title": "Un G20 a la medida de Trump - Política Exterior",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UY0ZZWUZfTGRSZDltbUJrNzBjdkR3aDgzbW1VZ3NjX0gzRnFJVFBkcDcxM3BOeXgtRXBvbl9XYTlDTmI2Z1dLcEItWElDXy02ZVlKakpjNU5XdWh1cFlkdFZNX2FYNHFNZWItNFdjbnBsMXBCYlBiTkNR?oc=5",
+      "source": "Política Exterior",
+      "published_at": "2026-12-14T01:44:35+00:00",
+      "score": 56.84,
+      "corroborating_sources": [
+        "Política Exterior"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "7b4dc678fcb705d0",
+      "title": "Schadenfreude, zeitgeist - AbrilAbril",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ibUZ2bDR4Zk03VVBEYTlvUEFKT3o1YVF6SkhhWU5ERXJaTVAwaWhRMTY5bmVfbHVFM2xXT2dmMFJFZkRoOGJrTjBRd3hjdEtFdWM5Y0J0ZFdGS09aSkpkOFBvTVcyMnpnSzBvTkNSZjc?oc=5",
+      "source": "AbrilAbril",
+      "published_at": "2026-12-14T10:53:05+00:00",
+      "score": 56.46,
+      "corroborating_sources": [
+        "AbrilAbril"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "eb488d04e0daefcd",
+      "title": "Violencia política mundial ha subido un 16 % en 2026 - La Prensa Gráfica",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV2ZxTGRMZFpDem1lY3JTN3pMS3JQU2FnUmdIUkVrd0pQVGZYcFpTUXJjTzBaTVZHeDR4Vi1FQ1hBNEEtYndMY3o2dVBUSjh5Ymd6UmVZejNBR3Z4Mjh6OHVJZzNOR1Q4cTM4dTU2S3BfNEhFRVllM3VJeDFQc0JVVGFid0dXV3RxSDdEN00wVjZ5ZkdyR0l5dW9VU3BVSkxQRjQtUWRBeGJ6c3ZYdUw3LVlocHk2d0E?oc=5",
+      "source": "La Prensa Gráfica",
+      "published_at": "2026-12-14T01:13:02+00:00",
+      "score": 56.46,
+      "corroborating_sources": [
+        "La Prensa Gráfica"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "3e4889042a7ae448",
+      "title": "Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVW9KUmZLUUZiczFJMjJ5a0RNNWVUclQ1cndtMk5mZ2Rpa1VoV185WHlmS2pXdmJVMlFWaXV4aTVlSmV5N0RvdkY5OFROUl9XVXhRNGd6ZEZ4QzRFUFVIclFnQW9yR3RRbUpsWWU2TUZSS3I0eVMzM29RbXhSaWdKbnpHOGU3TFJyQWxrVXFuaFVRVWw4NmgwMGd3ZTZ5SjRHMUFHdzRMX0xYeU0tTzVqcE45Rldjb2lfRE1SUXVlYmFnOXdZdjN5Yw?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-14T00:26:08+00:00",
+      "score": 55.9,
+      "corroborating_sources": [
+        "The Seattle Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "e563b82193db8116",
+      "title": "Brasil defenderá el diálogo internacional durante la Cumbre del G20 - teleSUR",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUlhaTnlaSExSR0hhRzJHdnV2bkNMTU9qTEJIOTNQSldoc0puRkhnQkNla015NE5nT3R5MlZhb0p6d1ppbjA5aWxmcFl2eFVmQ2pNVWdwbXhWSGFvVHNRb2p0UldsbVMzYVVKVjcyQU9Wc2ZHSW12bHdrRnU3cnhCakFB?oc=5",
+      "source": "teleSUR",
+      "published_at": "2026-12-14T08:38:41+00:00",
+      "score": 54.41,
+      "corroborating_sources": [
+        "teleSUR"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "7b9d24ba6eb2856b",
+      "title": "Lobby de empresas vê volta de doações eleitorais como instrumento para ampliar influência no Congresso - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcVF2bThtWmRoRzlOeTNQNWV2MGVHblBjaHROMGpUN193bWt4emhhYXF0bU5nTVF3UmpXZWlUOERyeV8tNUIwc0syNGZRbzdrZWprMjdLTkV0b3pPQ081QjJKaVYyNE4tc0N2YmpLNlZqVmpuVjE5MGN5REZrcTdvMWNYNHd0MkJPUEd3ZXBMTG1LeUFZZm1aMWlkcXF0QUJHeHUyLVhOb0ctVlh3OEowSllibE5oZzd2Vmd2UENmZzJPNUdfZVpZVk5vRW90NEhKQ1NOQndNSVUxOVloX1cwRE56eFNyUUE?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "score": 53.04,
+      "corroborating_sources": [
+        "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    }
+  ],
   "source_status": {
     "configured": 10,
-    "successful": 0,
-    "errors": [
-      {
-        "feed": "Estadão",
-        "error": "HTTPError"
-      },
-      {
-        "feed": "O Antagonista",
-        "error": "HTTPError"
-      },
-      {
-        "feed": "Metrópoles",
-        "error": "HTTPError"
-      },
-      {
-        "feed": "Folha de S.Paulo",
-        "error": "HTTPError"
-      },
-      {
-        "feed": "Brasil Paralelo",
-        "error": "HTTPError"
-      },
-      {
-        "feed": "Gazeta do Povo",
-        "error": "HTTPError"
-      },
-      {
-        "feed": "Poder360",
-        "error": "HTTPError"
-      },
-      {
-        "feed": "Mundo — inglês",
-        "error": "HTTPError"
-      },
-      {
-        "feed": "Mundo — espanhol",
-        "error": "HTTPError"
-      },
-      {
-        "feed": "Mundo — português",
-        "error": "HTTPError"
-      }
-    ]
+    "successful": 10,
+    "errors": []
   }
 }
