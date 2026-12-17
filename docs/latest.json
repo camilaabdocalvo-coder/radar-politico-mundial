@@ -1,19 +1,124 @@
 {
-  "generated_at": "2026-12-16T21:08:30.174144+00:00",
-  "next_update_expected_at": "2026-12-17T01:08:30.174144+00:00",
+  "generated_at": "2026-12-17T05:59:04.588657+00:00",
+  "next_update_expected_at": "2026-12-17T09:59:04.588657+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
     {
-      "id": "b390769ae062fc58",
-      "title": "Manuel Pino: «El PSOE ha utilizado la política exterior de España para hacer negocios» - El Toro TV",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTGNWTWNJMDc0TFZMS2pjZ0tLR1pIN2pqUkNvWGZyV0NseHFLUURvUEthd1pnaWxfYmIyTnBoM1J0NmNmZjhiWFZxX2FEUXFuY0s3eGVlUXp4SmJWUzNoVl9vQzB5a0RpUFV2SzVwSlJ0VWZkV0VKbFY0VTNHMTRnZW05SmdmWmhWbnItdGVmX0p1endQX19xY19lRkR4QTJpcnZqVllvc2xqc1Q2dkNVWnhndDNRREFRT09fT3Bid1lkSjhfT2VRM25wUTZ1LXZ5NXpTRFFvNUI?oc=5",
-      "source": "El Toro TV",
-      "published_at": "2026-12-16T19:51:35+00:00",
-      "score": 73.9,
+      "id": "7d2af058d27a0f67",
+      "title": "Israel Politics - Columbia Missourian",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYzRMR1Y5U2FwSUdGM2dzaGh4YTRtRmlSdDRJaHNWYl92WVdoNUtabU5lelJlRmxJMzVEY1M4OEFaS0hoSGJhWVF6NS1KTEh5T0MwX1pIWC1yVzgya2szWXFsalRqV0MxUkNPOWk0Zlp1eklUeXAxQlNjbWZKUUVzQ1BFMV9jVnoxN1Vyam5BdEFLWE1LVjZsNUVRM3NxREQ1RFMzMEx0VWE1ZEhHaXNMd3NXdk96dzA?oc=5",
+      "source": "Columbia Missourian",
+      "published_at": "2026-12-16T23:18:27+00:00",
+      "score": 67.86,
       "corroborating_sources": [
-        "El Toro TV"
+        "Columbia Missourian"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "39eec7aa807fe9eb",
+      "title": "How the G20 could be a tipping point for Trump on the world stage: From the Politics Desk - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTBlR2VQN2ljdFpPUmREajlMbFptQnZVdnZrMUI3U3JQLUJ4Q3M1LURnZnk2TGdENUg4c0M0b0QwUG56YWNOTVdwSTREOUJyOXZZVmFrV0FmTUpBWTJVUEZkS1ZPVUtYM09TM0J4dTBPdU55a1RyTmxxbVI2VTFOdHlrZ0dnamNoYk8wcFhUaHlSU1l5SFU5MlFQUldrN3dnVHJwOFRWdElQOWs?oc=5",
+      "source": "NBC News",
+      "published_at": "2026-12-16T23:11:35+00:00",
+      "score": 67.74,
+      "corroborating_sources": [
+        "NBC News"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "69cc721f037ec6c2",
+      "title": "Áñez jura como embajador y afirma que trabajará para fortalecer la democracia y la seguridad frente al crimen organizado - Visión 360",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMV9YVzNGZ1g0YkxGS1dONGZsMVB5cHk2Y0g2M1g1d3RRU3ZOMEM2VWMyN0s4MzlLX3NiVjJYd3FaRl9QR3RGMHFMVkJHUG5sYjJPaldvUmR1RTFzV0JQODVmNUpOVC1WbU9MREVDZlBkbFpTOVlCbEg1ZWNNa0tuVzdsLWpaQ3ljOVFiSDNWZWNPekNncW5ZcHcxMEYydGNFQUdQcmwwdHJtSnI3RkdmVE5LVUVpOGlWN2ZzcVdZZUZTS1gxNFJMX1R0Y2hsQVJvQVZjekFKSW9yYkwzWE1rUThyOUgyQlhUcTlvQzZXaFNJTHFmM1ZNeU9CTHdNV0nSAYQCQVVfeXFMT1BkS3lCLV9kVkdyaFdheVB0SV8xVmFmZ01USlByTFBKV2RpeFZNYXBTa0hYenF4aWZzanBpeUlBaS1VSC1SempFR2xoTjNQbk1BZ2Z3eTF3QmVYU1NScXFmdlpJclFxVEZBX2xpZGpsUG9KLWVVWWJBRHUtazZOYkc5M3E5SUhRSXRoRUloNGQ4VHN4Ylg1SDdvYU1zWm9EeVE1OUhuYVEyc2xObWY2QkZyT3pqZTZyRmNKblBzWFg3MFhsTTdURXVCSzdaWGdqNVFKMkJVd0hwSTA3VUxMSGpraVZaZjU1M09EMkNnVVlseHJlNnZYbnNXYjdtRUtJOVBuRFg?oc=5",
+      "source": "Visión 360",
+      "published_at": "2026-12-16T22:13:22+00:00",
+      "score": 66.75,
+      "corroborating_sources": [
+        "Visión 360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "48e34ac365d5817b",
+      "title": "Trump presume acercamiento con Venezuela tras anuncio de indulto a más de mil personas - Baja News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVU1qd3VvdzFXSC1nZGtiaXA2TFRUNTk2WGF6VzNzUy1zbzB1aUt2MG44Q2tkcFlGVl9uUFptSWVqRGltVDBOQWkxUlJtRnRzdlNFSVduNktoeWRTaE9ORUpobFZ2V1UySlFOZVBRQjBEZGZSbER1UERvNjlZcDNTUEdiVmpYXzZMdFpxM0JBVHN6aWFKS1hCY2ZfbGlGS3I0R0pNbnRHa0lHNDVfWFUteHItSl9SWmJiaERuZkM3SDZOdTFp?oc=5",
+      "source": "Baja News",
+      "published_at": "2026-12-17T04:42:48+00:00",
+      "score": 65.92,
+      "corroborating_sources": [
+        "Baja News"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "7454b01da566d9fc",
+      "title": "Trump busca proyectar liderazgo internacional y acaba envuelto en una polémica por sus negocios - MUNDIARIO",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb3ltSFhIWGtkbjBRMjlmZ3dRQ2Fka04tb1VJM2xGUzc3THV2bTdwcHdqbzNPWFk4SEpTdU11WHpiaktsQ2xNTFE1aVFGeHVqdWNaQlQyUTF4YmpZUGhOV2VBUHVaTlNKa2V2YVI3NjdiN2hFeGhYcTBYNFJNQnJZLVRGQmNrNDdRYzJXTWRfdEhLVVNkY3BpQzlCRVllQS1mbTVBbHE1UmhSYWU4emNOR0VTWXBzVFF4QURSbVU0cUd3cGhqTXhRTlFqUlpiZzBGM1pocFQxU3Vlb25v0gHiAUFVX3lxTE4yZE9wVGJBbkUwOVNuczlLdWt6RDMybHN4UzZfajFSdVBmbFhuM0VKM1pZaEhNTXlzdDJsNzVZUjJYSURkYklfR1dKQmJGbkdfTEEzd2FTdGpkTWlDSG1FTkp1bllQZTBncDlBYnRUbks3TWI1Z0drX0VqWHZoaUdTcENPM0Z3UzVFWUtUVXRlOGlRVVpzdHl3YXFITzFUMzFsVlpMbC1aYm96RUpBQWEwWGVOM2pPNVlwc2RRTkg5Rmh1SFB5OUIwa25Qa0hjWkktc1pfRW1hY3NtY1QzYVdBc1E?oc=5",
+      "source": "MUNDIARIO",
+      "published_at": "2026-12-17T04:32:56+00:00",
+      "score": 65.72,
+      "corroborating_sources": [
+        "MUNDIARIO"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "ba220eda87707104",
+      "title": "Feijóo ya marca territorio en la política internacional con el primer triunfo ante Delcy: Repsol firma un gran acuerdo pese a las amenazas - ESdiario",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR29rR2NLRF9fQ3VEMmJnYWVkQ3VjTUNwdnVFSVh6dy1RNXdJU09JejcyVTVHa09GbWRxOGMzdTA4bWFZekFEamlFS0RSWU02UWNkaElTTk04VTRUNnNqNUpYdkwzYXl6d0JhNEgwbXpJQjl0MmlFc2ItLW5DQXlYU0dPZ3FFYW9seUI0TE4xX2xuMVFwS2ZNb2hDdzZ6Zmt3WE1CUWdLeTEyUmhkOGFHcXREQzZVaWdCSndXWW9Ic1M2RGNyS2l5YTA5TE9EdGpyR2Q2YnU4VlFFaThHYW14bURlbjFSUkN2YmRkYThTWFdWUdIB9wFBVV95cUxPcXhibXNHcEQyVkQxRjVwNGZuT1Z3ZER6eGZqMVo4NkpXbGN1OEg4TUlRQUx2SUE1bzc0VC1tTEtfRllNSVF2NmtiX1JSWWoxYmF2WjNOSU1GQllDc3BWdGpITWoxckxkelBMV19qN3RXT0JOeFRldlJJOV9MTjFzc0dIMzJncW1xbVV6cXUzcGJiSG5IVnpHZTQ1Y2xDYnZIdm9jYUh1ZnhBdmNEcTNiNzZKR1hVTElXdUlxX2ZXSldPOHoxNHFGYkNOQXpOUUYwUVhQNG10dzRKYjNVOVVmRTdPdV84SWJpMkJ4LU5Ja3BJaFA3Qjdn?oc=5",
+      "source": "ESdiario",
+      "published_at": "2026-12-16T20:51:30+00:00",
+      "score": 65.4,
+      "corroborating_sources": [
+        "ESdiario"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "779caedfe18428b9",
+      "title": "Empresas dos EUA defendem Embraer contra tarifaço de Trump - Transmissão Política",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS0lvUTZmblZIX3IxWGdkaHNIZkJteDBOZ01EWTFqcktldlZkVDZrQ3R5VEhWdTFPZFpvU1JMNEp1NnF4N0hNbGVRUW42X2xNWlZ4aVFvb2syWUVCazJQQ0U2a0JfSG83ZGprXzF5WmZWRVRkS05vNE1TTU9nZmU1djJBRDZZS0VHcTAtYjV1WEs3OUZqYV9KTC04aEFzVHljOXFhSFYzM2o?oc=5",
+      "source": "Transmissão Política",
+      "published_at": "2026-12-16T19:52:21+00:00",
+      "score": 64.46,
+      "corroborating_sources": [
+        "Transmissão Política"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "cf788fcded9c41a7",
+      "title": "Trump defends Putin ties at G20, says Zelensky does not want a deal - PressReader",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHR3Z3FIbXR4dWIzeDdHYURwOGU3UlVJZWxMUUM1dEVZZmM5YUxMTV9uSHdwSlpKdVdzMzdRd205RzZIblNWQThSRWhiTDE5OW84djJrXzhWUmpING9VUERsZWNRdXJxTUtPUFpiTkUtYmpuc25UcnVDWi1GVWtIV05uRkE1TlU0cy1FWG93?oc=5",
+      "source": "PressReader",
+      "published_at": "2026-12-17T03:27:48+00:00",
+      "score": 64.43,
+      "corroborating_sources": [
+        "PressReader"
       ],
       "signals": {
         "source_count": 1,
@@ -26,7 +131,7 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMk5kWmpIRFlWNmstUnJPNWN5R0RqWWZSeS02ZUd0R1VjZHpsdVdfOUR2ZmxTOGNxYWtESFdFQ1R5bEJ3SzVNN0FPcmMyd0cwa2R3Y1ZUUTc4eEx3Vk9UaS1qcU8yaURDQlRUUUlGNUhyUXFoRDN5Z3NLQ2pSdzlGNDNoYmgxWmNlTFZLQmM1NVM3c05OVnNpdTdFbkMzQQ?oc=5",
       "source": "Público",
       "published_at": "2026-12-16T19:39:54+00:00",
-      "score": 73.67,
+      "score": 64.26,
       "corroborating_sources": [
         "Público"
       ],
@@ -36,14 +141,89 @@
       }
     },
     {
-      "id": "a9c7bcb5e404b00f",
-      "title": "Erdogan: G20 summit confirmed Turkey's central role in world politics - 1News.az",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXRydDltZFJzbFM0RkpRcFJZSTBqcjlfZ3B4ODZSVXNvbUtncy1aUGxTWGhqdUhsUTNKdm5nczdXU1dTRkpVZUZCVFQyZ1Y4VkpTX1RyQ0lPNTFaN3FMalhsNm5JbWtqSmltX0RTdDA4S0lUa21LNTE2b3lsYnlOSnAyRmFNUHNXWHJOay1TSHJnRjZkWG01WGJwa0FIV0hDd25HckhnbzNBX0ZMYXBQSQ?oc=5",
-      "source": "1News.az",
-      "published_at": "2026-12-16T16:39:27+00:00",
-      "score": 70.21,
+      "id": "9b23d1c79b06e6bf",
+      "title": "A independência de classe segundo o PSTU - Diário Causa Operária",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMlBqOVBMbThqbnA0T1hwMGphZTUxcjFUbXNfeVRLZEl5a2tFeUtyQVk1ZHRhdXJsTERteHZSR3hmYTFPLWdpb2lab2p4M0F3YUJKclVrZy04OVdrNDJ4R0JMVmlrNmpTUGs4QkRyaFFya210ZXcwWHRhdEdxQ3h4Yw?oc=5",
+      "source": "Diário Causa Operária",
+      "published_at": "2026-12-17T03:00:19+00:00",
+      "score": 63.9,
       "corroborating_sources": [
-        "1News.az"
+        "Diário Causa Operária"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "0878c4498055490d",
+      "title": "Políticas para setor elétrico custarão R$ 48 bi aos consumidores em 2027 - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZmxBLWJLWHV2U1Rpd3JKTVEybl9NNURMOEMtVlBHSXNJUGZUSjZHakhJbWZHZS03NXhpcTY1SlRmb1Nwcm9CVmVxbHZzWktJTlVFdlB1cWEtUWFsT2FsY2E3dDNiMVM3dWROb2txZHdlWW5qU18xaFRnSEJab3R4ZVRaYUxPYmtheUU0RUZYM1hlbGlqZjBXdGZQdDFlZ2lrU2dDaTJFTlo5X2hndUd3cm5BVng?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-16T22:23:53+00:00",
+      "score": 61.93,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "3cd88e67f72594cf",
+      "title": "Erdogan: G20 summit confirmed Turkey's central role in world politics - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PaU1CLWlHRzhfN3ItWnE5TnNWSFlKd1N5OWFUTl9JMlhEaks5NXNaT05hLThocFNFcTdLb29ZMk9objJZdm9yNnJTc05aejFSdTJz?oc=5",
+      "source": "شبكة تواصل الإخبارية",
+      "published_at": "2026-12-16T16:40:34+00:00",
+      "score": 61.57,
+      "corroborating_sources": [
+        "شبكة تواصل الإخبارية"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "1780ade6dc785ffd",
+      "title": "Decolonising the Anthropocene: The Mytho-Politics of Human Mastery - E-International Relations",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pdTAtb1IyYXgtSXhJLWlRb2FCVWdyMXd2N3RDLVVrX3lDakdmVmt4SmtGTHI2a0NsaFpYaXdiNThnWGpHQWRIaGI4NGdGdk1seVhULU1HUlctdF9aQnhIRjA1VUlfWjA?oc=5",
+      "source": "E-International Relations",
+      "published_at": "2026-12-16T16:40:26+00:00",
+      "score": 61.57,
+      "corroborating_sources": [
+        "E-International Relations"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "c6870b80384aa405",
+      "title": "Exdiplomáticos de Colombia critican ruptura de De la Espriella con Cuba y Nicaragua - teleSUR",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94aDE0SmItSXdldXhVSkw1U1Z4eVRBc01FVHFXWmtiTzJBUXBmTFpmZDZSR3RFejc5VGJCcnViTWtrYjJwSllfZmxuUUpHQ3V5TUltSk9HNW1nby1NSEx1N3dvRDUtUUVXVHNPaGxfaU1vdW5sN0RMS2NxRQ?oc=5",
+      "source": "teleSUR",
+      "published_at": "2026-12-16T23:50:20+00:00",
+      "score": 60.41,
+      "corroborating_sources": [
+        "teleSUR"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "fbc552e6d38cf12e",
+      "title": "Guido Añez asume como representante de Bolivia ante la OEA - La Patria Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmd0c2hHUEJmXzlnZW1pRThzdmdZUkcydmNXRVlvUzc2ODgtaExjbXlUZGkzYUwxUzdrRmRhcWsyMUdRSTB5RzV6LVF6LVJWRS16Q3hmd2lERTJjbHpLS01ScURsNzNpeXFUTHVzTzZpNVR6UGs0ckNzMFZmNnprZTdwVFVOYzA?oc=5",
+      "source": "La Patria Bolivia",
+      "published_at": "2026-12-16T23:24:36+00:00",
+      "score": 59.97,
+      "corroborating_sources": [
+        "La Patria Bolivia"
       ],
       "signals": {
         "source_count": 1,
@@ -56,9 +236,24 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLVM0QlNvalM2c29lTDQ4ZmtGVzdfY0NCVUM1T2RxMUVfMGhacHNYOGxOZ0prNzVhS0RlRzBDM3Blam5nNVkzbHRIRW5QWXI1Zk9IYmpSSkpnUWlWWlVHUHJPWXRsUmVtNFFXTkkyeVhsbV8tX1FFb1ZnaE5KYVdrRDBENFdKSVJwM3FGS1FhUjlpaEdBTzZLX0FmRm9SdUJTWlFzXzhJdWZJVEZyeDBjR216LVJWY3hTOWM1eEJfcElOdUZpS3ZKR1REMGZHUUJZeFE?oc=5",
       "source": "Radio UNR",
       "published_at": "2026-12-16T14:46:08+00:00",
-      "score": 68.18,
+      "score": 59.97,
       "corroborating_sources": [
         "Radio UNR"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "199dbfb33355d318",
+      "title": "Canciller posesiona al embajador de Bolivia en la OEA - Los Tiempos",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ3ZCWS1NM2ZOclJsZ29iSG9ZNnBXNkwwZ2xLcnNwNkl1VmJ0dDlGWEdmQkc1QklwSEJzTUdGclhTZ0JBNm5TYnA4VDM2UG1TUXJOUFFKOGVKYVV3RHFsR252alktQjhmRnFrTVllSTNNSjZVT2ZSMmlpMTl3VFZlOW1WbUZJSlgzaGdrM1dLampEajhmN2o0dFVRMWc?oc=5",
+      "source": "Los Tiempos",
+      "published_at": "2026-12-16T23:22:12+00:00",
+      "score": 59.92,
+      "corroborating_sources": [
+        "Los Tiempos"
       ],
       "signals": {
         "source_count": 1,
@@ -71,24 +266,9 @@
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOTRxcE9DeHc2RFhvcXNleHJqNTBWVGhIa3ZFVS1YTTdTa01rNmxheVpLeDlNN3ZzRUp2ME5NZWxlQjNhdWdrRUc2c1FTdFU1eW52NG9yOHM2ei1pZE5QeU5JQXlZTXRjQnltMWVBMGdqNE5VRk5YVWxfaVc1VFVJalNwczNtWGNlR2dpWlJhS2dHQVNQakRFMzJFRjd1T2c0cEVjU1hZMktueWJ1SWJZQ0VweTRnZWt2bUwwb0hmYkRleHVrM0NLM0RCQk84ZGNPVWNCWGp6SnFOWVd4NThRMVd4MHJQd0FtV1E?oc=5",
       "source": "Radio Televisión Canaria",
       "published_at": "2026-12-16T14:41:40+00:00",
-      "score": 68.1,
+      "score": 59.9,
       "corroborating_sources": [
         "Radio Televisión Canaria"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "d9abd5d662f3ab6f",
-      "title": "Fachin planeja submeter proposta de código de ética até fim de sua gestão - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUG5BVm0wVkpYbl8yZ1c5eFpJRlh2cUVQY3A3N0M5MlluZXJLaVZ0LVRxVjRvQ3lOeGlYVWpBWWVkQ0RpQzRFemdLNlFkSFEwYnFoZGozeDNmR1Q2ZjN2WGlvaVphcnJVVC1BREk4bW50ZFlyR2dOdzFoUGJRdzRTTy0wOHM4YXh6QXNWblRmWkZET1h3bEtPNFl4WGFZb3BXWG9oUVA1LWI1Qk5XNTg00gG0AUFVX3lxTE5aN2xyd0hSRTFiVmVZRk5MOHZDckNuSVB1YnE2cXpXWjUtZFFSX1VvbUFxenBDcHdyVjBsYl9WUlJBTEFWcGl0RUoybTJOYkdkTFRJMnZzWC1GN1BGSEd5WklUaEZhakpwZTdIWDEzWjRyMHdLZC0yQkZIWWNKQnBTWmNZZXFUc1ViQThrSm9mUG1ULWd6ZHVWSVhuOFlocHQ5TWUwcXRtc3FvZ3F5cDZFVnRERw?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-12-16T18:37:03+00:00",
-      "score": 67.43,
-      "corroborating_sources": [
-        "Estadão"
       ],
       "signals": {
         "source_count": 1,
@@ -101,7 +281,7 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaEdnLWpsT1dMTWF3ZWgwSUF0Njlla0pmaVNMYXBkM1FKbVVRQ0MxR29iNnJYcjhNLVVpQUxvazJWTTc1aTlHQ2VmZ0R6OG1XdDQ2Qy1YNEZqVy1Nd29PWnVHa2ctR2h1T3V3cVlYRkZJeDFPUUJYM1Zoak8tcG9kUVJUNU1KV3dqVlVodG5ERXE3WDBnS0xwRTlwZjgwT3VEN0k0bEdiejZqVXdNeEZzTFlheERyVzNWZHZyMjVmOUJPMHZLY3B1Uzd3?oc=5",
       "source": "CNN Brasil",
       "published_at": "2026-12-16T14:02:27+00:00",
-      "score": 67.42,
+      "score": 59.37,
       "corroborating_sources": [
         "CNN Brasil"
       ],
@@ -111,59 +291,14 @@
       }
     },
     {
-      "id": "3f71604f27798ee9",
-      "title": "Guido Añez asume como embajador ante OEA y plantea proyectar a Bolivia como país serio e integrado al mundo desarrollado - Erbol |",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNi1RNUMxY2Rac3JiSUMtSk9CNUxoMWloYXU2bkV5QTA4T2s2RHE4OVdicWJlSGZ6SU1DT3lEeEZVaHpfRjBXczBHakFKcUVZajdvR2h2ZVEybko2b1hyZktLZHNORkZUTkZjSGVEMmxEbWdGN0ZzdEJlR0k5Nklra2hNVURoREVySndYNDk4QzJtNDcyalduYUI3akVDUHBfeU1zaU1XNGhzcGdISGliY0VncnlBUnQtXzBxWUxtazhlTDdFa2ZiUGV3?oc=5",
-      "source": "Erbol |",
-      "published_at": "2026-12-16T21:03:15+00:00",
-      "score": 67.37,
+      "id": "d9abd5d662f3ab6f",
+      "title": "Fachin planeja submeter proposta de código de ética até fim de sua gestão - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUG5BVm0wVkpYbl8yZ1c5eFpJRlh2cUVQY3A3N0M5MlluZXJLaVZ0LVRxVjRvQ3lOeGlYVWpBWWVkQ0RpQzRFemdLNlFkSFEwYnFoZGozeDNmR1Q2ZjN2WGlvaVphcnJVVC1BREk4bW50ZFlyR2dOdzFoUGJRdzRTTy0wOHM4YXh6QXNWblRmWkZET1h3bEtPNFl4WGFZb3BXWG9oUVA1LWI1Qk5XNTg00gG0AUFVX3lxTE5aN2xyd0hSRTFiVmVZRk5MOHZDckNuSVB1YnE2cXpXWjUtZFFSX1VvbUFxenBDcHdyVjBsYl9WUlJBTEFWcGl0RUoybTJOYkdkTFRJMnZzWC1GN1BGSEd5WklUaEZhakpwZTdIWDEzWjRyMHdLZC0yQkZIWWNKQnBTWmNZZXFUc1ViQThrSm9mUG1ULWd6ZHVWSVhuOFlocHQ5TWUwcXRtc3FvZ3F5cDZFVnRERw?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-16T18:37:03+00:00",
+      "score": 58.29,
       "corroborating_sources": [
-        "Erbol |"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "023d23ecf5108385",
-      "title": "La otra cara del G20: China gana con la apertura comercial de un Milei enfocado en Trump - Perfil",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTVRoNmtyUXJUTFNxV0JobXJ5NXA1M1Z4NXBJLWgtTy1KRUtvemFiNjB6UDFfZVNVQ0lnS2RVMElTQkI1Nk50NEplYzNrSW9pZFpiQkI1Z3JwVGpvd3RrOU1mcFp4WDV1RVlnY0JFU1ZneHZ5UTUxM3hZQ0JfNmVxUDZRVGt0NG5HNTJWTnF4VzFSN29nOXExdzlmLU80M3ZieWJDUVItVi1ESUJDeVlDZVFscU1jTzAxWHhBeVFRbG1tQVRiTWFPUlZRVmJxSFNDRVRn?oc=5",
-      "source": "Perfil",
-      "published_at": "2026-12-16T20:25:52+00:00",
-      "score": 66.6,
-      "corroborating_sources": [
-        "Perfil"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "0fa048dd0cf4f6d6",
-      "title": "Traidor no Massacre da Lapa foi entrevistado por filho e neto de traídos, negou ter delatado e morreu poeta - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYXdnWUU4bGJxQjVmYldsS2kwZ3Qwc29RbzdNT2djUzBqY1diWnM0M01CV0RvNDJpTlIzTUpoMFc1a1RyZGlucDd2aVY3MjVWdHNZS2ZiWlpYYlFPajBUYmJWZ240R1E3bzdwd2FaZGo4QlRHdlNpMFQtUUJ0UkpMMmd5ZV9SS29PNklBdi13eVZKOGdwSUZnMDVoQUZUR3BybzlKelJfb3A5MkIwaFlsY0hCWXZWWkNKanAtS2VITXRQVW9qdWFZOWlwaVdRQjUydjRZakNiY3c5blRuYmlGd3pwVUpvaHJONGsybw?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-16T17:18:00+00:00",
-      "score": 65.92,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "ca32f4466fd2c5d8",
-      "title": "British government proposes mandatory fee to fund the BBC, opposition criticizes - Plataforma Media",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaldERzFuOENLbndZaFhpWVJ1RlcwdUZXSk91WnZRUVNDRV9fSjNWOEszNjNUU1VHZ2hZd2xMRWJiMUFnaEQtcXN6VHZSZlB5Q1YxejlpRFR2SWlNMWl3N3Z5Q3FIWmo0QzRsZXdDdG9hRkpvQm16aWYwa3NmZW9RYmYwaS1EU1JSaXFrV053UktMaGdGVS1ZNHMzQm5rU3IzaEoteDlLb2JjY0szZFV6Zmg5QTh5Y1V0UWVoU3UwRHptMDk1?oc=5",
-      "source": "Plataforma Media",
-      "published_at": "2026-12-16T12:17:02+00:00",
-      "score": 65.66,
-      "corroborating_sources": [
-        "Plataforma Media"
+        "Estadão"
       ],
       "signals": {
         "source_count": 1,
@@ -176,7 +311,7 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSFJSMGhoX2JMTnJhZ29NQlVISlFMQzI0ZVhQRWhBS2VsVXFaa09JaFJtMzNVWC05TExpdUZvWjUxRk5iLUV5MHFOR3plRkNyQ0pGR3BsczZrR1NwU0ZRWnNIb0lNZmZSdkFhZXJwbFJqTE5Edl9OWXQ5YnR2cEw0am1qTlA0NmZ6S3ZsZEZsbnpyc1otaW16TklDQzExdjJVZE9zNFdGT0pQWWxybWFRYXRHTnlUV0RVSkFR?oc=5",
       "source": "Fundação Getulio Vargas",
       "published_at": "2026-12-16T12:00:00+00:00",
-      "score": 65.38,
+      "score": 57.78,
       "corroborating_sources": [
         "Fundação Getulio Vargas"
       ],
@@ -191,7 +326,7 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaXJBc2JwdXBRa1E3bGh5NmNKYVI5MW1BVjRQX0owYVYzS0kySkdKY25xYWRKNE1wZzEzR3RkWk9lSDJXbEgwclljZ1ZXck5FU0JqV3VxcEdLbGlvbW52ZDZDMG5WaDRndm1IVjBQajg2bVhWNWoybF9NTkZzYkFhN3h2TGxnT2JIanlacTJsVFhneTl1aEtYOTVVOXZlX1VkYjNSQWo3Q3lYU0FqOXktQ0kwMnJwSFVhQl9DbGdoaDl6MmVkSGE5QlB2amJhdw?oc=5",
       "source": "Folha de S.Paulo",
       "published_at": "2026-12-16T07:00:00+00:00",
-      "score": 63.86,
+      "score": 57.24,
       "corroborating_sources": [
         "Folha de S.Paulo"
       ],
@@ -201,14 +336,44 @@
       }
     },
     {
-      "id": "2be28eadef418e9b",
-      "title": "Hoy Sebastián Marset enfrentará cargos en Estados Unidos - La Patria Bolivia",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcXFrMXVIa1ZEa1FRTDdSbkdrSTdiaWt0bTQ1OUtQTllGRm1yTGtMaE43ckhRcEJ4SkFoOFlsRWhhTlVrN2JxcExkejNNcFM4V2hJazU0eU5SUm1aOUM4dmFTYUVOQUh4QVdGLVlBNzdGZ0dJS1h0U2ZMWnlXcHVyQm9xWGFVcmRGMHdid2pYd3B4bm1PTlJLc25NNmtmWVUzRWtwQzkzRQ?oc=5",
-      "source": "La Patria Bolivia",
-      "published_at": "2026-12-16T16:25:25+00:00",
-      "score": 61.95,
+      "id": "0fa048dd0cf4f6d6",
+      "title": "Traidor no Massacre da Lapa foi entrevistado por filho e neto de traídos, negou ter delatado e morreu poeta - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYXdnWUU4bGJxQjVmYldsS2kwZ3Qwc29RbzdNT2djUzBqY1diWnM0M01CV0RvNDJpTlIzTUpoMFc1a1RyZGlucDd2aVY3MjVWdHNZS2ZiWlpYYlFPajBUYmJWZ240R1E3bzdwd2FaZGo4QlRHdlNpMFQtUUJ0UkpMMmd5ZV9SS29PNklBdi13eVZKOGdwSUZnMDVoQUZUR3BybzlKelJfb3A5MkIwaFlsY0hCWXZWWkNKanAtS2VITXRQVW9qdWFZOWlwaVdRQjUydjRZakNiY3c5blRuYmlGd3pwVUpvaHJONGsybw?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-16T17:18:00+00:00",
+      "score": 57.11,
       "corroborating_sources": [
-        "La Patria Bolivia"
+        "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "d7561379b76f0c8e",
+      "title": "Guido Añez asume como embajador ante OEA y plantea proyectar a Bolivia como país serio e integrado al mundo desarrollado - La Voz de Tarija",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNVE3U1dUMXlRbngzbXJuZ3BFQWRNWWFvNktfck5lWE9JTkw5dHNYM2lGNFYyMVFxcFNXUHptYmkxcUtSR1NfMnNJYzdyVnd0c09nWVBYOFAzTmlsbjBZS1R0ZlMzWS1WYkM3ZnlsVWhqbG13dFlibEI1RkpVMVN2OG9LZnJudHN5MmRDc0paaldieTBGUXNZNG00S1VSdjBtdHp1TGJmTHcxdUdMUDY0UkNkZHBYUTVpSXlDNzVLdUd4Z0huODVhS0kwb00zNmNlZWU4UW5GbUp1N05NRWFVZkdlU2R1RTQySklSc0Fpdw?oc=5",
+      "source": "La Voz de Tarija",
+      "published_at": "2026-12-16T20:32:12+00:00",
+      "score": 57.09,
+      "corroborating_sources": [
+        "La Voz de Tarija"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "023d23ecf5108385",
+      "title": "La otra cara del G20: China gana con la apertura comercial de un Milei enfocado en Trump - Perfil",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTVRoNmtyUXJUTFNxV0JobXJ5NXA1M1Z4NXBJLWgtTy1KRUtvemFiNjB6UDFfZVNVQ0lnS2RVMElTQkI1Nk50NEplYzNrSW9pZFpiQkI1Z3JwVGpvd3RrOU1mcFp4WDV1RVlnY0JFU1ZneHZ5UTUxM3hZQ0JfNmVxUDZRVGt0NG5HNTJWTnF4VzFSN29nOXExdzlmLU80M3ZieWJDUVItVi1ESUJDeVlDZVFscU1jTzAxWHhBeVFRbG1tQVRiTWFPUlZRVmJxSFNDRVRn?oc=5",
+      "source": "Perfil",
+      "published_at": "2026-12-16T20:25:52+00:00",
+      "score": 56.99,
+      "corroborating_sources": [
+        "Perfil"
       ],
       "signals": {
         "source_count": 1,
@@ -221,7 +386,7 @@
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNOUl6OGZsM041b0RkRzlreTJFbFVEODBvdm43LXlyMEFvczJIRkhmUnZNV0lDZTJFYzdBcDdjdHRyd25ONjM0V3daRXh2elJFYXd5QV9iQmZGTm9LMjFMeUV4WWxZZjI1V3JZeVdXenVuVHJGOTJ2WUtOZ1FBWFFmWFdOMHlPOVRiWDUxbnB3dXVXOEJIYXVTOWEwTFVTbS1XUFNhbjhhb1ZKNzRlUTNIVWt1TlV1eG9UbzNkSlo3NVVRN21CYnQycnJjb0h4bkZvT1hDVVFpSVVWanE1V2kzVVo2djdWMjVwbE5ORmY4Si1vMDcxTHotS2JDa2NLZk9jMlJSeHdqVTQtZDc2dnNfZm01ZmhIU1B50gGsAkFVX3lxTE44SWItaXdDbzhVbkVacUpWa3UzR2ZsTDIzMExBMWRyVHNIZUFlUUdXYWlzTUhub3FNc0N3Nm15T0NKeVQ5QWxPWUw0d0U1MGxROU5iYzQ4NUJGdnM2c2NDMUpkeUlkTWVxaDFnTkhfOU5YNi1nUEhvQ1BHYUNPSDc0WVMxWGdnUndZLWkteTZaMnJNNFRCTVhtTlJpV2FKcVBzb2dyalZLOTBabEZoTmxqTlVTdS0tOWZxWHlwUWY3TmFpU0JRX2lpTk12YzVvSkxKeHYyQ2xzUE5RSmxkaXNFbTVQdGZwYUNMTHhOWTFPSkUwMXRiSi05ZEpRRTNjTVZPaGgzOFVYZXRFVnBsMUhLN3JYa0hFdDFyeUVMU3VoYmRtY290UWpSeDUxcg?oc=5",
       "source": "Cadena SER",
       "published_at": "2026-12-15T20:28:55+00:00",
-      "score": 61.16,
+      "score": 56.22,
       "corroborating_sources": [
         "Cadena SER"
       ],
@@ -236,24 +401,9 @@
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQdjhIdmJuOU1JY1A2ZGYzdFprb24wLUo5ZE9PXy11N2VXUUVibW9tTGVwY29uTHVXZG5waEcybUFYRnFxZ24zTVdIXzlkN19odGpNWGkzTVdDT0IyRVJsVTQ2eUF3TktNVmFWWXQ4alBvTXN2aE9Xb041V2psTmZWZWFWaUNBUjE3OEtnRHQ0MW1KUFY1NHJjaE81dkQ1d1ZfQl9weTBCRFMtdmFYYnYyam9GckZSTWdfMkM3dUozSWlWMUMyUk1KYVlJT3VUbXR0Nmd5Y013VmhqMEQtSEJubUkyOUpXb2JnUzZ2bU1UTGhlZEg0Vkt3TVNZdjdxRWNHekdzN0dWUjktdUZOV2QyUXln?oc=5",
       "source": "Expresso",
       "published_at": "2026-12-15T18:17:16+00:00",
-      "score": 59.82,
+      "score": 55.17,
       "corroborating_sources": [
         "Expresso"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "c9f67fa4234e760d",
-      "title": "PP y Vox reconducen las negociaciones tras chocar por la política exterior y la remigración - Libertad Digital",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWEhXSVdJNlpZYnNqM3pPQi1lWUdXbHh6Y1E1TmRBLVlLUmxvN181Vkx2Z2hKbWxzZ3o0T2hhMmtWV1dvNG1ERWhmV05taW1tb0ZsRnc0c01UU2hpNWNiLWJLcHJ3QnN2ZmN6QWh5czI3VVBRRHhMUmZMN21kdzlNSXZIc1l4TjloTERVc3JEZWtpc05URmFsbDItTHdmTzV3M2lTbF9mTi1oN2VKeEI4MFRMUGxWRWFRNHVES1hjbWw2T0FvWGRjOUFXZGJsNVlKN2l0VHNNMXU0VzdXYV9RN2x2S1JPWFE0aEpFN0ZVNW_SAfsBQVVfeXFMT3RFSlJ0RDVnb1dsQTRyRUVzellPdlZydFBOUk13SC10SzFRWTNWbE83U3VENWZYYjBxVGFzazJ1QzVic09wUV84NTItYk9BeTA1TzFPYWtlVFM1c1lqVFpVMkdkaW5qZmJUYUEwSTVyeGtqRXpNTnhFZC1KZzN2aTdsd3lPV3lobnBqYXBnRXdpTGFuZEJIYXdibWV0eE04dDJkcXdITllJRkdPTUJ6Zl9zTW9WNzU0V3BESjZrcjlBU3k1Y3R1UVNERU1ZNXZIbFNTbFFJamRxeGRNeVR1b2FTejdQS212Uks5eGx5YVpCblNUU21pUFhZb2c?oc=5",
-      "source": "Libertad Digital",
-      "published_at": "2026-12-16T04:02:36+00:00",
-      "score": 58.46,
-      "corroborating_sources": [
-        "Libertad Digital"
       ],
       "signals": {
         "source_count": 1,
@@ -266,7 +416,7 @@
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNME82T1NWcGFNTlEtNm9KTFYwVXJlLVIzTmRYTzNEQUpYQXQtX3JFR2QwR1FGYUE3c1I5TnRtVnhRREVuR2hndUM3a19YVmoyUS1OTFZYS3NqZzRuTVJrc29MZmFNaVFxZkdwN2lmLTU0R0phdVVnLVNkXy1Hb3BTM2Y3U2RLU1dTcmxvUGhScE9CSnRPUHRDRVNqU251Y3V5ZzdudHdVMS16eVFUc3dMSG8tOEV3TFFuejJXalN4eG9PNFhPX1lBeEZFUU0wUGJyMGYxREwzUmlkd3Y4VXJvNVp5RHFVb2hiSW1ldTN6MA?oc=5",
       "source": "Terra",
       "published_at": "2026-12-15T16:59:00+00:00",
-      "score": 58.36,
+      "score": 53.88,
       "corroborating_sources": [
         "BBC",
         "Terra"
@@ -277,14 +427,14 @@
       }
     },
     {
-      "id": "09d211cddb35765a",
-      "title": "Leia o Drive Extra com dados completos das eleições de 2026 - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjFQTDBRRU50WVF2dF9KU3RwS1F0ckZGd2JLUEFBQmljTS1YSkoyeDM4UDhNWTB4amJaeXFYLWQtN2FkYnZTT3lMNzVsMDFXb1AybU9CNjh4RXpSNGxSdWpQUzYxR25JVTJ3aEtwZ0JlMGR3bUwxdWJZZmMzYXJVV0NpM1N4eWIwbjYxd3N5WGVCbzBMNkI2a3E5R1ZkWDB5Q2VYVXM2NVFzcmFk?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-12-16T09:03:48+00:00",
-      "score": 57.65,
+      "id": "fb2e058d96485bab",
+      "title": "Alcolumbre sinaliza votação de PEC que acaba com reeleição de presidente e fixa mandatos de 5 anos - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTzFhdmRPbkFHVE0yMXNjbV96bjYzaW5QRklNdDZqbUJjdmJDQUNDYmtfSHNfd0E1OWZGNVhGamtTTUp6bkNwUjNJMjdOeU11aFNxVHViclZhb2pnN25wTEJFaXJvRHhDWkdDVHBFbVdEU2F0UHFNdzZyQU0tcmc0WGZaRVNMX3V5TnlMTElXQU1wWkNTRFMwb1laUERZTHA4ZDhpRmJQWGlVRnZGSnF3VTlHOUxIX2VvY0lmRGdZM1FiSnl0ZkJPQ1V6TFBxWWN20gHWAUFVX3lxTE8zLUI5bldacXFfYmEwa1FuOGJfc3RFU2V5dEFqY1c4N29mSnhKVVRIOXZFQWxaejhfSjhPYmdhNFI5MTVMRGRCWVdYMktUaGxWQURpY0RNNUUzZk1kYzR6UHZFVkxTbFJPLVVYcEtlSzQtWm5fTnFLS0xKQ3FuTHFIMjUydjJ3Yk1JdGNYdm1GYjRta2xKbWNXZVRxSDlFOVFxSFktS0NrNHE4ZDVRaVhWUGQ4LUNCQkZ4UFlqT0thOGY0V2pPdVMxNnZKanRyWmItUUQxWEE?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-15T21:19:04+00:00",
+      "score": 51.64,
       "corroborating_sources": [
-        "Poder360"
+        "Estadão"
       ],
       "signals": {
         "source_count": 1,
@@ -297,159 +447,9 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNExESHpIVlRITFRnM0JxZjNIMzkya3RTNGphd1UzaUFabXpIYVMtZnpzY2JULW5UeDVHd24zNGxJYXhsY2NqWi1HMHhEYjZHb0J1MzFUVEhxMXJucGF2UDFkZFEwbHBlOFdYVlFyRUNyVjZEa2plV3BueGIwOEtkTlEzS1hQVnpC0gGcAUFVX3lxTE9Xcy1MM1pJSkYyY3c3WTRmVERxVlRBeVJ0eW5Yemw4T29ZMGU0YkdKaUVid3U1c1gyTGdKVlYyVDdtc0pxaXgzUXJhZ2FYN05lejE4XzZIQjZOblowWEJhdWJrMlZrVDRsaHhmYkZHX2ZWamtOZnhyR1A2M1BqZE5kdmdUZjI1bGVRamt3YlZWNXJmS2JxTTdOQm1fOA?oc=5",
       "source": "El Espectador",
       "published_at": "2026-12-16T02:06:00+00:00",
-      "score": 56.99,
+      "score": 51.22,
       "corroborating_sources": [
         "El Espectador"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "fb2e058d96485bab",
-      "title": "Alcolumbre sinaliza votação de PEC que acaba com reeleição de presidente e fixa mandatos de 5 anos - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTzFhdmRPbkFHVE0yMXNjbV96bjYzaW5QRklNdDZqbUJjdmJDQUNDYmtfSHNfd0E1OWZGNVhGamtTTUp6bkNwUjNJMjdOeU11aFNxVHViclZhb2pnN25wTEJFaXJvRHhDWkdDVHBFbVdEU2F0UHFNdzZyQU0tcmc0WGZaRVNMX3V5TnlMTElXQU1wWkNTRFMwb1laUERZTHA4ZDhpRmJQWGlVRnZGSnF3VTlHOUxIX2VvY0lmRGdZM1FiSnl0ZkJPQ1V6TFBxWWN20gHWAUFVX3lxTE8zLUI5bldacXFfYmEwa1FuOGJfc3RFU2V5dEFqY1c4N29mSnhKVVRIOXZFQWxaejhfSjhPYmdhNFI5MTVMRGRCWVdYMktUaGxWQURpY0RNNUUzZk1kYzR6UHZFVkxTbFJPLVVYcEtlSzQtWm5fTnFLS0xKQ3FuTHFIMjUydjJ3Yk1JdGNYdm1GYjRta2xKbWNXZVRxSDlFOVFxSFktS0NrNHE4ZDVRaVhWUGQ4LUNCQkZ4UFlqT0thOGY0V2pPdVMxNnZKanRyWmItUUQxWEE?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-12-15T21:19:04+00:00",
-      "score": 56.69,
-      "corroborating_sources": [
-        "Estadão"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "88f0eccd4205d11c",
-      "title": "Tarcísio escolhe presidente do Hospital das Clínicas de Ribeirão Preto como secretário de Saúde - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbjd5am4tclQ4a0Jmb2toN3ZzWnRqcFFUb0kxb2htdUVBVTgyN3lxRVZTbG1pWXpKWWg5cm5JUnlpdEFpeklmWUtFVjBvWGFjUEx6eVMwRTVZRGdCQnI3RFpGNTh0NGpnWGdLai1nNW9abHdVMlVsSVBRdHpsQS0yMFFrYVhmRzZwS2lPcDVGekZEbUxBVGJMZlR1N2NMcHdTUHB0SFUwYm5wcmg2WjU5d2l1Rno4bm9PdWJ4bFBLVkVCVkRJYUVBX2twN3rSAdIBQVVfeXFMTmRudnF1WlZvYjFWOHBXazRfd0w3V3FtOHRjY1NvMW82M01laW5iM2tYblk3MkZkSmdrbDFEbi0wRXA1MEJ6R0R2bkk5WDhSU2RHYkxYenN2S1Y1UloyYXk2ZjFpcWZNUFFBUVFjNDBVRHhKdEhMR0VfOGQ4N05qUms2RzMwNEFRN0lmV0JBc3E0OXI1RDRWUlg0Xzc3bEhkRTdjQW9YN0RMVU1ieE4ySy0wV1FlNWpQalFCanJacUw5RktWeUJJNzVkRWdtV1RXbVBR?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-12-15T20:26:25+00:00",
-      "score": 56.13,
-      "corroborating_sources": [
-        "Estadão"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "c7f9f0b77cd50ea2",
-      "title": "Entre jovens, mulheres superaram homens no comparecimento do 2º turno - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa1ZBU3pVRFRhQXgxMm5qUmZub0JicUQxck10eFh6dWs0c3BFOXViWUZuRm5BbzlSU0tuaUM5eEh6aU9NcU15eklKVFhrSnM2R3JzbnRTMjF4bmFNcWR3Mm9TRG5JWURNUFRiczhKTDlXOGJYLV93Q2lmVDltZDVPSUNyVVdrWk9VNktZNzhYR0ZqOW1wNWhXbktJaUlNUzZMSF9ra2QxM25VTEJPaVR2RDI5MUd3RFNreFE?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-16T07:00:00+00:00",
-      "score": 55.86,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "6bc8488c4849c2a4",
-      "title": "Trump says he \"categorically\" rejects any form of global AI regulation - Plataforma Media",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT0xIN2lQRHhoUS1UUXEyWnp4WmZTNDhSaENaVWd0RDBuUVBqRGs0dERPZ2VZVHpEcy1EaFlSRFp6cnlMV011N01OM0VkeWpIZ205UDBrX3pDOVdGYllORUZXMWpKVDBUQlhxQ1lkMUx1SnVMaThJTUFORzBJN3pqeVZ1TzJLVFJvN0pwa3NKb1NYOWozajR4eFZFRnUyWko0TkdvQ25ZM2swMG1IRkQ3bHVDaEhtZw?oc=5",
-      "source": "Plataforma Media",
-      "published_at": "2026-12-16T10:18:02+00:00",
-      "score": 55.78,
-      "corroborating_sources": [
-        "Plataforma Media"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "b53f8a88368b5b38",
-      "title": "Del Sáhara a Israel: una política exterior de Estado - El Independiente",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVjk4XzdJb2xwZUdLNTBNR0Yyd21xcDBNTVNSR2JxY2lSYVExSWxhVlRDX0FndndNT3pQdXZKLUJuRTJDZzlxTWlKS3BfMFpEeGI4THFEaEVtdmZzakFrZHVXVHVNSTNDUDdXWmlXeUxmNGVncnhDelpzR0hvdld4QWk5U1JCbXBBVktFbTRIYnBVc1F50gGaAUFVX3lxTE01RFdHRWdmMzF5MXp6NnVUUmRjTFRLeWNfRERSZm94VVVoQkwyc1VBbkNSSFZHMXY3bXlpNS1WR09ZdGFBRkhnSnJDbUJIZGx1ZENtcXB3bmxRakwtVjlYbGxxUGkwVWxOU0xkNGZscDZZOEpnVTlaMnJ6SXNFeXJBWnlpUFdVVGl5REpoZW8xMnR2SmI4S1lfNHc?oc=5",
-      "source": "El Independiente",
-      "published_at": "2026-12-15T23:05:41+00:00",
-      "score": 54.87,
-      "corroborating_sources": [
-        "El Independiente"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "774c30748e5dfcee",
-      "title": "The Tough Prospects for World Peace in 2027 - Foreign Policy",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDBqMWJXcTF4YUtIb2dUU0p6WUgtRy0ydDJ0dEVVSG1RU1JxUHdaSk1jUjU1ZVBOX09tTFZMazV0el9NeVVvVnJDaEhRU2tNUmRGOFVIcng2Nm1mWFJlOFBPWlZpRmxYYmZBY3Mzd2ZFdGEwRTZ6VUY3SERsbDZ4dg?oc=5",
-      "source": "Foreign Policy",
-      "published_at": "2026-12-15T21:40:32+00:00",
-      "score": 53.93,
-      "corroborating_sources": [
-        "Foreign Policy"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "144b4cf85327b815",
-      "title": "Cuerpo se despide en el G20 con gestos hacia Trump y sin cerrar la puerta a la política: «Voy a seguir ayudando» - El Correo",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQnhyNjFoQkJBR1N2bUM2UnRaMkpuRUlXb0JiSWcweUVud1hFX1dGbXZpM2JrN0ZrRkZfejJKd3VZcWlRaUV0N2FaSkNDT1Q4SWlXY2hIRlp4M3hNeGM3S1JtY0xYNGJmR1pNR3JTS0ZaMUh0b0dZYW4zRDZFVGhUZ0xCa0FGdWx1SzdoemZSc2RJU2VhRnViMjEyOU9xT3FqcmJoR0E2aFlTYkExZW5HSS1ncXTSAboBQVVfeXFMUEZPaHpMemtFdWd5aHhPME8tWE02WDZUTHRYSUc4bGQ0YUV2TDBIM1ZXZjh4V1lzNExfQ3NhOGFGQktILXV6ckd2bmJPQUo2UlFkQk9OOVFkd0xVQWo5NjRtR2V4RUZrRlNQb2NxU2o2R0NjV0Zxem1BbEY2eVBHbFIzcTROeU5rZC0xT2dmRlNQVnpOSFJGd0U1UjdCZEp3WEozSVc2OXdsVlF1enMxaUNxeGVzR0lIcnpB?oc=5",
-      "source": "El Correo",
-      "published_at": "2026-12-15T20:40:19+00:00",
-      "score": 53.28,
-      "corroborating_sources": [
-        "El Correo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "90468a9c2f5224f3",
-      "title": "Bruised at home, a Trump-branded G20 keeps the president front and centre on the world stage - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMklKTjZGSzBwTGlDMjhDcmVXMjNiNnZEU2kyaDBBQ2lGdS1QaHJHd3I1ZHhybWNuZFFkUGY2MVhDcFRqZ1JRREhfazdubmhlR1UxZnV6QVBMaUJYTWFsMWxHTXh6X2Z5LWl3YzdSeHFIdWhmUzJVTHI0ZVZrUk8xVVRMNTdQVU83ODQxVTZ1SQ?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-12-15T18:11:00+00:00",
-      "score": 51.76,
-      "corroborating_sources": [
-        "The Guardian"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "9205cdc02f1d244f",
-      "title": "Catherine Gegout, experta en relaciones internacionales: \"Trump se centra en su nuevo grupo de amigos, Putin y Xi Jinping, para satisfacer sus propios intereses personales\" - Artículo 14",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxONElHLUFVbzY5UFo0WWF6QXRhUHIyUlJ1MVZZRXNpWkNoeDJQcXh1RGdBa0F6cWNOaVpkcGdFZ1VtUVJiX1c5NGRWeG52bnBDNGFQSHlrTVpJVFVvZXVodHdIZkhoakIzc0h1VVV2SXFqQ0lXLUZsUHZ0RUhIUzczWm12dXFaSmdsTHhrTVBfNWFtYVRoeUNDZ3VNXzJCeFdyc2FFLUZiSmZZWmtIXzZxZFlQeUI1RWlXblpDWXFpOXloSDdPeGs1V0dETVJYNGs5Wlk1R0tnTDBfTGEweXdhYVJqNnRxVVQ4RjUxOUdPWGthSVpaZWYtMXR4bU82NzNpbTFDNExySUdDWE5qRzBYSm9PS1pDMXlOcDRnNTVycFhQSk5qVGJadERhaGdOQ2xBQUFRU09jSjdXNk9lR2RscEF3?oc=5",
-      "source": "Artículo 14",
-      "published_at": "2026-12-16T05:10:02+00:00",
-      "score": 51.35,
-      "corroborating_sources": [
-        "Artículo 14"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "4084e904b53428a1",
-      "title": "Política internacional y migración, escollos en negociaciones PP-Vox - ANSA Latina",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOODJoOUViMi1IYlpWR0xWQWlhXzFJQmctNjc5enpSSFVoRjJQWjZUVnpNeFhQbW8wV1U1SFBtZmdMUXZLQWlXaUdxdk9fSTdKYzRrRjhUZUozaG9QTnRZRjMzWnhaREY4Mk5lUG9tVm9OU18xdUlTTXFUblFCb2dhZ0NpTDdTODFlTHRPTFMwVW85Vkx6RHo3Xzg1X3N6UVdzNjB2WWlrU2lxTGVLNzByZlFNNVQ1NzRseGxjLS1Ka216UXViV0tjTkhqZVBQbEt3N1VQQUVOR0xlQ0FXcGNFMWVmbktGQ0JSRzVyLVh3ZjdtYjF0N3REU0Q2dXJUbzBIOERWT1NR0gGLAkFVX3lxTFBQblBEVnBnZm1Fc0RFVjMwR0Z1bm55OXVnUHJHZENnV0Zaa2tRdTdSek1vZFh2MjlQbHRJZWlCY0hPZ09RcTRHSUJUMWlGdXRkdHppZVpOX0xRSDU5Z25RRzdOSExya2RNZm5tdnNjLXVjRWVfbFY3ME9HNmdqV1h0anZhQlNQNVlOMEdYd0Y5Z2h4b2JVX19lZkszektxdm1pZk1DWmJrdzRJWTMxLV9rcDViTWpQbkxGT0tPT3JLUDR5N1BKSTY5LXNlSkJvQzVjbkZid1JUN2R4emFTQVh3WE9GLU91LVgwZENJNDUtZWhQX1M0WnJNQXVaNDJTTFpRSWhkemZlaHNJZw?oc=5",
-      "source": "ANSA Latina",
-      "published_at": "2026-12-15T17:20:00+00:00",
-      "score": 51.26,
-      "corroborating_sources": [
-        "ANSA Latina"
       ],
       "signals": {
         "source_count": 1,
