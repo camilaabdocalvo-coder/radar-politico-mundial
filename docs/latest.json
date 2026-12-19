@@ -1,47 +1,167 @@
 {
-  "generated_at": "2026-12-18T20:34:02.234689+00:00",
-  "next_update_expected_at": "2026-12-19T00:34:02.234689+00:00",
+  "generated_at": "2026-12-19T05:21:10.915158+00:00",
+  "next_update_expected_at": "2026-12-19T09:21:10.915158+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
+    {
+      "id": "f851e83e871f5fd6",
+      "title": "Lula cambia a su ministro de Exteriores y se perfila una política internacional más \"principista\" y enfrentada a Estados Unidos - El Mundo",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYzNmRm81RnZRNEg5ZERUME1YTWFaakNWVUxwSURpWkU3cHBSUTJwWU1ReEVQTW1lSFhlVWRTcmN2eG16aldPWDBkc0Ryd0EtWlJ2REZweHl4bUkxX2JKT1dSWlRnckNuekRSNEhYd2s2N0lwYndEalRzZkx5LU9PNGFUQdIBgwFBVV95cUxNRFFrNVVuV19KUF82VHQ4bGJ4Sm5ObzB2LUdZUWlGQkVkdE1taUZtSjIwOXUyQVlhenV3UGRpa1A4Rk9HU3ZXTGoxN3pJTGJ2S01xeTJXSUpqS09ubHY5Ni1laTBBeXJ2MnJ3VTF0LVZQcTg2cUdKVlRDREVuS1hpZzJHQQ?oc=5",
+      "source": "El Mundo",
+      "published_at": "2026-12-18T22:24:01+00:00",
+      "score": 75.57,
+      "corroborating_sources": [
+        "El Mundo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "b0f2be1e864e73cb",
+      "title": "Trump administration bypasses Congress to advance nearly $7B in arms to Israel - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNkNXT1B4aktrNlNhZFpLV0FXOF9QMWllS3VLejZ4eEhWTjNwb0x1d1dnaWZKX0FtUkVUZnNDS3puVkYwQ3U0Z0pwTUw4RlRhcWVmYmVzVEEtSTE5WG5mQzI2bndBLUlaR2s5TWs2YUFzdDg5dTFneEhCRnNUd2t0Z3NvaDJVWkF1TmE3N1JSNjZXZTE2NHNGRXMyVktfU3JLblQ4WmFjN2pHVEVwTlY5cWlZMEh2QVVDNTU2cjdzekU4LVhFLTVkamlsVXJ0eEREVnc?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-19T01:57:16+00:00",
+      "score": 71.42,
+      "corroborating_sources": [
+        "The Seattle Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "c6049d9ad87e7f84",
+      "title": "World Politics & History (@worldpoliticshistory) - Substack",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TX01sSThMUktDZktrS3ZuSlBiOTdIU1VkQ1hnWlpZMnFHWXJJRTkxZ2h6YUdHSWtQaE1fZnJ2MVBBS2hxc1hwa0wxNEhEekN3S0tia1hmSTZFSm1zSFl6OHgtQ1BEXzgxandr?oc=5",
+      "source": "Substack",
+      "published_at": "2026-12-19T01:03:30+00:00",
+      "score": 70.42,
+      "corroborating_sources": [
+        "Substack"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "c4a41dd2bc612c45",
+      "title": "Lula cambia de canciller y apuesta por una política exterior más principista frente a EE. UU. - elconurbano.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTkxmWHJGMDY1Q1UwSVJIcXdJYzIyYnZ2ZXptZ1RmZGNhenNMZFp5bHNxUjg5RU0yNnRXazRheXVPSEZxMEREWWs5N3VkcEQySTMyZmFEeEFCRm5YRl9qZk1BemNvR3ZnZFZVeXI1aDlCZWJsNGpfZlR6bWpicjRuWXdqZ3Jpa0pOS2hsY0UyRjZPclFhV09mUHVoRXZTX1dEV1Q2WHV5MkRnMDJwbk45enEzajZJRkkwVHR0MUdtS2J2N05nLWhWXzBTU0lTOURld0pkWDNyeFZmbFNRQlcwS2VwX3EtSjFSNWc4bXhTV0c?oc=5",
+      "source": "elconurbano.com.ar",
+      "published_at": "2026-12-18T23:32:24+00:00",
+      "score": 68.77,
+      "corroborating_sources": [
+        "elconurbano.com.ar"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "6a4fddc98940b737",
+      "title": "Senado sesiona en reserva para designar embajador de Bolivia en Alemania - La Patria Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMmtZbU5JaUYxZ2toRUdrLXBBUXpRR1lhRktTckRUSWFEX0RyTkhWaGRtb0oyMVBxdmQ3aTZRUUU0T21ZZnZaY2hvMkEwZFNoV2ZiM1Z6TzFmcDM1SVNndjQ5c2Z3NjQ1SU9zLUU1bEdZbV9TMlkxcUc1SnVzeEZiR1BZWldOZ0h2RUtRZVBTSndLaWNwaXhN?oc=5",
+      "source": "La Patria Bolivia",
+      "published_at": "2026-12-18T22:24:36+00:00",
+      "score": 67.58,
+      "corroborating_sources": [
+        "La Patria Bolivia"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "181975e5eb45e7d3",
+      "title": "África y Cuba: relaciones históricas, políticas y humanas - Rebelion",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0w2clQ4Z1FXZ3NMRF9hYWhqdS1FWnZ4TnROLUFWV1RnU1pSbmRJVzh5R3Y2am9mSWs2d2I4MGtrZWgzOHllaGRTeENIRXVpQnlWX3QxWGJKT0xtYUJud2p2eFNiRlZoWVNxZll2ZTdRb3l3OTRQZENxVnRMbGRKY1l2TQ?oc=5",
+      "source": "Rebelion",
+      "published_at": "2026-12-19T05:00:29+00:00",
+      "score": 67.05,
+      "corroborating_sources": [
+        "Rebelion"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "2d32dffd4578c7de",
+      "title": "FAA officials privately push for AI to take over some air traffic duties - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV0hacU5WLTQta19Jc1h0a2NIekxwS1Uxc1JwbllyZ1lOa05JRWtUYmZ4eG80SjhNUHVISnlnVjFybzJfb2lUdFhfQXpSRkdqbFFzNE1MOFpRbjRDNlV0T2xRbUNnM2pyQ1o5dFZHaVZFYzlTZ2szVE1rdTRYVU9kNktVcElDMHMzS3VTS0RsLTREUWZBUW1xX2ltOUZwcVd1MFRZYUNENm94OU5aS0xZc1RCZ2dpUzVVMzRBdUJYT1BrbndrZENHQk5nMA?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-19T04:38:31+00:00",
+      "score": 66.6,
+      "corroborating_sources": [
+        "The Seattle Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "3f42b6bbbe1ccd57",
+      "title": "Guerras contemporáneas - El Debate",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbzgtc0JqamMwVFVhakFWZVc5ZS1hRnYyY1VUTjE3cnlrYk41a3JSXzlCeXpxTFpZLWhxSllyS1RFRzBiZnRkWVI2LWo5WHZ1bERZY3NYcE5WYTVZbHRaZ0xNRml3U2NvTkpJRHFCVkkzX1pYb0ZYNDREbHNzUG9ndHNXMmZzem1SbDRn0gGQAUFVX3lxTFBQNDFwYnp4QXVqQjNfNTVXR2Z6VmNkQlh4X1ZZNThUUGlHeGJFcXY0cEVIenRLNlA4UkNyeUFuMXktUF9QVW90VklvTFVRVVhjT0RIRmQyQmg1bk5iUnhLamxzODZRajlFdGZWVWJwRXRiREJzVFQtNlA4WWN3TlE5aXJDWVhkTkZMTnNyeTJsSA?oc=5",
+      "source": "El Debate",
+      "published_at": "2026-12-19T03:30:00+00:00",
+      "score": 65.22,
+      "corroborating_sources": [
+        "El Debate"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "cadb86d1beb4a44b",
+      "title": "Trump’s foreign student ban sent back to judge for fresh review - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkpWN3RNUnM5OTVQeHNQWkRmSXMtSnVJMkZydlJDWkxWOTNKRUNKY05TTldrZldyYloyaHZfbWpGU1ViVXpaaHd0Yl9JTkk1Z3BNcy03M01DbnFaakZpX3dtWmVPaFZZUEtGQUt1YmkzN3R3Q2NYbFpVMm81djJCeW82aHd0LXB0OGptMk1YQl80QUh0RU51SHM5bkV4dXlESkVZWWxiMWRHN0o4TzkzTEFiakp5bmNNdUhuWm5n?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-19T03:13:00+00:00",
+      "score": 64.88,
+      "corroborating_sources": [
+        "The Seattle Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "af66ce3afe962165",
+      "title": "Filipino political dynasty on its knees after impeachment trial - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbzZSVEdmWjlkOU41RVJSVHYtZE9mOERCMzZOd0syX3I3ZERtbjJHbmRDbzV0ZF9IUnRyZDZYazdnR0J4VFhfWWdRd3FZdm5RbmJ4TlY3SkhtRDZKdEhSUVQ1VGVJRFB0WVB0T0JFaklUNmdKMWZONkltd1c3eS1fZXgwUHlrZlFNZURz?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "published_at": "2026-12-18T19:13:57+00:00",
+      "score": 64.45,
+      "corroborating_sources": [
+        "ABC News & Headlines – Australian Broadcasting Corporation"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
     {
       "id": "da17d742af3e0f18",
       "title": "Oriente Medio y la autocrítica estadounidense - Política Exterior",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXk0R1hnVlNCVFZwZjMyam5hOEtseFNkNnA3cjhVLXFUV3ZUcUdoR3kwblhwb3FJWHk3elBFbzVPZ3E4WGxIQy1UR05zRFhoYWlLOG1NbE9Ud0RrUm5GY1FiQ2QwU0ZQNVBLT2lXTDJJaVlkeFQzWVRXbXNkSGlyVmN1aFhVcktFZGp3LU5ZNFpmUQ?oc=5",
       "source": "Política Exterior",
       "published_at": "2026-12-18T18:34:06+00:00",
-      "score": 73.05,
-      "corroborating_sources": [
-        "Política Exterior"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "bd18e5e0339f0da6",
-      "title": "Singapore PM compares world politics to 'Game of Thrones' - infohub.kz",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyUnpVXy1qYnFtcDkwd2pxVDJOZDZBVlUzWVYzMlpVdWdrb0I0Ukh3VEg2WVhfUWRBVFdpNUdQLXJmbGZuaTFyNGJtS2NrZVMxVXRDWFZiaHpRa3pBVTRpcTNhQTZyYWVaSVE?oc=5",
-      "source": "infohub.kz",
-      "published_at": "2026-12-18T15:33:10+00:00",
-      "score": 69.63,
-      "corroborating_sources": [
-        "infohub.kz"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "abd019f3f7a1a963",
-      "title": "Francia y Alemania, ¿hacia una estrategia común frente a China? - Política Exterior",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOW4zNEJpRHhOVER1eFJWaUhIZHZCY2RDbzh3bGtpU3Q5dG1lWnZ6NHRtdXNkdFlnT2VpclVSYnZCU0MtcjNYcjNnVHFkUEljMWJwNi1KRG1Ea3o1cTZCWVhyTkloQmJGR0xSNXpNU05ONENTY1IwRVpmNXozNVk5MUEwYS1NWTMzaVVVMHVFdDdZRHYwMzhIN29R?oc=5",
-      "source": "Política Exterior",
-      "published_at": "2026-12-18T13:43:38+00:00",
-      "score": 67.69,
+      "score": 63.83,
       "corroborating_sources": [
         "Política Exterior"
       ],
@@ -56,9 +176,39 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFEyZnp4Z3lyWWl3NEo1Tm1oVXBUWTBjY0JUUHJQWjFrX3IwWEJrTHMxTWlSVm9NZnc1eXhOa1Frem82R2pqb282MmFnZUpwMEw3MUVGM2hlUjd1eW91Z2pibzRvT3ZuSU14Rl9NNXNnWlNhbHQ5cnQ4aGZmZUc1LURnSWJobEJNc2J3STNiV2Foak9MelZTUGNMOHVQYWc2SWJCYzh0WnN5ekFHTWx1alNvQS0?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-18T00:54:07+00:00",
-      "score": 67.54,
+      "score": 61.89,
       "corroborating_sources": [
         "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "abd019f3f7a1a963",
+      "title": "Francia y Alemania, ¿hacia una estrategia común frente a China? - Política Exterior",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOW4zNEJpRHhOVER1eFJWaUhIZHZCY2RDbzh3bGtpU3Q5dG1lWnZ6NHRtdXNkdFlnT2VpclVSYnZCU0MtcjNYcjNnVHFkUEljMWJwNi1KRG1Ea3o1cTZCWVhyTkloQmJGR0xSNXpNU05ONENTY1IwRVpmNXozNVk5MUEwYS1NWTMzaVVVMHVFdDdZRHYwMzhIN29R?oc=5",
+      "source": "Política Exterior",
+      "published_at": "2026-12-18T13:43:38+00:00",
+      "score": 59.63,
+      "corroborating_sources": [
+        "Política Exterior"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "69521ef436f81168",
+      "title": "Los hechos que marcaron al mundo en 2026 - El Telégrafo (por eliminar)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVG55TDBleVJSOUxoRVZjdWg3MVZwWTVqWldHNXhXTkNmVUstd3RwdEk1OV92d05NdUxwTDlMbThCU3NwOHd6S1M4V2JsNzJyLTA5TXdBSHRVQXp3VGZpamhINm1NOHNJdWRuM1huNFBQWjdiSzMtbFpsN04tYnVKcUhJYkVRTUItTTdobUpPQTZSMW1lNDlEUHY5M3ZiZmc?oc=5",
+      "source": "El Telégrafo (por eliminar)",
+      "published_at": "2026-12-18T22:16:02+00:00",
+      "score": 59.44,
+      "corroborating_sources": [
+        "El Telégrafo (por eliminar)"
       ],
       "signals": {
         "source_count": 1,
@@ -71,7 +221,7 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMTZEZkNPVnBaSGFyWEhoZGw0aUs0YjZ4TXdUdlFnR2tJMmVkdmFUMkRrUTFHR2NnYk9kWDc5Q1pRbkYzemtUdjEwUDUxd2xCLWpHWlFENC11RG11QnRpM19tbmY1cVRhaTI0ZnZPLTNUQmlBTlJLbmxzRzkwX2kySW5LWjdNY3FfdW0zZ2RrLVlJcXR1NUUxWnpkY0xTTlAwaEVxVGtTTXdDRl9jaHRlVTRobE1pU2FQNVdhVFd3Y0xBOXo3RV9XQQ?oc=5",
       "source": "Repórter Maceió",
       "published_at": "2026-12-18T12:40:00+00:00",
-      "score": 66.61,
+      "score": 58.78,
       "corroborating_sources": [
         "Repórter Maceió"
       ],
@@ -86,9 +236,24 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWx6LWJLeXJrMExwQ3RhTFVnSVBic1cyT0paYTE5eWxYZ3h0R29iLTN2TjlOZ3R0VWNiTU5PZFNnMlZ0MGpRclptdFNnSDN6YWlGMkhZU3FiaEJBTzV1R04yT2FhT0ZKNWRuRkhqMUNmcEY1WlNxVGllclhtZi1qdHFNbVppZ0VvVnN3QklDS3VDRTAz?oc=5",
       "source": "Georgia State University News",
       "published_at": "2026-12-18T12:13:45+00:00",
-      "score": 66.17,
+      "score": 58.44,
       "corroborating_sources": [
         "Georgia State University News"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "4208d574686029df",
+      "title": "Relations with the Global South, Latin America, and international politics shape debates in South Korea - Fundação Getulio Vargas",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSndPdXdvanpRTGgwOGpsMEZsdk50WXlNc0hvdGFHZm82NTI3NUxxN2hSRzA0OG5BY3pSZGdobHI0aDl6R0c4Y0toZ3M3c2RMb3pXTkRkc3YwVGI1YTlNUEpSc2JtTGIzX05uTVhZV1FLZmtFT3FpbzlVX0VHRjhoMnNOSFp1V3BMVjdieEtuV29SWks3Ui13WkYyTGxnMzNYaFJXV3dOdzVmRm9ReDRGeHMzTG8tVWJFOGk2WU1aLW8?oc=5",
+      "source": "Fundação Getulio Vargas",
+      "published_at": "2026-12-18T12:00:00+00:00",
+      "score": 58.27,
+      "corroborating_sources": [
+        "Fundação Getulio Vargas"
       ],
       "signals": {
         "source_count": 1,
@@ -101,24 +266,9 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONUlPRWZRRHVZaVppQV9DdVNQOWc4b0d2TDAtUEVjbTV4a29qSW1SNjdQaDg2LXRuRGNOMEkyOUgzTlFaRGRBUHVpaHJ2YjRsWHVpRzBob2xlZk9BWWpjNDlYM0RaZFAtTks5Z04zb1BTTXA1V2lMVG5uNE9jTDhUTTRBZnhNVlkzQTJCbGhoeDFhMmdQVm9ZUllVcVhTdnBEWDhaSDdRd01sTWF1Rl90X0NBMTBXNGZIZTh6NU9B?oc=5",
       "source": "Fundação Getulio Vargas",
       "published_at": "2026-12-18T12:00:00+00:00",
-      "score": 65.95,
+      "score": 58.27,
       "corroborating_sources": [
         "Fundação Getulio Vargas"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "ae105bed56ed504f",
-      "title": "Elementos básicos de una política exterior de España - Real Instituto Elcano",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWGFlUkdaMFZQVUx3RkMxYURMOFhuY3A3TDFKXzUxS2czaWF1SGlGUW0za2JZQlRNaHFCTmtHNk1qRXRsaUp5OHVoUzZJaGJ1WFo4Zm1YS2J3ZDV1VGI1N1VORk5JQ01jdnFrMmVUZThuWE5wWHBlY2x5NXRaYjUxOU1wc3lyRXhZSlJOdDF4ZG9jYXFyTU9fOGJhYVRWRzJmSThB?oc=5",
-      "source": "Real Instituto Elcano",
-      "published_at": "2026-12-18T09:41:38+00:00",
-      "score": 63.75,
-      "corroborating_sources": [
-        "Real Instituto Elcano"
       ],
       "signals": {
         "source_count": 1,
@@ -131,24 +281,9 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSjBLRml3WWZtYjJLN0NCVWNNbVBQX1ZFQkJyR3NuNllRV0J4dWFaenNTendOcTZjQ0JnTmJKS05vVWx1cVlodGltejd3Z3RjdkVOcWJNeTh6bzFGZnFpbERkMEJ1RUZFNkJXeFlGcTBVc3l4R2hHbUdpZ1NVNmRmdDMxLXdsQUZPNllJSldrR1RBYmRpSC1kVTBrYzl3UFFRMUpuSDFVM2hsQ05sQXV2LW1haHAzWEtnUE51Z0NYR1BHMjQ?oc=5",
       "source": "Folha de S.Paulo",
       "published_at": "2026-12-18T01:11:00+00:00",
-      "score": 59.74,
+      "score": 54.05,
       "corroborating_sources": [
         "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "fe0f202bd0f83cde",
-      "title": "Europa corrige al Comité Olímpico Internacional y aumenta las sanciones al deporte ruso - EL PAÍS",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRzdkQTJpOGh4d0cxYWZYVXNLdElFUkJ0OXRTVGZRdXowUkFjenZUWlhwc0I2TGljNFAydEhKY2R3VG55dnRRVHhaS2tzYkp0emxhUmZqVG9sckhHa0I1bVZKUXNTcmdfYUlNUnhwakVqTDhIVkp2aElmMmZCQzItUWJkY0Mza2hOYTN2V3p0T1g2R29aLTk3bENUTUVpZ3FYdUFLeG1melZnOWUwd0kxMTJZajB2QzZPempENGZ4VWsxWnR6aEF6My14d9IB3wFBVV95cUxPM3d6S28yUWpMMENHSDJJZEVld2tQR25mZ2dVV0V2aDBheVRnSTNvRl9xSFhEempGd3I0UUF6Z1M1SlVfU05WdnJ6dzF4cUREa0Y0cV9rejg2LVA1QkE2TkphLXRWekh2SXVjZEUyZ3BCWVBhUW9TazdoVGVxR2h0MUNDMG5SWGE2X0xEM1llbjIyeGROQVIxR0JyZjRPVWdyN21MVVRxcFp6WC1XbXNlaURwOEMtZ2E2MENRRU5EVlJUUXZLY0hUM0htOVdnQ3paYjhGdWZSWTZyeWR1M2tv?oc=5",
-      "source": "EL PAÍS",
-      "published_at": "2026-12-18T13:42:51+00:00",
-      "score": 59.68,
-      "corroborating_sources": [
-        "EL PAÍS"
       ],
       "signals": {
         "source_count": 1,
@@ -161,7 +296,7 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdEx1bzU1VlJEN2d2TzA2eE11Ni1rSXlZQlZDUUFXZ2ZFMHlwWUlmWjQ0UFpRaHhIZlB0TmY0d3NxRGFsbFFmM1huRm1fejRRWllxN29Ub3RIdmhVaVJvbWx0ZURxRHJ6Mkp6bTFYczcwUVJTRDdwUjhJTURYV2NTb18xcXhUWVo4RzM4OVJBRnlmcl80YjZVTEFSYXhtTzRGaUloSU5kVHRBUV9sSFNr0gG0AUFVX3lxTFBqejR5LVhCYzhadGxPcW9DRmdNUm81VE1ud0VveXQ1UFNxUlBwWDB4T19qWnphakx5aGY1NXpNR2tBTGg0RHpCZ01pX1I0WnA0bjBHTkJRX3FRTzh1ME9IaFJGMjhHZURBQllmaTdmc1o5eEVsNk9aSHJBWjRDVHdNNWZ5cURGRGg3UDZfV3NfTWxSaTVxZmpaYUFZUlpGWERBTUM1YTQ1NlhhNFFISWNGSkxTMw?oc=5",
       "source": "24 Канал",
       "published_at": "2026-12-18T05:00:00+00:00",
-      "score": 59.68,
+      "score": 53.35,
       "corroborating_sources": [
         "24 Канал"
       ],
@@ -171,14 +306,14 @@
       }
     },
     {
-      "id": "61598b35f2fa3fe1",
-      "title": "Ángel Talavera, analista económico en Europa, sobre la influencia de Vox en política exterior con Feijóo: «El PPE limitará su capacidad de acción. Es posiblemente donde más divergen» - The Objective",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNOEZHWTZTSzZtWjR6YkxjS0FLSnhwMWROTlVrTlotSkJlUWxaaGlIRUVaMkhIVEY4Zm9MVm5VYWliWVc2RDRRSUlORl85NkVNRlktd3BLU3NZbm91T0lWVnNKTlZTU3djWVpwY2VKUkJ1VjVoeEw1RGxpVWptUEtvUVk0Q0F0RmFVZWR3ZU5QWmpHRE4weVJXMHlQallHUXp3YVZQX3hvZDdVZm9OWC03S0EwMk0zTEVDOWtkUXFheVZtUlU0VU5tbzgzclhrYWpWWkJ5WW4ySjJ2TkF2VW9GVnZ4QXE0WHJmQXJtUGowTmNDQUtHNGpYRzQyYW04blZjTXhzdEtndWNjMmJDdm5scWQ4Nk9kTlRlYl9GcFhGelRWVHdtcmJzR01WOTBqMk0wNllGUEx4aUx5b01IblRPanR1dUptaUpVTENxTEJB0gHTAkFVX3lxTE5CdGRVVlhOelp6OWtySU9oaDdQOC1fQ3N4RnpuTkZWTV9WV3VldUZEaDNiMURjbklvNUZfZEdPbjV5VzNkNVJmdTBXRVozNkxTY1pkRU04YnY1VmlVSFMzbFVuSHVFdjdYTThSV1hVY240Q3FPdXBRalFycnJNeFBXcDE2bzB0WG84WFVEWWhZaXBXNGY3V3pOVThOSnJlUVF3NHdtT1RHUVVaOEZJeGNUOGZXLTFqcnY3UU0xQ08teDZIT0lvaVhMRlQ5U2ljM3hxQWtTYURRNndnZ0pmYkVtTnZlVGZubUpTTGV2Mkc1aXpVWURVTVJNM2xxcTJ6Z2ZWa0lUbEJwQ0NRcWRsQmhnOG9zOWQtU3dYT1FoblJpWmE4VDVrNGhSalU4bWx2MUhkYXE4YmxIMmdRMHl5ZXN5dk5hOWlyQk43U0J2MmpEZy1wVQ?oc=5",
-      "source": "The Objective",
-      "published_at": "2026-12-18T04:25:00+00:00",
-      "score": 59.21,
+      "id": "205f98a034042926",
+      "title": "Irish Presidency makes swift progress on enlargement - Eunews",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRHI4b1ZrdzNkLVhfLUtkRU11YUxiZHpFS3VKTkduenVrdGRqSG9HanpJN3A5Yk9GS1N3Ny1obFdHd3haU3RYWVlrLXp5cmFxajJPZ290U1U1UnBzOVJuMjR1S1Z4Q0tKVGxrd0pZdUpubnI3SHNVUV9qOWlTdnBzYUtKQnlYRURKWTJQcHRfNE9kUDZQX3JLQTE3bw?oc=5",
+      "source": "Eunews",
+      "published_at": "2026-12-18T15:33:29+00:00",
+      "score": 53.15,
       "corroborating_sources": [
-        "The Objective"
+        "Eunews"
       ],
       "signals": {
         "source_count": 1,
@@ -191,7 +326,7 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdUN5Yk5PUTRVdFBMS3VXa01RMi1SY0JYbFkzbkFsazVhTURXbWluOUs3R3dfamM0YWk0NjJvamUxSnkyTnp1VHo2MnVGWW9lSlRmNFlwUUFHci1WOUJ4N2RhcjY2U25ROHNFUmdOMmdFaGdIcHNCUG5jTWZaOHAzUjdwZEVoNzUtOHBEYnNDVQ?oc=5",
       "source": "la diaria",
       "published_at": "2026-12-18T03:06:28+00:00",
-      "score": 58.18,
+      "score": 52.18,
       "corroborating_sources": [
         "la diaria"
       ],
@@ -201,14 +336,14 @@
       }
     },
     {
-      "id": "6f9f1ef69cef7260",
-      "title": "Security and Self in a Fractured World: Rethinking Peace Operations Amid Multipolarity - https://www.accord.org.za/",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOGdtWnY0OURYRmFkeEhWMUpTdkN2djJrZjlvcDZRUnB1eEswYnBUS2V0c2ZXWFRwNnNWUEpvNm1Db0FxZXN0RjAtdXJnTXJ4d0h3b252dVVqQjE0OWFMQlBCeldpQXR0MFVhZDdNN0dqZFF2M0Z6MmhpNGY5ZWxCbGxKeFI2YS1fYWxwVEFEMkJPQTV1aHJVUDJHM1RFT3NLYVBhY25lRlEyc2dHWVBfbjZB?oc=5",
-      "source": "https://www.accord.org.za/",
-      "published_at": "2026-12-18T12:13:00+00:00",
-      "score": 58.16,
+      "id": "fe0f202bd0f83cde",
+      "title": "Europa corrige al Comité Olímpico Internacional y aumenta las sanciones al deporte ruso - EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRzdkQTJpOGh4d0cxYWZYVXNLdElFUkJ0OXRTVGZRdXowUkFjenZUWlhwc0I2TGljNFAydEhKY2R3VG55dnRRVHhaS2tzYkp0emxhUmZqVG9sckhHa0I1bVZKUXNTcmdfYUlNUnhwakVqTDhIVkp2aElmMmZCQzItUWJkY0Mza2hOYTN2V3p0T1g2R29aLTk3bENUTUVpZ3FYdUFLeG1melZnOWUwd0kxMTJZajB2QzZPempENGZ4VWsxWnR6aEF6My14d9IB3wFBVV95cUxPM3d6S28yUWpMMENHSDJJZEVld2tQR25mZ2dVV0V2aDBheVRnSTNvRl9xSFhEempGd3I0UUF6Z1M1SlVfU05WdnJ6dzF4cUREa0Y0cV9rejg2LVA1QkE2TkphLXRWekh2SXVjZEUyZ3BCWVBhUW9TazdoVGVxR2h0MUNDMG5SWGE2X0xEM1llbjIyeGROQVIxR0JyZjRPVWdyN21MVVRxcFp6WC1XbXNlaURwOEMtZ2E2MENRRU5EVlJUUXZLY0hUM0htOVdnQ3paYjhGdWZSWTZyeWR1M2tv?oc=5",
+      "source": "EL PAÍS",
+      "published_at": "2026-12-18T13:42:51+00:00",
+      "score": 51.62,
       "corroborating_sources": [
-        "https://www.accord.org.za/"
+        "EL PAÍS"
       ],
       "signals": {
         "source_count": 1,
@@ -221,9 +356,54 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkx0Yjd0RWs1S1dYeHNMcExPeFFLQ1dPd0pjVExpX0xaeWpGa3pjdHNzSXBkYUlUcTFIeGVTdVJqUjZPSUVuMmRzNDFGTEw1dEpvVnBRUV9UOFpaV0dwMWEzN3VramNLRXphZGUzdHI1RExvbFFQZTdwR3YxM0NsVklNYlk0dzhRRnVsNTJjZ0tDaElWUzFOV05Kdw?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-18T09:02:26+00:00",
-      "score": 58.15,
+      "score": 51.07,
       "corroborating_sources": [
         "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "3d7893152a6c2ac2",
+      "title": "Trabalho dos deputados federais é desaprovado por 65%, diz PoderData - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdmpMVWNXa3cwRlhaaDJxWXE0bV90QTFKOXAzekN2MElHM3VLOV9fQ0ctS0lmbXJrUGF1Tm42Y3ZMRm5hc2ZXUFJNZnpwbGJkNFhWclRFWlJib1J0MUF3Y2Y0d0tnRU9xZlotWXFzbzg0UUo2UUxhQ0hJMHNRSzQtQmV5RjhXVkh6RXFKM3pMX05hZW1vdFpYdUl6MFczZzduUW1TRHZSVDA?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-18T09:02:26+00:00",
+      "score": 51.07,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "f7e74cfc454c419c",
+      "title": "ICE Style: EU-US to sign border controls agreement - Eunews",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVXI3enVhMXRZMDRzVl8zQjZfY3pJTjNhZ1lYMTNBdFVXMHgtQnBlNi1BTjVVeV81VDEzaDFpYmRZNl9BYkl5MWUxZDFMMXVwMHJKaEVCaUx2UVc4WkRqcFJzZVNQOHNsMWVTSEhDTWdpMmd5SUVMZ1hfQUZ3MW51UU1pektQT3R6UmZJX2pubFhCNzg?oc=5",
+      "source": "Eunews",
+      "published_at": "2026-12-18T12:44:58+00:00",
+      "score": 50.85,
+      "corroborating_sources": [
+        "Eunews"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "6f9f1ef69cef7260",
+      "title": "Security and Self in a Fractured World: Rethinking Peace Operations Amid Multipolarity - https://www.accord.org.za/",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOGdtWnY0OURYRmFkeEhWMUpTdkN2djJrZjlvcDZRUnB1eEswYnBUS2V0c2ZXWFRwNnNWUEpvNm1Db0FxZXN0RjAtdXJnTXJ4d0h3b252dVVqQjE0OWFMQlBCeldpQXR0MFVhZDdNN0dqZFF2M0Z6MmhpNGY5ZWxCbGxKeFI2YS1fYWxwVEFEMkJPQTV1aHJVUDJHM1RFT3NLYVBhY25lRlEyc2dHWVBfbjZB?oc=5",
+      "source": "https://www.accord.org.za/",
+      "published_at": "2026-12-18T12:13:00+00:00",
+      "score": 50.43,
+      "corroborating_sources": [
+        "https://www.accord.org.za/"
       ],
       "signals": {
         "source_count": 1,
@@ -236,7 +416,7 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tOGt5bjZ3cFFMazhhSlRtSFlIZFUwSDQtWERPRWhDTTA0bDlaY2NrZm1ZaW5LYWk3cjJqTy03OFBMZ1BoMl9nM2FEbGxWc3FSX0FOeENRR2M5YXpCdnZr?oc=5",
       "source": "E-International Relations",
       "published_at": "2026-12-18T11:49:31+00:00",
-      "score": 57.77,
+      "score": 50.13,
       "corroborating_sources": [
         "E-International Relations"
       ],
@@ -251,7 +431,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNakVnZkVhb2tUaVIzQTczY1JxQUNwTkFiVFRpdXVIdFAwMmxaTGZ6RjFsUHRVZlFhQ0xIdVN4QUhhY2ljaU1hWXF2dkxIMmkwamxlcy1rRktGVFh6ZXFRekdTWlk0enRvbXQyRjd2UldfMFFQN0txb1YwS2w5WVF6S0w5UC0zdm1aMHQ5a1VXQUVxMFNqUHRQYk5mTUc2bW43TGlvQlF5X0k?oc=5",
       "source": "Política Exterior",
       "published_at": "2026-12-17T23:01:33+00:00",
-      "score": 55.21,
+      "score": 49.86,
       "corroborating_sources": [
         "Política Exterior"
       ],
@@ -266,189 +446,9 @@
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ1FnTnBxZjdtN2laZnRhWXRxS2NBSXk0SXFTUF9RcTlQcmtENnlQbE52cnFJaTVhbW8yNnZOVTRpNWFSdWI1S3BUdTA3VHJJUVZ6Z3haZjZrLXd1VXE4eU5uMVk3bllVN21penRyQ2E1cDNmazJ6VnZndUFMbW85UFF5U3JZNUVMYlY5clNsa29YZzl2dU1mSGgwZnM0Y0FMbVkwVkUwXy0tbDRQZ1hHMHVvQUVIc2lfZkxkRS1hWFFINFBEUjJsQ2RwZm01Vks3LW03NllzYUVKcjU4VmFV?oc=5",
       "source": "Now Canal",
       "published_at": "2026-12-17T22:56:00+00:00",
-      "score": 55.15,
+      "score": 49.81,
       "corroborating_sources": [
         "Now Canal"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "b61f8f0bfefc9fdb",
-      "title": "Empresário citado em caso Lulinha é alvo de operação por suspeita de fraudes no Governo do DF - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdWVGM3Rkb240anB1TW1TOUdtRXE3eGd4QXZCVjk2TFROXy1Jckk4ZGpiaGctMmctRjlEZ0wwRDJEX2ZoZEdoemFSSmNNMGlNZU1Ta1VSY1FVb3J1bUdFWEFkQnNxQnc2MGJ4WjJLRnBfLXZKeXpiR0hYRjhsZV9ZQ3BUZHNnNDQ1THh6Z0k2Z2RHM0JlY1lBcVB2Z01UcHNKeUxlQy1mLXN6Z05QaV9STE12V2ZsQmNhRGhqWS1vLVE5NGhubmN5QVJYVVpFcnBqdDBnM2k5NTQzWms?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-17T14:56:00+00:00",
-      "score": 53.23,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "685744f91ee0f1f1",
-      "title": "Philippines’ Sara Duterte Removed From Office in Impeachment Vote - World Politics Review",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNktuVEdDS01sUjk1b2xhWkFKR0pER3lJRHpETUd6UjJnSHFWZ0JFZENTc1JsVXU1b2lhSnNBdW1DTGg0UGNsdURIODc0Y1RCNHRTVTBoM1RraVRqSjRXYVhNVEwxcEw5dnRzUmFURW84UXo5R0hVSnY3cmtUa0NOazhmYWR5ZDJpQTJOQ2s1S1hBQQ?oc=5",
-      "source": "World Politics Review",
-      "published_at": "2026-12-17T19:54:54+00:00",
-      "score": 53.17,
-      "corroborating_sources": [
-        "World Politics Review"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "0af35fb3252ca674",
-      "title": "California adopts ban on quartz countertop production - The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0hBeEhIRjJRTnJnV2hxS2FsV1hpWkI5WUE2SmVEd1FoMHhobzJKTlpzWG45ZjZITGdhMFZXQnU4QTJqb1E3N2ZJanFObkgwaUxpT2xVTWZleE85QXQzeWp0d0RTWVFzQi1KdG5Qem9ZaUMtUlRKaVFGRkczNG1EMm1xcFdWa0x0RG0wdXU5T2lJeE9CZjFHb3FrWUVhanBlRFBnRGFjMkp3UVRSRWFCd0FB?oc=5",
-      "source": "The Seattle Times",
-      "published_at": "2026-12-18T04:02:36+00:00",
-      "score": 50.91,
-      "corroborating_sources": [
-        "The Seattle Times"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "61484a6a5da4f26e",
-      "title": "Hemano Tercius defende manutenção de políticas de data centers, cabos submarinos e inclusão - UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZHVtd2wtQmp5VXRnNnQySWpvRlBrOHF1eDlZYklRQWl1RDBZUGhXVVJNVzlGZFM3WThLQ2FFdmpJMW5LbWFBd01rRU00aGpLVmdiUFBzV01XS25wcTI1d0YtM0hVNnNlN0IxZE9DaDdiMlI1MXIxR3NpTEozS2NoSWhwRmZVal83VDU0MS1wN29LVFpFdk1uVzJjd2lPR083b1FIY0F4Wm9uc0hnbFM4SFp2U3VYT2tBMFNFWkl0YUdiVDRDWXMxelFydlBKSjJTbTJRaHlibjE5RC1xLWJZOENPTFhHdm8tVGtZeDNGSHQ?oc=5",
-      "source": "UOL Economia",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "score": 50.89,
-      "corroborating_sources": [
-        "UOL Economia"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "234d914e066b6438",
-      "title": "National park passes will no longer feature Trump’s face - The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSExIUVBsbXZLaVFsWFRrTVJucldnbVNYQVZTYW9ZMzZSVWI1QURPYWc3R0VFNzB2cVVtSzVpOUp1NnpEZGZBeFY1R3FlT0tYVGJzZ0oySFl1enpxT1BOMTNwck5La21vUDBpOHpfMUJaNjZNX2dMZG1aZXZMRWRKdk9sdFZyaVgxSkZrNjQwQU15TG9kSEVubVlIRy1sVTFGRTZSR3luZkRyOVo0YzVpYWJoUUo?oc=5",
-      "source": "The Seattle Times",
-      "published_at": "2026-12-18T03:15:23+00:00",
-      "score": 50.3,
-      "corroborating_sources": [
-        "The Seattle Times"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "0c43a4d6eeb81be4",
-      "title": "Los seis retos en política exterior tras el relevo en la Moncloa, según el último informe de Elcano - La Vanguardia",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRFYyT0ZGdURPTDdqSTVJSFR5ZC1ubkd2NS1pakRzYUJLWVV4SUtZQktVSGV5d1UzY3RSSEtNOVViclZPbUhXdFRMS0Fpb1NIUGpadFBOOUFiLUVpQlVkRmc5RlhDRHNMa1hBWk9NQXh4RHdrSnk1T2ZsU18zN2tjNmtFZ0d3dW5NNUZXZjBZSHNOYzhTVXVVMWtnUVA2UF9hWjcyMUl6NDlzc0dWSVF3Rmo4WDZpR2xlLTU3T0EzUHhzUzBF0gHKAUFVX3lxTE9QbW9OdHU0ay1kQTlNRUVJNDA3cDFVRk9lYWxLUkthYUx1Z1gxVURqM0ZxZUVoNFc5a01KYzc3T00wRWc0Mm9SZDdXRVBXbmVIcGY4ZDg5Ymktb0lGSGRncnd5OEVYS1h1UWhHZ3J4Vklsa2trNy1pUndQeGlpdWtyVW1ocTRXbkg3Y1pIYlhRaGVFMy1rYTVmUG5FWFpDY1k2V2RscV9tQV9HYXRhS0xRaHYtSHJZWHRjbkJJc0JSaU5ia2swZV9tQWc?oc=5",
-      "source": "La Vanguardia",
-      "published_at": "2026-12-17T14:25:23+00:00",
-      "score": 49.96,
-      "corroborating_sources": [
-        "La Vanguardia"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "1754b1bce9378d93",
-      "title": "Cuba no es el problema - Cubadebate",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94TDZJSTZZUnZkUjVkSkFuVTNXaUF0alJrWWZTaEdNWFYxSXF2aGo1SFNmdFFMTGNpblVRTmkzX3pNYXB6RkJkU1VpdzJ6cUV0TXgtNUNYX3hzM1gzUDFRMU1FYXMyTmFzekpCYThSc2ZtbC1hbXfSAXtBVV95cUxPblRCQ19rLWp3eGVBZzBXX1hPVjBBX0V1cm5WR2c4YjVxSFZVNzAtQmdELWRzZEZlRFRWeWZjWHZCLU5xT3lNQXVEM1NuRUtxekRxUENZX3lZY3N0eDZDQ2FrclV2a01PQVB6TjRrdnltUi1OYW5SaV9BXzQ?oc=5",
-      "source": "Cubadebate",
-      "published_at": "2026-12-18T02:45:39+00:00",
-      "score": 49.92,
-      "corroborating_sources": [
-        "Cubadebate"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "0f1ef5b339d78cbb",
-      "title": "Sara Duterte convicted: Impeachment court votes to oust Philippines vice-president - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMHhhWkVueHRmR0NLSUV1TUZlQk5LSFhzb1FWRXRSZTNhcHlaaUFlMUtQLW0wTEkxblVsa2lKeWxYT21zdFFZbHc4OWVsMUNhQnE2VERiYXdlV0U?oc=5",
-      "source": "BBC",
-      "published_at": "2026-12-17T11:20:14+00:00",
-      "score": 48.36,
-      "corroborating_sources": [
-        "BBC"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "85e89d5f7febe83f",
-      "title": "Vídeo de Lula aplaudido por representantes internacionais é de evento do G20 em 2024 - Agência Lupa",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUENTaUFOcGhWZE5SUTFfYjRqZC13SjBBYUdNZHUxYmZGMXdlRy1ieVpLWThlUjc4UXVmRE0xNkdWU1kxU19lNHE5WjA3UXlkMDhrNXNRSHkyWm9HR0poVWVOMHlYRzhWYkxkSnhta3Z3ZlhScmE3aEotUlU0RUdvSjNUOG9wQU5feWZ1MEtsTDRjNTAxNFNBb2RpM2p1dTJWZEJYeVpMOGVDWU9nM0NCcHh2bUR2blBSdUNMaGdoYXJyeTgzbWJReGxrZ0dYcnJF?oc=5",
-      "source": "Agência Lupa",
-      "published_at": "2026-12-17T21:28:02+00:00",
-      "score": 46.17,
-      "corroborating_sources": [
-        "Agência Lupa"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "b12639138305cb90",
-      "title": "Dino libera julgamento sobre Moraes no caso Master, mas Fachin aciona a PGR - Brasil Paralelo",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV2tUQjFKR1F1X1NrNkY4MTVYd09uNzRMaTd3d1l3UUN5bGEwUGIybjhhUGtMMWFTRkZpQ0VoOGhkSjVZd1JBMDhha09NVWt4S1Vfb2t0YnVzbmhjVk1kbF8tMERFZ3U5RnZfM2JMaHp4OVdNUHRmdjRfQWp4c09ZVVhwdGpHT0dFYTFFOUFrZmp5eUNaSERwa0VWRThDS0sxUGIxZU1UU3lGSHNpcnlSWlI5Yjg4NUFw?oc=5",
-      "source": "Brasil Paralelo",
-      "published_at": "2026-12-17T16:07:35+00:00",
-      "score": 45.9,
-      "corroborating_sources": [
-        "Brasil Paralelo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "9b6a59a96d4b2142",
-      "title": "Una experta en política internacional asegura que \"en cierto sentido\" Europa está en guerra con Rusia: \"Nuestro mayor poder es la disuasión\" - Cadena SER",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNOUl6OGZsM041b0RkRzlreTJFbFVEODBvdm43LXlyMEFvczJIRkhmUnZNV0lDZTJFYzdBcDdjdHRyd25ONjM0V3daRXh2elJFYXd5QV9iQmZGTm9LMjFMeUV4WWxZZjI1V3JZeVdXenVuVHJGOTJ2WUtOZ1FBWFFmWFdOMHlPOVRiWDUxbnB3dXVXOEJIYXVTOWEwTFVTbS1XUFNhbjhhb1ZKNzRlUTNIVWt1TlV1eG9UbzNkSlo3NVVRN21CYnQycnJjb0h4bkZvT1hDVVFpSVVWanE1V2kzVVo2djdWMjVwbE5ORmY4Si1vMDcxTHotS2JDa2NLZk9jMlJSeHdqVTQtZDc2dnNfZm01ZmhIU1B50gGsAkFVX3lxTE44SWItaXdDbzhVbkVacUpWa3UzR2ZsTDIzMExBMWRyVHNIZUFlUUdXYWlzTUhub3FNc0N3Nm15T0NKeVQ5QWxPWUw0d0U1MGxROU5iYzQ4NUJGdnM2c2NDMUpkeUlkTWVxaDFnTkhfOU5YNi1nUEhvQ1BHYUNPSDc0WVMxWGdnUndZLWkteTZaMnJNNFRCTVhtTlJpV2FKcVBzb2dyalZLOTBabEZoTmxqTlVTdS0tOWZxWHlwUWY3TmFpU0JRX2lpTk12YzVvSkxKeHYyQ2xzUE5RSmxkaXNFbTVQdGZwYUNMTHhOWTFPSkUwMXRiSi05ZEpRRTNjTVZPaGgzOFVYZXRFVnBsMUhLN3JYa0hFdDFyeUVMU3VoYmRtY290UWpSeDUxcg?oc=5",
-      "source": "Cadena SER",
-      "published_at": "2026-12-15T20:28:55+00:00",
-      "score": 44.55,
-      "corroborating_sources": [
-        "Cadena SER"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "520256678f5767d2",
-      "title": "“A dignidade humana não pode ser uma variável política”: Tribunal Penal Internacional pede proteção da UE contra sanções dos EUA - Expresso",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQdjhIdmJuOU1JY1A2ZGYzdFprb24wLUo5ZE9PXy11N2VXUUVibW9tTGVwY29uTHVXZG5waEcybUFYRnFxZ24zTVdIXzlkN19odGpNWGkzTVdDT0IyRVJsVTQ2eUF3TktNVmFWWXQ4alBvTXN2aE9Xb041V2psTmZWZWFWaUNBUjE3OEtnRHQ0MW1KUFY1NHJjaE81dkQ1d1ZfQl9weTBCRFMtdmFYYnYyam9GckZSTWdfMkM3dUozSWlWMUMyUk1KYVlJT3VUbXR0Nmd5Y013VmhqMEQtSEJubUkyOUpXb2JnUzZ2bU1UTGhlZEg0Vkt3TVNZdjdxRWNHekdzN0dWUjktdUZOV2QyUXln?oc=5",
-      "source": "Expresso",
-      "published_at": "2026-12-15T18:17:16+00:00",
-      "score": 44.19,
-      "corroborating_sources": [
-        "Expresso"
       ],
       "signals": {
         "source_count": 1,
