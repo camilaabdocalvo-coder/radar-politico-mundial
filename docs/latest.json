@@ -1,17 +1,32 @@
 {
-  "generated_at": "2026-12-19T19:51:28.185488+00:00",
-  "next_update_expected_at": "2026-12-19T23:51:28.185488+00:00",
+  "generated_at": "2026-12-19T23:06:30.271050+00:00",
+  "next_update_expected_at": "2026-12-20T03:06:30.271050+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
+    {
+      "id": "50b7bc4e307a5b01",
+      "title": "Wang Huning, presidente del Comité Nacional de la Conferencia Consultiva Política del Pueblo Chino, visita Vietnam. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWnFpcHlhM1hDdWdlZXNaN0JfdldLa2lCamg1M2NNM2pxUXdzZWdBZDhJQUVHbVZySDRHWUJfZW8zWDVxcXlkTEN1aFBBUUFWa29PbEhJbzVMR2Y0SUVCZmt4YlN0d3ByaWdRYzBWTFZlT2ZsSkNEUzkzZEdoVEJIczB0M1NtTDFqYlhXbTMzTTluY2pibFJEakZ3?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-19T21:04:14+00:00",
+      "score": 81.0,
+      "corroborating_sources": [
+        "Vietnam.vn"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
     {
       "id": "f52597ae5c224e32",
       "title": "Revela un nuevo informe que a violencia política mundial sube un 16 % en 2026 y que 1,400 millones de personas la sufren - vanguardia.com.mx",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQmYybUR0Z2JzX1VnSFlpLWV4b1RiTWpmX1pqXzhJZ3hzeXZ4RlNnLVlnanMya3ZKb1FUcDFZRUp1UHdEZ2dRa3c0Ui1ZSW5mZE9jaGo0dEIzTC1lY181WDlFMEI0LURfejg4U0NqWlljZl9GQzVyZXRFUzlWRVdIQkdtOHFreGZJYzRrOGExYmh6RjJ4NnkxeDRQVmZ0Um1SVW9Yc1BLMW9vQ3lldWN2cEFINEVPVk9veDBFZHBCMHMzMnJDMlFrbWFYeV9hUTVTRl9HNDF3SlVZUjhEQjNwUllxbGowSW52ZkZKTmRRQkc5dGtmR2Q0WmNVMHVpczZQOG5lZkpwaUM?oc=5",
       "source": "vanguardia.com.mx",
       "published_at": "2026-12-19T18:11:01+00:00",
-      "score": 73.43,
+      "score": 69.72,
       "corroborating_sources": [
         "vanguardia.com.mx"
       ],
@@ -26,7 +41,22 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVWlvU0d5akFkRjhvc3U0eldfUE0tNFJ1T0luZVdkYTRBaFhXcFhmeW9HRWtwcG1idFcxV19TS2FCdjlESWJON0ZqaGgzUXdvcU8wMmEyVUZFMk5Oa0tzLWFmNlBKdFJsdUVvYTBvOHpRb0lzcE54Y08xQ3NfMTdIYXp1WW1GQlpXUFJEU0RfQm9KZ1pBUC1XUzRLd050cGhOd0NiYVpsS3l4b1ZxZU9r?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-19T16:32:07+00:00",
-      "score": 66.51,
+      "score": 62.97,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "5f2233dbd5c761f7",
+      "title": "Saiba quais ministros já foram definidos por Lula para o 4º mandato - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXFkcFAybThTMFYzS3MwcFM2YVlwRnVza3c0NWthMlExZHdZTU8wekNQcUNCbHk1UzlacjdxVHg4VFRhNFoxeXJNMXc5LTZhVm5PV2dhRzAtaEo1OFdUMlRVU3dEVmpQLS1ITW1TMXdkVVpwS3VPU3NCUk9xclNMd3R0Q0h3cl9Wal9HNVZxWXg4ZTk1YThIX2Y0V3lVT00xMWNOajZ1SzRoU0EtQVZ4RzlqRQ?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-19T15:03:42+00:00",
+      "score": 61.46,
       "corroborating_sources": [
         "Poder360"
       ],
@@ -41,7 +71,7 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYzNmRm81RnZRNEg5ZERUME1YTWFaakNWVUxwSURpWkU3cHBSUTJwWU1ReEVQTW1lSFhlVWRTcmN2eG16aldPWDBkc0Ryd0EtWlJ2REZweHl4bUkxX2JKT1dSWlRnckNuekRSNEhYd2s2N0lwYndEalRzZkx5LU9PNGFUQdIBgwFBVV95cUxNRFFrNVVuV19KUF82VHQ4bGJ4Sm5ObzB2LUdZUWlGQkVkdE1taUZtSjIwOXUyQVlhenV3UGRpa1A4Rk9HU3ZXTGoxN3pJTGJ2S01xeTJXSUpqS09ubHY5Ni1laTBBeXJ2MnJ3VTF0LVZQcTg2cUdKVlRDREVuS1hpZzJHQQ?oc=5",
       "source": "El Mundo",
       "published_at": "2026-12-18T22:24:01+00:00",
-      "score": 63.27,
+      "score": 61.13,
       "corroborating_sources": [
         "El Mundo"
       ],
@@ -56,7 +86,7 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPalpMSU5jQUFrUlIyMjZ5V25MZTQxRDZocTNJVVJXVEhvT2VpWXcxVHloVXI5SUZmSGtWOXUyX1JiWVc4R2l0YmcycDIyU1JlWm0tTW1xUWJrV1UtT25Qek5xNmg2T1F4MlVPWlZ4UWxBUnNoQXMxR2xGdzZ1UVpzaGpRM2hmQ0JxSVpkYVpoYTdzazhBSmgxVWZLeXVpcWFCaXlEdDloa01UMDdJem5CeWpiOVV3VUZxWDdFd0U3QTVUWEZCVEJzZWp1YUM?oc=5",
       "source": "Blog do Gustavo Negreiros",
       "published_at": "2026-12-19T12:04:44+00:00",
-      "score": 61.73,
+      "score": 58.6,
       "corroborating_sources": [
         "Blog do Gustavo Negreiros"
       ],
@@ -71,9 +101,24 @@
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWjNSYUNfNnRLVWY4aHcyQURqUVZTdW9lWUI4YTg3aHZ1TXZFbEU3Yk9WSDJXWkZTWHVhamhlNURZcTJFZFVSMzVwSlZzZjdFQzhMNWVLY0V2WTBSSTI4UWdMTk9HOGZ1NXBrdWkySWxfVTFmZ290U2dwdUFaZjYtUTN1TlNobG80WmlXWmNSYnNFNVRGMDFuN1JvNlh0aXNjZmlqZExySE5xbVluUkEyb1gxR3RseUNvd013a3pUczBmN21QR0FNdG5RNzNzNnVESWZkSjBPYWJLZXpmVTU5ZlZuYThaWUE5bTlrTVRnV1hmUkR6Z0NFOUxiSdIBgAJBVV95cUxPeVV1ZjZHOWMzYlRnUkJfekxlVjBFbW1CRW1IRkt4QW5ZQWZYU2lOMVRTNFVFM2MwRnhXR2UxdkRNN2FCVU1PT1dtVkZCMktJeEVXVmU5ZXlUOUFfSGtLUlhWdlRZdmxvODNSTzBFRk5Jd2YwX1piMVFrdUZsTVAxQk94d3VZeDEydnFCUm1JYnZ5TGVTUU1oSG9seC1nOXI2aDJ6bWk0bzJQbXVYWFNIa19ZS0dSVkNkS1pubVlSTldKeXp0a3ZCOE1kaC1UX3U1UmppeDFhODI0eU1YNnJiUDB5eG1Rb2tPMHVMVGdpRHNObGltYkJKdDQ0WG94b2pG?oc=5",
       "source": "Redacción Médica",
       "published_at": "2026-12-19T04:07:00+00:00",
-      "score": 59.54,
+      "score": 57.03,
       "corroborating_sources": [
         "Redacción Médica"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "5627384c2283b9e4",
+      "title": "Opinion | Trump’s Way of Doing Things Is Over - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRndzLVZwUUVNcG9saWlCTXRod0NSS0RRM25OZEp2eG1rU1BYUS1nSFJfYjJDVDlZVE4ycHhjS1N4YXlOUUFyVl9QZm1xLTYzMllqbVpmMVV2TlJmOW5FbnBJNDRyTi1YMFJPSDFrZGN3bENFczJTUzZpX01rbVJzTFY4VmI5WG8?oc=5",
+      "source": "The New York Times",
+      "published_at": "2026-12-19T12:00:28+00:00",
+      "score": 55.54,
+      "corroborating_sources": [
+        "The New York Times"
       ],
       "signals": {
         "source_count": 1,
@@ -86,39 +131,9 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EU0tSNFBYeUxTSm5HQUtOS0IzVzVFNXVaZWx2bTFRME5vSThUelZFMEY1a0lNMHRWR0ZOZ3FTd3RoVlNMd1BUdWJ0RlJrckhGakU0ZFM1RHMwQ1E?oc=5",
       "source": "BBC",
       "published_at": "2026-12-19T11:30:36+00:00",
-      "score": 58.16,
+      "score": 55.08,
       "corroborating_sources": [
         "BBC"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "c6049d9ad87e7f84",
-      "title": "World Politics & History (@worldpoliticshistory) - Substack",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TX01sSThMUktDZktrS3ZuSlBiOTdIU1VkQ1hnWlpZMnFHWXJJRTkxZ2h6YUdHSWtQaE1fZnJ2MVBBS2hxc1hwa0wxNEhEekN3S0tia1hmSTZFSm1zSFl6OHgtQ1BEXzgxandr?oc=5",
-      "source": "Substack",
-      "published_at": "2026-12-19T01:03:30+00:00",
-      "score": 57.17,
-      "corroborating_sources": [
-        "Substack"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "c4a41dd2bc612c45",
-      "title": "Lula cambia de canciller y apuesta por una política exterior más principista frente a EE. UU. - elconurbano.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTkxmWHJGMDY1Q1UwSVJIcXdJYzIyYnZ2ZXptZ1RmZGNhenNMZFp5bHNxUjg5RU0yNnRXazRheXVPSEZxMEREWWs5N3VkcEQySTMyZmFEeEFCRm5YRl9qZk1BemNvR3ZnZFZVeXI1aDlCZWJsNGpfZlR6bWpicjRuWXdqZ3Jpa0pOS2hsY0UyRjZPclFhV09mUHVoRXZTX1dEV1Q2WHV5MkRnMDJwbk45enEzajZJRkkwVHR0MUdtS2J2N05nLWhWXzBTU0lTOURld0pkWDNyeFZmbFNRQlcwS2VwX3EtSjFSNWc4bXhTV0c?oc=5",
-      "source": "elconurbano.com.ar",
-      "published_at": "2026-12-18T23:32:24+00:00",
-      "score": 56.07,
-      "corroborating_sources": [
-        "elconurbano.com.ar"
       ],
       "signals": {
         "source_count": 1,
@@ -131,7 +146,7 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFEyZnp4Z3lyWWl3NEo1Tm1oVXBUWTBjY0JUUHJQWjFrX3IwWEJrTHMxTWlSVm9NZnc1eXhOa1Frem82R2pqb282MmFnZUpwMEw3MUVGM2hlUjd1eW91Z2pibzRvT3ZuSU14Rl9NNXNnWlNhbHQ5cnQ4aGZmZUc1LURnSWJobEJNc2J3STNiV2Foak9MelZTUGNMOHVQYWc2SWJCYzh0WnN5ekFHTWx1alNvQS0?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-18T00:54:07+00:00",
-      "score": 55.12,
+      "score": 53.94,
       "corroborating_sources": [
         "Poder360"
       ],
@@ -141,29 +156,14 @@
       }
     },
     {
-      "id": "a9a03b506ad8bd7f",
-      "title": "África y Cuba: relaciones históricas, políticas y humanas - Rebelión",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0w2clQ4Z1FXZ3NMRF9hYWhqdS1FWnZ4TnROLUFWV1RnU1pSbmRJVzh5R3Y2am9mSWs2d2I4MGtrZWgzOHllaGRTeENIRXVpQnlWX3QxWGJKT0xtYUJud2p2eFNiRlZoWVNxZll2ZTdRb3l3OTRQZENxVnRMbGRKY1l2TQ?oc=5",
-      "source": "Rebelión",
-      "published_at": "2026-12-19T06:42:57+00:00",
-      "score": 53.71,
+      "id": "c4a41dd2bc612c45",
+      "title": "Lula cambia de canciller y apuesta por una política exterior más principista frente a EE. UU. - elconurbano.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTkxmWHJGMDY1Q1UwSVJIcXdJYzIyYnZ2ZXptZ1RmZGNhenNMZFp5bHNxUjg5RU0yNnRXazRheXVPSEZxMEREWWs5N3VkcEQySTMyZmFEeEFCRm5YRl9qZk1BemNvR3ZnZFZVeXI1aDlCZWJsNGpfZlR6bWpicjRuWXdqZ3Jpa0pOS2hsY0UyRjZPclFhV09mUHVoRXZTX1dEV1Q2WHV5MkRnMDJwbk45enEzajZJRkkwVHR0MUdtS2J2N05nLWhWXzBTU0lTOURld0pkWDNyeFZmbFNRQlcwS2VwX3EtSjFSNWc4bXhTV0c?oc=5",
+      "source": "elconurbano.com.ar",
+      "published_at": "2026-12-18T23:32:24+00:00",
+      "score": 53.86,
       "corroborating_sources": [
-        "Rebelión"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "094b9d0ccb8a3c21",
-      "title": "Judge orders Trump administration to restore billions in grants to blue states - The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR2hvMDNURXh3c1pTb2ZUTVQ0dE5QT2ItSzNPV0xpd2w0NTlIQlRnQjRtS3B0OERmcWU4RVhqZlNUVndud0VLSU5OaFUtZFZPZ25QVVJsUUlFUzZSV29ray1fdFBScktFN251aGpwVGdSSFJHZ2NnSVRfeGp5NmFLMmZYWU5QYjZFX2hweFlJblhlX2xZNm5HaXFxVnZkY0UybndfLXZjQTU4UE1aYVlwLTNwTU9rRTJCd0gxdnpOb1Y5VUZ1emdIbm9vTWFfRTY4LWNv?oc=5",
-      "source": "The Seattle Times",
-      "published_at": "2026-12-19T06:34:09+00:00",
-      "score": 53.59,
-      "corroborating_sources": [
-        "The Seattle Times"
+        "elconurbano.com.ar"
       ],
       "signals": {
         "source_count": 1,
@@ -176,7 +176,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbzZSVEdmWjlkOU41RVJSVHYtZE9mOERCMzZOd0syX3I3ZERtbjJHbmRDbzV0ZF9IUnRyZDZYazdnR0J4VFhfWWdRd3FZdm5RbmJ4TlY3SkhtRDZKdEhSUVQ1VGVJRFB0WVB0T0JFaklUNmdKMWZONkltd1c3eS1fZXgwUHlrZlFNZURz?oc=5",
       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
       "published_at": "2026-12-18T19:13:57+00:00",
-      "score": 53.18,
+      "score": 51.22,
       "corroborating_sources": [
         "ABC News & Headlines – Australian Broadcasting Corporation"
       ],
@@ -186,14 +186,14 @@
       }
     },
     {
-      "id": "da17d742af3e0f18",
-      "title": "Oriente Medio y la autocrítica estadounidense - Política Exterior",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXk0R1hnVlNCVFZwZjMyam5hOEtseFNkNnA3cjhVLXFUV3ZUcUdoR3kwblhwb3FJWHk3elBFbzVPZ3E4WGxIQy1UR05zRFhoYWlLOG1NbE9Ud0RrUm5GY1FiQ2QwU0ZQNVBLT2lXTDJJaVlkeFQzWVRXbXNkSGlyVmN1aFhVcktFZGp3LU5ZNFpmUQ?oc=5",
-      "source": "Política Exterior",
-      "published_at": "2026-12-18T18:34:06+00:00",
-      "score": 52.77,
+      "id": "a9a03b506ad8bd7f",
+      "title": "África y Cuba: relaciones históricas, políticas y humanas - Rebelión",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0w2clQ4Z1FXZ3NMRF9hYWhqdS1FWnZ4TnROLUFWV1RnU1pSbmRJVzh5R3Y2am9mSWs2d2I4MGtrZWgzOHllaGRTeENIRXVpQnlWX3QxWGJKT0xtYUJud2p2eFNiRlZoWVNxZll2ZTdRb3l3OTRQZENxVnRMbGRKY1l2TQ?oc=5",
+      "source": "Rebelión",
+      "published_at": "2026-12-19T06:42:57+00:00",
+      "score": 51.02,
       "corroborating_sources": [
-        "Política Exterior"
+        "Rebelión"
       ],
       "signals": {
         "source_count": 1,
@@ -201,29 +201,14 @@
       }
     },
     {
-      "id": "f73716b692754956",
-      "title": "Senado é desaprovado por 64% e aprovado por 19%, diz PoderData - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMTBCdDk0NGlCSDh6RVhIYVFEMGh5MEpmZ2UyeVE2R0JTZXo5eVhpZE5SbUhRN2JNazFfcnRwanFLcGY5OWpPQWNZRHhJWl9wWVpkaC1zRDNZZk43cURnVkNPelc0QWZzOTNBcVNtNlpnY054RDNVTlRvVjJlNVRKYWM5WUZGVXoyV1NWOEJyR0NTRG1sZmVnNEpkTFlMZ1k?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-12-18T09:02:26+00:00",
-      "score": 50.58,
+      "id": "6a283921afbf1fc2",
+      "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR2hvMDNURXh3c1pTb2ZUTVQ0dE5QT2ItSzNPV0xpd2w0NTlIQlRnQjRtS3B0OERmcWU4RVhqZlNUVndud0VLSU5OaFUtZFZPZ25QVVJsUUlFUzZSV29ray1fdFBScktFN251aGpwVGdSSFJHZ2NnSVRfeGp5NmFLMmZYWU5QYjZFX2hweFlJblhlX2xZNm5HaXFxVnZkY0UybndfLXZjQTU4UE1aYVlwLTNwTU9rRTJCd0gxdnpOb1Y5VUZ1emdIbm9vTWFfRTY4LWNv?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-19T06:34:09+00:00",
+      "score": 50.9,
       "corroborating_sources": [
-        "Poder360"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "abd019f3f7a1a963",
-      "title": "Francia y Alemania, ¿hacia una estrategia común frente a China? - Política Exterior",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOW4zNEJpRHhOVER1eFJWaUhIZHZCY2RDbzh3bGtpU3Q5dG1lWnZ6NHRtdXNkdFlnT2VpclVSYnZCU0MtcjNYcjNnVHFkUEljMWJwNi1KRG1Ea3o1cTZCWVhyTkloQmJGR0xSNXpNU05ONENTY1IwRVpmNXozNVk5MUEwYS1NWTMzaVVVMHVFdDdZRHYwMzhIN29R?oc=5",
-      "source": "Política Exterior",
-      "published_at": "2026-12-18T13:43:38+00:00",
-      "score": 49.96,
-      "corroborating_sources": [
-        "Política Exterior"
+        "The Seattle Times"
       ],
       "signals": {
         "source_count": 1,
@@ -236,7 +221,7 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWx6LWJLeXJrMExwQ3RhTFVnSVBic1cyT0paYTE5eWxYZ3h0R29iLTN2TjlOZ3R0VWNiTU5PZFNnMlZ0MGpRclptdFNnSDN6YWlGMkhZU3FiaEJBTzV1R04yT2FhT0ZKNWRuRkhqMUNmcEY1WlNxVGllclhtZi1qdHFNbVppZ0VvVnN3QklDS3VDRTAz?oc=5",
       "source": "Georgia State University News",
       "published_at": "2026-12-18T12:13:45+00:00",
-      "score": 49.17,
+      "score": 47.55,
       "corroborating_sources": [
         "Georgia State University News"
       ],
@@ -251,7 +236,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSndPdXdvanpRTGgwOGpsMEZsdk50WXlNc0hvdGFHZm82NTI3NUxxN2hSRzA0OG5BY3pSZGdobHI0aDl6R0c4Y0toZ3M3c2RMb3pXTkRkc3YwVGI1YTlNUEpSc2JtTGIzX05uTVhZV1FLZmtFT3FpbzlVX0VHRjhoMnNOSFp1V3BMVjdieEtuV29SWks3Ui13WkYyTGxnMzNYaFJXV3dOdzVmRm9ReDRGeHMzTG8tVWJFOGk2WU1aLW8?oc=5",
       "source": "Fundação Getulio Vargas",
       "published_at": "2026-12-18T12:00:00+00:00",
-      "score": 49.05,
+      "score": 47.45,
       "corroborating_sources": [
         "Fundação Getulio Vargas"
       ],
@@ -266,7 +251,7 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONUlPRWZRRHVZaVppQV9DdVNQOWc4b0d2TDAtUEVjbTV4a29qSW1SNjdQaDg2LXRuRGNOMEkyOUgzTlFaRGRBUHVpaHJ2YjRsWHVpRzBob2xlZk9BWWpjNDlYM0RaZFAtTks5Z04zb1BTTXA1V2lMVG5uNE9jTDhUTTRBZnhNVlkzQTJCbGhoeDFhMmdQVm9ZUllVcVhTdnBEWDhaSDdRd01sTWF1Rl90X0NBMTBXNGZIZTh6NU9B?oc=5",
       "source": "Fundação Getulio Vargas",
       "published_at": "2026-12-18T12:00:00+00:00",
-      "score": 49.05,
+      "score": 47.45,
       "corroborating_sources": [
         "Fundação Getulio Vargas"
       ],
@@ -281,24 +266,9 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMHhhWkVueHRmR0NLSUV1TUZlQk5LSFhzb1FWRXRSZTNhcHlaaUFlMUtQLW0wTEkxblVsa2lKeWxYT21zdFFZbHc4OWVsMUNhQnE2VERiYXdlV0U?oc=5",
       "source": "BBC",
       "published_at": "2026-12-17T11:20:14+00:00",
-      "score": 47.84,
+      "score": 47.03,
       "corroborating_sources": [
         "BBC"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "f21b954de653158e",
-      "title": "Congresso derruba veto e libera emendas a pequenos municípios inadimplentes - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSjBLRml3WWZtYjJLN0NCVWNNbVBQX1ZFQkJyR3NuNllRV0J4dWFaenNTendOcTZjQ0JnTmJKS05vVWx1cVlodGltejd3Z3RjdkVOcWJNeTh6bzFGZnFpbERkMEJ1RUZFNkJXeFlGcTBVc3l4R2hHbUdpZ1NVNmRmdDMxLXdsQUZPNllJSldrR1RBYmRpSC1kVTBrYzl3UFFRMUpuSDFVM2hsQ05sQXV2LW1haHAzWEtnUE51Z0NYR1BHMjQ?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-18T01:11:00+00:00",
-      "score": 47.23,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
       ],
       "signals": {
         "source_count": 1,
@@ -311,7 +281,7 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdEx1bzU1VlJEN2d2TzA2eE11Ni1rSXlZQlZDUUFXZ2ZFMHlwWUlmWjQ0UFpRaHhIZlB0TmY0d3NxRGFsbFFmM1huRm1fejRRWllxN29Ub3RIdmhVaVJvbWx0ZURxRHJ6Mkp6bTFYczcwUVJTRDdwUjhJTURYV2NTb18xcXhUWVo4RzM4OVJBRnlmcl80YjZVTEFSYXhtTzRGaUloSU5kVHRBUV9sSFNr0gG0AUFVX3lxTFBqejR5LVhCYzhadGxPcW9DRmdNUm81VE1ud0VveXQ1UFNxUlBwWDB4T19qWnphakx5aGY1NXpNR2tBTGg0RHpCZ01pX1I0WnA0bjBHTkJRX3FRTzh1ME9IaFJGMjhHZURBQllmaTdmc1o5eEVsNk9aSHJBWjRDVHdNNWZ5cURGRGg3UDZfV3NfTWxSaTVxZmpaYUFZUlpGWERBTUM1YTQ1NlhhNFFISWNGSkxTMw?oc=5",
       "source": "24 Канал",
       "published_at": "2026-12-18T05:00:00+00:00",
-      "score": 45.77,
+      "score": 44.45,
       "corroborating_sources": [
         "24 Канал"
       ],
@@ -326,7 +296,7 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdUN5Yk5PUTRVdFBMS3VXa01RMi1SY0JYbFkzbkFsazVhTURXbWluOUs3R3dfamM0YWk0NjJvamUxSnkyTnp1VHo2MnVGWW9lSlRmNFlwUUFHci1WOUJ4N2RhcjY2U25ROHNFUmdOMmdFaGdIcHNCUG5jTWZaOHAzUjdwZEVoNzUtOHBEYnNDVQ?oc=5",
       "source": "la diaria",
       "published_at": "2026-12-18T03:06:28+00:00",
-      "score": 44.98,
+      "score": 43.73,
       "corroborating_sources": [
         "la diaria"
       ],
@@ -341,7 +311,7 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdWVGM3Rkb240anB1TW1TOUdtRXE3eGd4QXZCVjk2TFROXy1Jckk4ZGpiaGctMmctRjlEZ0wwRDJEX2ZoZEdoemFSSmNNMGlNZU1Ta1VSY1FVb3J1bUdFWEFkQnNxQnc2MGJ4WjJLRnBfLXZKeXpiR0hYRjhsZV9ZQ3BUZHNnNDQ1THh6Z0k2Z2RHM0JlY1lBcVB2Z01UcHNKeUxlQy1mLXN6Z05QaV9STE12V2ZsQmNhRGhqWS1vLVE5NGhubmN5QVJYVVpFcnBqdDBnM2k5NTQzWms?oc=5",
       "source": "Folha de S.Paulo",
       "published_at": "2026-12-17T14:56:00+00:00",
-      "score": 43.82,
+      "score": 42.93,
       "corroborating_sources": [
         "Folha de S.Paulo"
       ],
@@ -356,84 +326,9 @@
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQ2NkODhtRGJhYjJLTzljdnRwZUF3bDIxNEhSY3AwbFo4SGdXRXZsLU5nOEs3U05Da3ZGWFFsbEdqenFvcGxoWFJtWnJqcGhzSE9aWmtrbzBraFVkU3dKWXp5WkFyd2hBY2t5SXJoTzlKa2dIU0hWZ1RDbk8zTlpJZDJFWkpocDdGbkIzTnlzTkVRaUdtbHZDU1g3bXFRRXRwR3ZXVmRrX2tZV0pIZmpxVGdVRVNIdHlDNlhnZklyV3hLaHQ0RnRQWU1BT3paWUpha0RHUW5lY0piajFWLTZEZTIxZ0dFM0ZDYUh1M0JqYVNCV19naWtVZ1gxNHJqWnNoLVVmRXlscW4zRkFzemfSAa8CQVVfeXFMT2U0LUM1clpOdHN5RW5xX0Z4OGNrdGpQRXh0ZW9UZUFOR2R2UFlCZ0diUGhVTm9qYWxweEt4T0djTENkcC1BcUV5ZUVKSlZ1R3FOUW1GRzZzTmJlM1BfcHBmVkdkUS1DbDlUNHJLcTRzRjR4VlhQOUZmcTBVdTdXRThGdjNzSWRGU1VNMkltSnlETWZsYXF4bjZyMHZXMVlRakNfRXBlazFzbmVEMVN5WFJCa0llVVFGOFRBRWV5bmRxdThCN1p0Vm1BeDltbE4tNDVEU2o2MTlZZ2V5LUFDY3lVb3lwTVlMS2RxOVZjWWZYTFg3a0dQenFyajhKWmtaMEE4WjBxWFc0SUFaZWNHOXdQZDZXNThZQlhmaE9QTmQ5ZWhucGQzMlAxWU5LdFlv?oc=5",
       "source": "La Tercera",
       "published_at": "2026-12-17T23:41:26+00:00",
-      "score": 43.67,
+      "score": 42.53,
       "corroborating_sources": [
         "La Tercera"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "205f98a034042926",
-      "title": "Irish Presidency makes swift progress on enlargement - Eunews",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRHI4b1ZrdzNkLVhfLUtkRU11YUxiZHpFS3VKTkduenVrdGRqSG9HanpJN3A5Yk9GS1N3Ny1obFdHd3haU3RYWVlrLXp5cmFxajJPZ290U1U1UnBzOVJuMjR1S1Z4Q0tKVGxrd0pZdUpubnI3SHNVUV9qOWlTdnBzYUtKQnlYRURKWTJQcHRfNE9kUDZQX3JLQTE3bw?oc=5",
-      "source": "Eunews",
-      "published_at": "2026-12-18T15:33:29+00:00",
-      "score": 42.98,
-      "corroborating_sources": [
-        "Eunews"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "3d7893152a6c2ac2",
-      "title": "Trabalho dos deputados federais é desaprovado por 65%, diz PoderData - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdmpMVWNXa3cwRlhaaDJxWXE0bV90QTFKOXAzekN2MElHM3VLOV9fQ0ctS0lmbXJrUGF1Tm42Y3ZMRm5hc2ZXUFJNZnpwbGJkNFhWclRFWlJib1J0MUF3Y2Y0d0tnRU9xZlotWXFzbzg0UUo2UUxhQ0hJMHNRSzQtQmV5RjhXVkh6RXFKM3pMX05hZW1vdFpYdUl6MFczZzduUW1TRHZSVDA?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-12-18T09:02:26+00:00",
-      "score": 42.58,
-      "corroborating_sources": [
-        "Poder360"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "685744f91ee0f1f1",
-      "title": "Philippines’ Sara Duterte Removed From Office in Impeachment Vote - World Politics Review",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNktuVEdDS01sUjk1b2xhWkFKR0pER3lJRHpETUd6UjJnSHFWZ0JFZENTc1JsVXU1b2lhSnNBdW1DTGg0UGNsdURIODc0Y1RCNHRTVTBoM1RraVRqSjRXYVhNVEwxcEw5dnRzUmFURW84UXo5R0hVSnY3cmtUa0NOazhmYWR5ZDJpQTJOQ2s1S1hBQQ?oc=5",
-      "source": "World Politics Review",
-      "published_at": "2026-12-17T19:54:54+00:00",
-      "score": 42.36,
-      "corroborating_sources": [
-        "World Politics Review"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "fe0f202bd0f83cde",
-      "title": "Europa corrige al Comité Olímpico Internacional y aumenta las sanciones al deporte ruso - EL PAÍS",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRzdkQTJpOGh4d0cxYWZYVXNLdElFUkJ0OXRTVGZRdXowUkFjenZUWlhwc0I2TGljNFAydEhKY2R3VG55dnRRVHhaS2tzYkp0emxhUmZqVG9sckhHa0I1bVZKUXNTcmdfYUlNUnhwakVqTDhIVkp2aElmMmZCQzItUWJkY0Mza2hOYTN2V3p0T1g2R29aLTk3bENUTUVpZ3FYdUFLeG1melZnOWUwd0kxMTJZajB2QzZPempENGZ4VWsxWnR6aEF6My14d9IB3wFBVV95cUxPM3d6S28yUWpMMENHSDJJZEVld2tQR25mZ2dVV0V2aDBheVRnSTNvRl9xSFhEempGd3I0UUF6Z1M1SlVfU05WdnJ6dzF4cUREa0Y0cV9rejg2LVA1QkE2TkphLXRWekh2SXVjZEUyZ3BCWVBhUW9TazdoVGVxR2h0MUNDMG5SWGE2X0xEM1llbjIyeGROQVIxR0JyZjRPVWdyN21MVVRxcFp6WC1XbXNlaURwOEMtZ2E2MENRRU5EVlJUUXZLY0hUM0htOVdnQ3paYjhGdWZSWTZyeWR1M2tv?oc=5",
-      "source": "EL PAÍS",
-      "published_at": "2026-12-18T13:42:51+00:00",
-      "score": 41.96,
-      "corroborating_sources": [
-        "EL PAÍS"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "9b6a59a96d4b2142",
-      "title": "Una experta en política internacional asegura que \"en cierto sentido\" Europa está en guerra con Rusia: \"Nuestro mayor poder es la disuasión\" - Cadena SER",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNOUl6OGZsM041b0RkRzlreTJFbFVEODBvdm43LXlyMEFvczJIRkhmUnZNV0lDZTJFYzdBcDdjdHRyd25ONjM0V3daRXh2elJFYXd5QV9iQmZGTm9LMjFMeUV4WWxZZjI1V3JZeVdXenVuVHJGOTJ2WUtOZ1FBWFFmWFdOMHlPOVRiWDUxbnB3dXVXOEJIYXVTOWEwTFVTbS1XUFNhbjhhb1ZKNzRlUTNIVWt1TlV1eG9UbzNkSlo3NVVRN21CYnQycnJjb0h4bkZvT1hDVVFpSVVWanE1V2kzVVo2djdWMjVwbE5ORmY4Si1vMDcxTHotS2JDa2NLZk9jMlJSeHdqVTQtZDc2dnNfZm01ZmhIU1B50gGsAkFVX3lxTE44SWItaXdDbzhVbkVacUpWa3UzR2ZsTDIzMExBMWRyVHNIZUFlUUdXYWlzTUhub3FNc0N3Nm15T0NKeVQ5QWxPWUw0d0U1MGxROU5iYzQ4NUJGdnM2c2NDMUpkeUlkTWVxaDFnTkhfOU5YNi1nUEhvQ1BHYUNPSDc0WVMxWGdnUndZLWkteTZaMnJNNFRCTVhtTlJpV2FKcVBzb2dyalZLOTBabEZoTmxqTlVTdS0tOWZxWHlwUWY3TmFpU0JRX2lpTk12YzVvSkxKeHYyQ2xzUE5RSmxkaXNFbTVQdGZwYUNMTHhOWTFPSkUwMXRiSi05ZEpRRTNjTVZPaGgzOFVYZXRFVnBsMUhLN3JYa0hFdDFyeUVMU3VoYmRtY290UWpSeDUxcg?oc=5",
-      "source": "Cadena SER",
-      "published_at": "2026-12-15T20:28:55+00:00",
-      "score": 41.66,
-      "corroborating_sources": [
-        "Cadena SER"
       ],
       "signals": {
         "source_count": 1,
@@ -449,6 +344,111 @@
       "score": 41.48,
       "corroborating_sources": [
         "CNN Brasil"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "59f86c0d1c2d6cf3",
+      "title": "Lula (PT) é reeleito presidente, projeta Datafolha 📲Leia mais na #Folha: folha.com/politica 📷 Marlene Bergamo/Folhapress - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wWWlNMWFfeFVWUkNkZmtIcXRTRFhhbnAybXVPS3lydEVHbWo3YTY3bE1wX0dZYV9qRTF1OHpPMnNMYldNelBBUzhHX2h1RHhFN2c?oc=5",
+      "source": "Instagram",
+      "published_at": "2026-10-25T07:00:00+00:00",
+      "score": 41.48,
+      "corroborating_sources": [
+        "Instagram"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "53af32fc7a480f7e",
+      "title": "Datafolha, 2º turno: veja intenção de voto por região, gênero, idade, identificação política, renda e religião na véspera da eleição - G1",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObzd5WEEzYWRxM01tTjFxa3pNb0ZfRVc3T01ucklUR2ZhUEFBYlJodzF0RXpEbDA0Y0FQZzFWdS1qTHV6Z09vQkJ2cWFwWjczdG10dU04STIyZEktM2Nwd2NWZms4ZVpxUm5mSHJBRG5zZkZXVHBnQkZlWkNOVnY3VTVNVjg2WXRnN3N6U05XUk54V2VsSWJWVWFlUUpSOExPNzFHRG9uYi1oZzZWRHZoTzIwOEdxQno0YUxvcmRzWV9vUGZ6N2JB0gHWAUFVX3lxTE9tSDA3MVZvT2UyS2RhaS1nWERFOFJ1aGxMcm41WUdYVUVMOGxXNk4wUFFxWUI1ZkRsMl9TNUtMOEJ6TUpWdzRfTHo2ZVRLMEZNMGVnelBITzdvSUp1SEotTlhWS1hKS0N2NU4yR1pPcXpSN1E4bnhnMHdhS3RUc0V2UjVoQXh4dTVjWDh3UDBySFljc3k3VHRkVUxLNFo3UVpuQUd6eEFBR2tqbDRLUGZ1dUM1d2EycmItN2UtSzZlMmxQdkRBbDlSRGIzZl96VnloWEwwUVE?oc=5",
+      "source": "G1",
+      "published_at": "2026-10-24T07:00:00+00:00",
+      "score": 41.48,
+      "corroborating_sources": [
+        "G1"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "a90a200b6075934b",
+      "title": "Os números da pesquisa Real Time Big Data para governo e Senado no Tocantins - Gazeta do Povo",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVWRCcnNRcm9ta1BDXzdKWHZueFV1Y3pSSnFiNnFhXzBxRldMeGxsNHRjeWpOdDRURUR6LUpLRkJSdUhjRm90U0dDQnpTOTVKUVAxbXdIakRzaEpyVXJ5RVVmM0RtZ01HV041My14LTFuZ3FZM0Ita2p6MzZMR0pVbEx5UEZDYzNyU1J0dkU1TzZwVmlhR0VXT1VIbkV3MVhoMnRCMlAzenFDU252ZUNNb2lmMWFaTjhhMGZDcE96dWEwODlDLVpkclV6cw?oc=5",
+      "source": "Gazeta do Povo",
+      "published_at": "2026-10-02T07:00:00+00:00",
+      "score": 41.48,
+      "corroborating_sources": [
+        "Gazeta do Povo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "a92ad20de29b3675",
+      "title": "📊 DATAFOLHA | Pesquisa Datafolha divulgada nesta quinta-feira (24) mostra o cenário na disputa pelo Senado por São Paulo, Distrito Federal, Minas Gerais, Pernambuco e Rio de Janeiro. 📲 Leia mais na #Folha: folha.com/politica 📝 Bruno Ribeiro, Mateus - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ETjFOU1IxVWhEaWRObEZDT0h3VGFEZVh3VEdZWDNybEczM3dkTkppUUp6dTB0T0I2SDZXT25fYzBkMU1Id0lhR192dXBHMlFOS0E?oc=5",
+      "source": "Instagram",
+      "published_at": "2026-09-24T07:00:00+00:00",
+      "score": 41.48,
+      "corroborating_sources": [
+        "Instagram"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "e7b4d58215a9b83c",
+      "title": "Violência política de gênero é \"agressão\" à democracia, diz Kassio - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2RBYzE5UnhLM2tqZG5kR080elAwX1V6UHNUOHhwNW5rcGxCNjI3NnlOOE1sYzJ4SFBRN28zc2dmazVnN1k2Z1F1VU9zcmNIamFic015NFJmSWxCOGRDbjd4LUc3WVN1NGFlektRMFZKTDJHeDhMWlBMVXdFNzNST3V0bnMzX2RYOXV6d0szcHZuM2RlMmdqVHRYWWJueENESnVHR041NDh6Zw?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-09-22T07:00:00+00:00",
+      "score": 41.48,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "8a45a3336f5542c6",
+      "title": "Família brasileira vence governo Trump em processo contra política de imigração - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbVBLSWtxNjZOTHNNZUxYTUdMM2VoUlZfQm9tOVhvX25JQmw2VXIwTmprVEY3a2F3TTdFb3NOYV9zZHVCLVVtQ3JFTFRHMzBJMVFIeXFQLXp5VWxKY2E0ME01eVBKaDRWN0pWYXBoZmM5ZlZhSHBma0NjbjYxQjRQTE1mSHpRVUVlRTFGNWFnV3VZOFZoR3J3NHRmbkpYcWRYd3liQzJPTU1aaWRvdEpycFg4ZndOdm1OcC1JWU9DNTBCNEtEN3Ntbw?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-08-27T07:00:00+00:00",
+      "score": 41.48,
+      "corroborating_sources": [
+        "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "ef918b93dd96baf5",
+      "title": "Quando acaba o governo Trump? Presidente não poderá se reeleger - Brasil Paralelo",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQMHRVMEczcHFZQTBTU0FaWU50LTdfU0tuMlJDUVIwZ3BFeHVjcjZqVS10YnZaU09XT2dQNTM3b3Fvb0tLOUJYdlJhWEQzb1NHTjM0dmJPSE9HVWtIRzBJWHQ3anFhcWEzYURMbkhuT1ppNUVUam0wRDdKNA?oc=5",
+      "source": "Brasil Paralelo",
+      "published_at": "2026-07-17T07:00:00+00:00",
+      "score": 41.48,
+      "corroborating_sources": [
+        "Brasil Paralelo"
       ],
       "signals": {
         "source_count": 1,
