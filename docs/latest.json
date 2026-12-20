@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T23:06:30.271050+00:00",
-  "next_update_expected_at": "2026-12-20T03:06:30.271050+00:00",
+  "generated_at": "2026-12-20T05:11:10.219750+00:00",
+  "next_update_expected_at": "2026-12-20T09:11:10.219750+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
@@ -11,7 +11,7 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWnFpcHlhM1hDdWdlZXNaN0JfdldLa2lCamg1M2NNM2pxUXdzZWdBZDhJQUVHbVZySDRHWUJfZW8zWDVxcXlkTEN1aFBBUUFWa29PbEhJbzVMR2Y0SUVCZmt4YlN0d3ByaWdRYzBWTFZlT2ZsSkNEUzkzZEdoVEJIczB0M1NtTDFqYlhXbTMzTTluY2pibFJEakZ3?oc=5",
       "source": "Vietnam.vn",
       "published_at": "2026-12-19T21:04:14+00:00",
-      "score": 81.0,
+      "score": 74.39,
       "corroborating_sources": [
         "Vietnam.vn"
       ],
@@ -26,9 +26,39 @@
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQmYybUR0Z2JzX1VnSFlpLWV4b1RiTWpmX1pqXzhJZ3hzeXZ4RlNnLVlnanMya3ZKb1FUcDFZRUp1UHdEZ2dRa3c0Ui1ZSW5mZE9jaGo0dEIzTC1lY181WDlFMEI0LURfejg4U0NqWlljZl9GQzVyZXRFUzlWRVdIQkdtOHFreGZJYzRrOGExYmh6RjJ4NnkxeDRQVmZ0Um1SVW9Yc1BLMW9vQ3lldWN2cEFINEVPVk9veDBFZHBCMHMzMnJDMlFrbWFYeV9hUTVTRl9HNDF3SlVZUjhEQjNwUllxbGowSW52ZkZKTmRRQkc5dGtmR2Q0WmNVMHVpczZQOG5lZkpwaUM?oc=5",
       "source": "vanguardia.com.mx",
       "published_at": "2026-12-19T18:11:01+00:00",
-      "score": 69.72,
+      "score": 63.63,
       "corroborating_sources": [
         "vanguardia.com.mx"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "790d172639a91200",
+      "title": "Balance de 2026 y perspectivas para 2027 - ultimasnoticias.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZE93dXZxVDlHcU1TR2RMMV9YT0x6LXpiamRBUzhUbFhub0Y4MC04NUtwVnJCMjVKdHRZWnVRRFZha0tGUlFJajdHelRpUVBWNEdIaVA1NTVpelJaWm9oUXB4U0lsUmw2V1JqM2l5QTExY1ZFNlpxMy1mMllHeVA0S3J4SF9CTUZHTlFz?oc=5",
+      "source": "ultimasnoticias.com.do",
+      "published_at": "2026-12-20T00:26:33+00:00",
+      "score": 61.92,
+      "corroborating_sources": [
+        "ultimasnoticias.com.do"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "f851e83e871f5fd6",
+      "title": "Lula cambia a su ministro de Exteriores y se perfila una política internacional más \"principista\" y enfrentada a Estados Unidos - El Mundo",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYzNmRm81RnZRNEg5ZERUME1YTWFaakNWVUxwSURpWkU3cHBSUTJwWU1ReEVQTW1lSFhlVWRTcmN2eG16aldPWDBkc0Ryd0EtWlJ2REZweHl4bUkxX2JKT1dSWlRnckNuekRSNEhYd2s2N0lwYndEalRzZkx5LU9PNGFUQdIBgwFBVV95cUxNRFFrNVVuV19KUF82VHQ4bGJ4Sm5ObzB2LUdZUWlGQkVkdE1taUZtSjIwOXUyQVlhenV3UGRpa1A4Rk9HU3ZXTGoxN3pJTGJ2S01xeTJXSUpqS09ubHY5Ni1laTBBeXJ2MnJ3VTF0LVZQcTg2cUdKVlRDREVuS1hpZzJHQQ?oc=5",
+      "source": "El Mundo",
+      "published_at": "2026-12-18T22:24:01+00:00",
+      "score": 57.61,
+      "corroborating_sources": [
+        "El Mundo"
       ],
       "signals": {
         "source_count": 1,
@@ -41,7 +71,7 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVWlvU0d5akFkRjhvc3U0eldfUE0tNFJ1T0luZVdkYTRBaFhXcFhmeW9HRWtwcG1idFcxV19TS2FCdjlESWJON0ZqaGgzUXdvcU8wMmEyVUZFMk5Oa0tzLWFmNlBKdFJsdUVvYTBvOHpRb0lzcE54Y08xQ3NfMTdIYXp1WW1GQlpXUFJEU0RfQm9KZ1pBUC1XUzRLd050cGhOd0NiYVpsS3l4b1ZxZU9r?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-19T16:32:07+00:00",
-      "score": 62.97,
+      "score": 57.14,
       "corroborating_sources": [
         "Poder360"
       ],
@@ -56,24 +86,9 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXFkcFAybThTMFYzS3MwcFM2YVlwRnVza3c0NWthMlExZHdZTU8wekNQcUNCbHk1UzlacjdxVHg4VFRhNFoxeXJNMXc5LTZhVm5PV2dhRzAtaEo1OFdUMlRVU3dEVmpQLS1ITW1TMXdkVVpwS3VPU3NCUk9xclNMd3R0Q0h3cl9Wal9HNVZxWXg4ZTk1YThIX2Y0V3lVT00xMWNOajZ1SzRoU0EtQVZ4RzlqRQ?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-19T15:03:42+00:00",
-      "score": 61.46,
+      "score": 55.87,
       "corroborating_sources": [
         "Poder360"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "f851e83e871f5fd6",
-      "title": "Lula cambia a su ministro de Exteriores y se perfila una política internacional más \"principista\" y enfrentada a Estados Unidos - El Mundo",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYzNmRm81RnZRNEg5ZERUME1YTWFaakNWVUxwSURpWkU3cHBSUTJwWU1ReEVQTW1lSFhlVWRTcmN2eG16aldPWDBkc0Ryd0EtWlJ2REZweHl4bUkxX2JKT1dSWlRnckNuekRSNEhYd2s2N0lwYndEalRzZkx5LU9PNGFUQdIBgwFBVV95cUxNRFFrNVVuV19KUF82VHQ4bGJ4Sm5ObzB2LUdZUWlGQkVkdE1taUZtSjIwOXUyQVlhenV3UGRpa1A4Rk9HU3ZXTGoxN3pJTGJ2S01xeTJXSUpqS09ubHY5Ni1laTBBeXJ2MnJ3VTF0LVZQcTg2cUdKVlRDREVuS1hpZzJHQQ?oc=5",
-      "source": "El Mundo",
-      "published_at": "2026-12-18T22:24:01+00:00",
-      "score": 61.13,
-      "corroborating_sources": [
-        "El Mundo"
       ],
       "signals": {
         "source_count": 1,
@@ -86,54 +101,9 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPalpMSU5jQUFrUlIyMjZ5V25MZTQxRDZocTNJVVJXVEhvT2VpWXcxVHloVXI5SUZmSGtWOXUyX1JiWVc4R2l0YmcycDIyU1JlWm0tTW1xUWJrV1UtT25Qek5xNmg2T1F4MlVPWlZ4UWxBUnNoQXMxR2xGdzZ1UVpzaGpRM2hmQ0JxSVpkYVpoYTdzazhBSmgxVWZLeXVpcWFCaXlEdDloa01UMDdJem5CeWpiOVV3VUZxWDdFd0U3QTVUWEZCVEJzZWp1YUM?oc=5",
       "source": "Blog do Gustavo Negreiros",
       "published_at": "2026-12-19T12:04:44+00:00",
-      "score": 58.6,
+      "score": 53.46,
       "corroborating_sources": [
         "Blog do Gustavo Negreiros"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "13649f1c74b6597f",
-      "title": "La nueva variante del H5N1 \"no modifica la política general\" de Bruselas frente a la gripe aviar - Redacción Médica",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWjNSYUNfNnRLVWY4aHcyQURqUVZTdW9lWUI4YTg3aHZ1TXZFbEU3Yk9WSDJXWkZTWHVhamhlNURZcTJFZFVSMzVwSlZzZjdFQzhMNWVLY0V2WTBSSTI4UWdMTk9HOGZ1NXBrdWkySWxfVTFmZ290U2dwdUFaZjYtUTN1TlNobG80WmlXWmNSYnNFNVRGMDFuN1JvNlh0aXNjZmlqZExySE5xbVluUkEyb1gxR3RseUNvd013a3pUczBmN21QR0FNdG5RNzNzNnVESWZkSjBPYWJLZXpmVTU5ZlZuYThaWUE5bTlrTVRnV1hmUkR6Z0NFOUxiSdIBgAJBVV95cUxPeVV1ZjZHOWMzYlRnUkJfekxlVjBFbW1CRW1IRkt4QW5ZQWZYU2lOMVRTNFVFM2MwRnhXR2UxdkRNN2FCVU1PT1dtVkZCMktJeEVXVmU5ZXlUOUFfSGtLUlhWdlRZdmxvODNSTzBFRk5Jd2YwX1piMVFrdUZsTVAxQk94d3VZeDEydnFCUm1JYnZ5TGVTUU1oSG9seC1nOXI2aDJ6bWk0bzJQbXVYWFNIa19ZS0dSVkNkS1pubVlSTldKeXp0a3ZCOE1kaC1UX3U1UmppeDFhODI0eU1YNnJiUDB5eG1Rb2tPMHVMVGdpRHNObGltYkJKdDQ0WG94b2pG?oc=5",
-      "source": "Redacción Médica",
-      "published_at": "2026-12-19T04:07:00+00:00",
-      "score": 57.03,
-      "corroborating_sources": [
-        "Redacción Médica"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "5627384c2283b9e4",
-      "title": "Opinion | Trump’s Way of Doing Things Is Over - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRndzLVZwUUVNcG9saWlCTXRod0NSS0RRM25OZEp2eG1rU1BYUS1nSFJfYjJDVDlZVE4ycHhjS1N4YXlOUUFyVl9QZm1xLTYzMllqbVpmMVV2TlJmOW5FbnBJNDRyTi1YMFJPSDFrZGN3bENFczJTUzZpX01rbVJzTFY4VmI5WG8?oc=5",
-      "source": "The New York Times",
-      "published_at": "2026-12-19T12:00:28+00:00",
-      "score": 55.54,
-      "corroborating_sources": [
-        "The New York Times"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "1d80cb1a26d5e904",
-      "title": "Lisa Nandy's £25k business class trip to World Cup and back in one day - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EU0tSNFBYeUxTSm5HQUtOS0IzVzVFNXVaZWx2bTFRME5vSThUelZFMEY1a0lNMHRWR0ZOZ3FTd3RoVlNMd1BUdWJ0RlJrckhGakU0ZFM1RHMwQ1E?oc=5",
-      "source": "BBC",
-      "published_at": "2026-12-19T11:30:36+00:00",
-      "score": 55.08,
-      "corroborating_sources": [
-        "BBC"
       ],
       "signals": {
         "source_count": 1,
@@ -146,9 +116,24 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFEyZnp4Z3lyWWl3NEo1Tm1oVXBUWTBjY0JUUHJQWjFrX3IwWEJrTHMxTWlSVm9NZnc1eXhOa1Frem82R2pqb282MmFnZUpwMEw3MUVGM2hlUjd1eW91Z2pibzRvT3ZuSU14Rl9NNXNnWlNhbHQ5cnQ4aGZmZUc1LURnSWJobEJNc2J3STNiV2Foak9MelZTUGNMOHVQYWc2SWJCYzh0WnN5ekFHTWx1alNvQS0?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-18T00:54:07+00:00",
-      "score": 53.94,
+      "score": 52.01,
       "corroborating_sources": [
         "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "b0f2be1e864e73cb",
+      "title": "Trump administration bypasses Congress to advance nearly $7B in arms to Israel - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNkNXT1B4aktrNlNhZFpLV0FXOF9QMWllS3VLejZ4eEhWTjNwb0x1d1dnaWZKX0FtUkVUZnNDS3puVkYwQ3U0Z0pwTUw4RlRhcWVmYmVzVEEtSTE5WG5mQzI2bndBLUlaR2s5TWs2YUFzdDg5dTFneEhCRnNUd2t0Z3NvaDJVWkF1TmE3N1JSNjZXZTE2NHNGRXMyVktfU3JLblQ4WmFjN2pHVEVwTlY5cWlZMEh2QVVDNTU2cjdzekU4LVhFLTVkamlsVXJ0eEREVnc?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-19T01:57:16+00:00",
+      "score": 51.6,
+      "corroborating_sources": [
+        "The Seattle Times"
       ],
       "signals": {
         "source_count": 1,
@@ -161,7 +146,7 @@
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTkxmWHJGMDY1Q1UwSVJIcXdJYzIyYnZ2ZXptZ1RmZGNhenNMZFp5bHNxUjg5RU0yNnRXazRheXVPSEZxMEREWWs5N3VkcEQySTMyZmFEeEFCRm5YRl9qZk1BemNvR3ZnZFZVeXI1aDlCZWJsNGpfZlR6bWpicjRuWXdqZ3Jpa0pOS2hsY0UyRjZPclFhV09mUHVoRXZTX1dEV1Q2WHV5MkRnMDJwbk45enEzajZJRkkwVHR0MUdtS2J2N05nLWhWXzBTU0lTOURld0pkWDNyeFZmbFNRQlcwS2VwX3EtSjFSNWc4bXhTV0c?oc=5",
       "source": "elconurbano.com.ar",
       "published_at": "2026-12-18T23:32:24+00:00",
-      "score": 53.86,
+      "score": 50.23,
       "corroborating_sources": [
         "elconurbano.com.ar"
       ],
@@ -171,14 +156,14 @@
       }
     },
     {
-      "id": "af66ce3afe962165",
-      "title": "Filipino political dynasty on its knees after impeachment trial - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbzZSVEdmWjlkOU41RVJSVHYtZE9mOERCMzZOd0syX3I3ZERtbjJHbmRDbzV0ZF9IUnRyZDZYazdnR0J4VFhfWWdRd3FZdm5RbmJ4TlY3SkhtRDZKdEhSUVQ1VGVJRFB0WVB0T0JFaklUNmdKMWZONkltd1c3eS1fZXgwUHlrZlFNZURz?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "published_at": "2026-12-18T19:13:57+00:00",
-      "score": 51.22,
+      "id": "1d80cb1a26d5e904",
+      "title": "Lisa Nandy's £25k business class trip to World Cup and back in one day - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EU0tSNFBYeUxTSm5HQUtOS0IzVzVFNXVaZWx2bTFRME5vSThUelZFMEY1a0lNMHRWR0ZOZ3FTd3RoVlNMd1BUdWJ0RlJrckhGakU0ZFM1RHMwQ1E?oc=5",
+      "source": "BBC",
+      "published_at": "2026-12-19T11:30:36+00:00",
+      "score": 50.02,
       "corroborating_sources": [
-        "ABC News & Headlines – Australian Broadcasting Corporation"
+        "BBC"
       ],
       "signals": {
         "source_count": 1,
@@ -191,7 +176,7 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0w2clQ4Z1FXZ3NMRF9hYWhqdS1FWnZ4TnROLUFWV1RnU1pSbmRJVzh5R3Y2am9mSWs2d2I4MGtrZWgzOHllaGRTeENIRXVpQnlWX3QxWGJKT0xtYUJud2p2eFNiRlZoWVNxZll2ZTdRb3l3OTRQZENxVnRMbGRKY1l2TQ?oc=5",
       "source": "Rebelión",
       "published_at": "2026-12-19T06:42:57+00:00",
-      "score": 51.02,
+      "score": 46.58,
       "corroborating_sources": [
         "Rebelión"
       ],
@@ -206,7 +191,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR2hvMDNURXh3c1pTb2ZUTVQ0dE5QT2ItSzNPV0xpd2w0NTlIQlRnQjRtS3B0OERmcWU4RVhqZlNUVndud0VLSU5OaFUtZFZPZ25QVVJsUUlFUzZSV29ray1fdFBScktFN251aGpwVGdSSFJHZ2NnSVRfeGp5NmFLMmZYWU5QYjZFX2hweFlJblhlX2xZNm5HaXFxVnZkY0UybndfLXZjQTU4UE1aYVlwLTNwTU9rRTJCd0gxdnpOb1Y5VUZ1emdIbm9vTWFfRTY4LWNv?oc=5",
       "source": "The Seattle Times",
       "published_at": "2026-12-19T06:34:09+00:00",
-      "score": 50.9,
+      "score": 46.49,
       "corroborating_sources": [
         "The Seattle Times"
       ],
@@ -221,24 +206,9 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWx6LWJLeXJrMExwQ3RhTFVnSVBic1cyT0paYTE5eWxYZ3h0R29iLTN2TjlOZ3R0VWNiTU5PZFNnMlZ0MGpRclptdFNnSDN6YWlGMkhZU3FiaEJBTzV1R04yT2FhT0ZKNWRuRkhqMUNmcEY1WlNxVGllclhtZi1qdHFNbVppZ0VvVnN3QklDS3VDRTAz?oc=5",
       "source": "Georgia State University News",
       "published_at": "2026-12-18T12:13:45+00:00",
-      "score": 47.55,
+      "score": 44.9,
       "corroborating_sources": [
         "Georgia State University News"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "4208d574686029df",
-      "title": "Relations with the Global South, Latin America, and international politics shape debates in South Korea - Fundação Getulio Vargas",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSndPdXdvanpRTGgwOGpsMEZsdk50WXlNc0hvdGFHZm82NTI3NUxxN2hSRzA0OG5BY3pSZGdobHI0aDl6R0c4Y0toZ3M3c2RMb3pXTkRkc3YwVGI1YTlNUEpSc2JtTGIzX05uTVhZV1FLZmtFT3FpbzlVX0VHRjhoMnNOSFp1V3BMVjdieEtuV29SWks3Ui13WkYyTGxnMzNYaFJXV3dOdzVmRm9ReDRGeHMzTG8tVWJFOGk2WU1aLW8?oc=5",
-      "source": "Fundação Getulio Vargas",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "score": 47.45,
-      "corroborating_sources": [
-        "Fundação Getulio Vargas"
       ],
       "signals": {
         "source_count": 1,
@@ -251,39 +221,9 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONUlPRWZRRHVZaVppQV9DdVNQOWc4b0d2TDAtUEVjbTV4a29qSW1SNjdQaDg2LXRuRGNOMEkyOUgzTlFaRGRBUHVpaHJ2YjRsWHVpRzBob2xlZk9BWWpjNDlYM0RaZFAtTks5Z04zb1BTTXA1V2lMVG5uNE9jTDhUTTRBZnhNVlkzQTJCbGhoeDFhMmdQVm9ZUllVcVhTdnBEWDhaSDdRd01sTWF1Rl90X0NBMTBXNGZIZTh6NU9B?oc=5",
       "source": "Fundação Getulio Vargas",
       "published_at": "2026-12-18T12:00:00+00:00",
-      "score": 47.45,
+      "score": 44.81,
       "corroborating_sources": [
         "Fundação Getulio Vargas"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "313b999db390ed0f",
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMHhhWkVueHRmR0NLSUV1TUZlQk5LSFhzb1FWRXRSZTNhcHlaaUFlMUtQLW0wTEkxblVsa2lKeWxYT21zdFFZbHc4OWVsMUNhQnE2VERiYXdlV0U?oc=5",
-      "source": "BBC",
-      "published_at": "2026-12-17T11:20:14+00:00",
-      "score": 47.03,
-      "corroborating_sources": [
-        "BBC"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "5601ce1bfc9cf6fc",
-      "title": "Europe’s Awakening and the Beginning of the End for Trump, New Wars and Challenges: A Review of 2026 in World Politics - 24 Канал",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdEx1bzU1VlJEN2d2TzA2eE11Ni1rSXlZQlZDUUFXZ2ZFMHlwWUlmWjQ0UFpRaHhIZlB0TmY0d3NxRGFsbFFmM1huRm1fejRRWllxN29Ub3RIdmhVaVJvbWx0ZURxRHJ6Mkp6bTFYczcwUVJTRDdwUjhJTURYV2NTb18xcXhUWVo4RzM4OVJBRnlmcl80YjZVTEFSYXhtTzRGaUloSU5kVHRBUV9sSFNr0gG0AUFVX3lxTFBqejR5LVhCYzhadGxPcW9DRmdNUm81VE1ud0VveXQ1UFNxUlBwWDB4T19qWnphakx5aGY1NXpNR2tBTGg0RHpCZ01pX1I0WnA0bjBHTkJRX3FRTzh1ME9IaFJGMjhHZURBQllmaTdmc1o5eEVsNk9aSHJBWjRDVHdNNWZ5cURGRGg3UDZfV3NfTWxSaTVxZmpaYUFZUlpGWERBTUM1YTQ1NlhhNFFISWNGSkxTMw?oc=5",
-      "source": "24 Канал",
-      "published_at": "2026-12-18T05:00:00+00:00",
-      "score": 44.45,
-      "corroborating_sources": [
-        "24 Канал"
       ],
       "signals": {
         "source_count": 1,
@@ -296,39 +236,9 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdUN5Yk5PUTRVdFBMS3VXa01RMi1SY0JYbFkzbkFsazVhTURXbWluOUs3R3dfamM0YWk0NjJvamUxSnkyTnp1VHo2MnVGWW9lSlRmNFlwUUFHci1WOUJ4N2RhcjY2U25ROHNFUmdOMmdFaGdIcHNCUG5jTWZaOHAzUjdwZEVoNzUtOHBEYnNDVQ?oc=5",
       "source": "la diaria",
       "published_at": "2026-12-18T03:06:28+00:00",
-      "score": 43.73,
+      "score": 41.67,
       "corroborating_sources": [
         "la diaria"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "b61f8f0bfefc9fdb",
-      "title": "Empresário citado em caso Lulinha é alvo de operação por suspeita de fraudes no Governo do DF - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdWVGM3Rkb240anB1TW1TOUdtRXE3eGd4QXZCVjk2TFROXy1Jckk4ZGpiaGctMmctRjlEZ0wwRDJEX2ZoZEdoemFSSmNNMGlNZU1Ta1VSY1FVb3J1bUdFWEFkQnNxQnc2MGJ4WjJLRnBfLXZKeXpiR0hYRjhsZV9ZQ3BUZHNnNDQ1THh6Z0k2Z2RHM0JlY1lBcVB2Z01UcHNKeUxlQy1mLXN6Z05QaV9STE12V2ZsQmNhRGhqWS1vLVE5NGhubmN5QVJYVVpFcnBqdDBnM2k5NTQzWms?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-17T14:56:00+00:00",
-      "score": 42.93,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "b81131af6a141f35",
-      "title": "Estudio sobre opinión pública y política exterior en cinco países de América del Sur coloca a la seguridad como el problema que más preocupa - La Tercera",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQ2NkODhtRGJhYjJLTzljdnRwZUF3bDIxNEhSY3AwbFo4SGdXRXZsLU5nOEs3U05Da3ZGWFFsbEdqenFvcGxoWFJtWnJqcGhzSE9aWmtrbzBraFVkU3dKWXp5WkFyd2hBY2t5SXJoTzlKa2dIU0hWZ1RDbk8zTlpJZDJFWkpocDdGbkIzTnlzTkVRaUdtbHZDU1g3bXFRRXRwR3ZXVmRrX2tZV0pIZmpxVGdVRVNIdHlDNlhnZklyV3hLaHQ0RnRQWU1BT3paWUpha0RHUW5lY0piajFWLTZEZTIxZ0dFM0ZDYUh1M0JqYVNCV19naWtVZ1gxNHJqWnNoLVVmRXlscW4zRkFzemfSAa8CQVVfeXFMT2U0LUM1clpOdHN5RW5xX0Z4OGNrdGpQRXh0ZW9UZUFOR2R2UFlCZ0diUGhVTm9qYWxweEt4T0djTENkcC1BcUV5ZUVKSlZ1R3FOUW1GRzZzTmJlM1BfcHBmVkdkUS1DbDlUNHJLcTRzRjR4VlhQOUZmcTBVdTdXRThGdjNzSWRGU1VNMkltSnlETWZsYXF4bjZyMHZXMVlRakNfRXBlazFzbmVEMVN5WFJCa0llVVFGOFRBRWV5bmRxdThCN1p0Vm1BeDltbE4tNDVEU2o2MTlZZ2V5LUFDY3lVb3lwTVlMS2RxOVZjWWZYTFg3a0dQenFyajhKWmtaMEE4WjBxWFc0SUFaZWNHOXdQZDZXNThZQlhmaE9QTmQ5ZWhucGQzMlAxWU5LdFlv?oc=5",
-      "source": "La Tercera",
-      "published_at": "2026-12-17T23:41:26+00:00",
-      "score": 42.53,
-      "corroborating_sources": [
-        "La Tercera"
       ],
       "signals": {
         "source_count": 1,
@@ -454,11 +364,107 @@
         "source_count": 1,
         "social_metrics_available": false
       }
+    },
+    {
+      "id": "b61f8f0bfefc9fdb",
+      "title": "Empresário citado em caso Lulinha é alvo de operação por suspeita de fraudes no Governo do DF - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdWVGM3Rkb240anB1TW1TOUdtRXE3eGd4QXZCVjk2TFROXy1Jckk4ZGpiaGctMmctRjlEZ0wwRDJEX2ZoZEdoemFSSmNNMGlNZU1Ta1VSY1FVb3J1bUdFWEFkQnNxQnc2MGJ4WjJLRnBfLXZKeXpiR0hYRjhsZV9ZQ3BUZHNnNDQ1THh6Z0k2Z2RHM0JlY1lBcVB2Z01UcHNKeUxlQy1mLXN6Z05QaV9STE12V2ZsQmNhRGhqWS1vLVE5NGhubmN5QVJYVVpFcnBqdDBnM2k5NTQzWms?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-17T14:56:00+00:00",
+      "score": 41.46,
+      "corroborating_sources": [
+        "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "9b6a59a96d4b2142",
+      "title": "Una experta en política internacional asegura que \"en cierto sentido\" Europa está en guerra con Rusia: \"Nuestro mayor poder es la disuasión\" - Cadena SER",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNOUl6OGZsM041b0RkRzlreTJFbFVEODBvdm43LXlyMEFvczJIRkhmUnZNV0lDZTJFYzdBcDdjdHRyd25ONjM0V3daRXh2elJFYXd5QV9iQmZGTm9LMjFMeUV4WWxZZjI1V3JZeVdXenVuVHJGOTJ2WUtOZ1FBWFFmWFdOMHlPOVRiWDUxbnB3dXVXOEJIYXVTOWEwTFVTbS1XUFNhbjhhb1ZKNzRlUTNIVWt1TlV1eG9UbzNkSlo3NVVRN21CYnQycnJjb0h4bkZvT1hDVVFpSVVWanE1V2kzVVo2djdWMjVwbE5ORmY4Si1vMDcxTHotS2JDa2NLZk9jMlJSeHdqVTQtZDc2dnNfZm01ZmhIU1B50gGsAkFVX3lxTE44SWItaXdDbzhVbkVacUpWa3UzR2ZsTDIzMExBMWRyVHNIZUFlUUdXYWlzTUhub3FNc0N3Nm15T0NKeVQ5QWxPWUw0d0U1MGxROU5iYzQ4NUJGdnM2c2NDMUpkeUlkTWVxaDFnTkhfOU5YNi1nUEhvQ1BHYUNPSDc0WVMxWGdnUndZLWkteTZaMnJNNFRCTVhtTlJpV2FKcVBzb2dyalZLOTBabEZoTmxqTlVTdS0tOWZxWHlwUWY3TmFpU0JRX2lpTk12YzVvSkxKeHYyQ2xzUE5RSmxkaXNFbTVQdGZwYUNMTHhOWTFPSkUwMXRiSi05ZEpRRTNjTVZPaGgzOFVYZXRFVnBsMUhLN3JYa0hFdDFyeUVMU3VoYmRtY290UWpSeDUxcg?oc=5",
+      "source": "Cadena SER",
+      "published_at": "2026-12-15T20:28:55+00:00",
+      "score": 40.93,
+      "corroborating_sources": [
+        "Cadena SER"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "0ea9c8c7c4e0871a",
+      "title": "New York Times: \"Trump deveria ficar fora da política brasileira\" - Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSzROaWRSREpUM2lOX1hPVE83d3R4ZkdZandJejlhNU1pOHZCbGxRXzJub0h3bzVQMTFBZ09JcWMxcGJDd1FxVnVFTmZzYlIyQW5DUXBGQmtId0tSYV9aeGJRZmdpMFRlV3lQTDFRdjkwQlNENFEwTzJsdnBwM05xbHVpWGFHMlE1VVltWVFKYWRHR3JSZTJaSU54WXJhdnNIYml4RndB?oc=5",
+      "source": "Metrópoles",
+      "published_at": "2026-10-25T07:00:00+00:00",
+      "score": 40.78,
+      "corroborating_sources": [
+        "Metrópoles",
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 2,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "b81131af6a141f35",
+      "title": "Estudio sobre opinión pública y política exterior en cinco países de América del Sur coloca a la seguridad como el problema que más preocupa - La Tercera",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQ2NkODhtRGJhYjJLTzljdnRwZUF3bDIxNEhSY3AwbFo4SGdXRXZsLU5nOEs3U05Da3ZGWFFsbEdqenFvcGxoWFJtWnJqcGhzSE9aWmtrbzBraFVkU3dKWXp5WkFyd2hBY2t5SXJoTzlKa2dIU0hWZ1RDbk8zTlpJZDJFWkpocDdGbkIzTnlzTkVRaUdtbHZDU1g3bXFRRXRwR3ZXVmRrX2tZV0pIZmpxVGdVRVNIdHlDNlhnZklyV3hLaHQ0RnRQWU1BT3paWUpha0RHUW5lY0piajFWLTZEZTIxZ0dFM0ZDYUh1M0JqYVNCV19naWtVZ1gxNHJqWnNoLVVmRXlscW4zRkFzemfSAa8CQVVfeXFMT2U0LUM1clpOdHN5RW5xX0Z4OGNrdGpQRXh0ZW9UZUFOR2R2UFlCZ0diUGhVTm9qYWxweEt4T0djTENkcC1BcUV5ZUVKSlZ1R3FOUW1GRzZzTmJlM1BfcHBmVkdkUS1DbDlUNHJLcTRzRjR4VlhQOUZmcTBVdTdXRThGdjNzSWRGU1VNMkltSnlETWZsYXF4bjZyMHZXMVlRakNfRXBlazFzbmVEMVN5WFJCa0llVVFGOFRBRWV5bmRxdThCN1p0Vm1BeDltbE4tNDVEU2o2MTlZZ2V5LUFDY3lVb3lwTVlMS2RxOVZjWWZYTFg3a0dQenFyajhKWmtaMEE4WjBxWFc0SUFaZWNHOXdQZDZXNThZQlhmaE9QTmQ5ZWhucGQzMlAxWU5LdFlv?oc=5",
+      "source": "La Tercera",
+      "published_at": "2026-12-17T23:41:26+00:00",
+      "score": 40.66,
+      "corroborating_sources": [
+        "La Tercera"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "685744f91ee0f1f1",
+      "title": "Philippines’ Sara Duterte Removed From Office in Impeachment Vote - World Politics Review",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNktuVEdDS01sUjk1b2xhWkFKR0pER3lJRHpETUd6UjJnSHFWZ0JFZENTc1JsVXU1b2lhSnNBdW1DTGg0UGNsdURIODc0Y1RCNHRTVTBoM1RraVRqSjRXYVhNVEwxcEw5dnRzUmFURW84UXo5R0hVSnY3cmtUa0NOazhmYWR5ZDJpQTJOQ2s1S1hBQQ?oc=5",
+      "source": "World Politics Review",
+      "published_at": "2026-12-17T19:54:54+00:00",
+      "score": 39.65,
+      "corroborating_sources": [
+        "World Politics Review"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "fdb37e2b015c44e0",
+      "title": "Prefeitura apresenta avanços da política BIM municipal no 9º Congresso Internacional “A Era BIM IA” em São Paulo - Portal da Prefeitura de Uberlândia",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYkJKVnllVnEyS1lCby1jbGxzSDlFdWJtXzlGOW9GSjgtNVk0RWtGcGpGWmE4Z1dfZ2hHb19uUV85SUtYamluR1BMM3BjRUZTc0FKZFR4YjNYanl0Tl8zUEVUWF9HU0hlc3RrQlktUFgyX1UtMUJBY1RBa3hYb2lJYmE1V3d0ejNmSWZ4VGpZRTJfSXFMY3lOeVBIRnUzbmdJNDJCTzdSYzRqck94YnA0UV82ZTZXQjlMVl9BMW1KMGVZbGN4VWtmUGZZem5GZ2JYZ3g2VXNhc2tOUFVQcG5NaVduRHdZeGhCcEpZ?oc=5",
+      "source": "Portal da Prefeitura de Uberlândia",
+      "published_at": "2026-11-24T08:00:00+00:00",
+      "score": 38.48,
+      "corroborating_sources": [
+        "Portal da Prefeitura de Uberlândia"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
     }
   ],
   "source_status": {
     "configured": 10,
-    "successful": 10,
-    "errors": []
+    "successful": 9,
+    "errors": [
+      {
+        "feed": "O Antagonista",
+        "error": "HTTPError"
+      }
+    ]
   }
 }
