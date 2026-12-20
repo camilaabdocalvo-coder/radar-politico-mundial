@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T14:36:12.893016+00:00",
-  "next_update_expected_at": "2026-12-20T18:36:12.893016+00:00",
+  "generated_at": "2026-12-20T20:08:00.008785+00:00",
+  "next_update_expected_at": "2026-12-21T00:08:00.008785+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
@@ -11,9 +11,69 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjhkZ3BPQTN0WFdFd3A3UkdWZ2wwVURBR0c3aU5mTWo1QWxkLUpUN240RjlEUm01WEFTb3I2N09ucjZYWkFKTzZ0OWVhSjRxaWVCQ3hPdXFuNkVjMDdTRC1zM29LQW9PN1pROV9SOGQwSWFmT25NUG81bU82NktTQUtBWmtFV25JVklQdTV0MWdnRkN1Wk9LLXVyaWtWbFdMcDQ5WlItQmk1TlYwOHpXVnFVWVVVbjVUYTZteU83a0hBbzNMMHctTkd6LVY4UdIB3AFBVV95cUxOMTJJRk51ei1yME5uMzVrWjJZeTQyNU5QUl9zTGNfY1JHUVJSRUxTdTBQMVhBcmFmbjNYY3NqMmhnNERkSGY2NG9JNk5PQmdxM2tUb3RXMU1na3BCTXhQN1ZXa1RJUFBaVTBaT2RVckpWRm9OQ1hQQzg5aGVJc1JuaU9BSW5XdVdWVzM5ckU1ZUxOclhWQVltbEFfZUFqT3pXNVVmX3Z0TEx3WTdiemRNVzBzZnlxcDU5LWo4T2k4QzJJR0dYVXM3ay00aE1YNTVYeHBtWGFCanVIYkg1?oc=5",
       "source": "Agencia Noticias Argentinas",
       "published_at": "2026-12-20T13:25:13+00:00",
-      "score": 82.02,
+      "score": 75.82,
       "corroborating_sources": [
         "Agencia Noticias Argentinas"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "9f12edd995a004a5",
+      "title": "Presidenta del gremio diplomático: “Debemos cumplir con los lineamientos de política exterior que determina el Presidente” - Corrientes Hoy",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ21xV2diS3o3bnA4T3gxSDZzYlRzS3I5Rl9yWUpMdlk5a2NTNzR6dHNDS2Q2NFd6UTVsMVdlYXFBY05GNW9OUHNnOWg4YnJISVNzWFNWc1dHR2JBMFNZS1c0OHNxSU0xQ0dkVnZDQy1mc21WTzdoRUVjUkI0QnJmOWRkTjdqZlRNeF9ZU1Jya0Q1anVmVjB4WDUwTmVsRjYwRmRTLWtwY0xORUdySElHRUttZHhBaktBVVV0bnZkclFiWEdUdnJQVmlVVW5yT3pIOGRfTDE2d29kNlhjR1BfYWpQdUxQS05pSXlzUl9WTmZjZENib0ZN?oc=5",
+      "source": "Corrientes Hoy",
+      "published_at": "2026-12-20T11:30:04+00:00",
+      "score": 73.88,
+      "corroborating_sources": [
+        "Corrientes Hoy"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "5e4bda7f6002f3c8",
+      "title": "Lula anuncia como nuevo canciller brasileño a Audo Faleiro, en un giro hacia una política exterior más ideológica - El Debate",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNXzNVNzBELTFTN1NGV1ZGeTBQTk8zVWFpQ3ZVUDVHTXpBRl8tZGNzZXZPRm50RkRxOUFRNVk3eWZXVnFXZ2dpaUd4bE9POWFzczk5VU1LSjVRYTd6LXZsUExuaGsxVHdwMTJKVGJhT29IbmE4U1QtTlBoOUlyNlBzUktuT1V3R0Zic3BsTDVBU1FQNUxMd1hiRWN3U2sxVUNieWFoRTFWZ1RqU2M4VWVNbDBNOFlEVGVQNFBCZnJCOFp5MFhUbWFaTGdWY1VuX3l4dXRDTS1EYzVmWmFycVFTeUxBV2RPQTg4ZVhjedIB8gFBVV95cUxNd3ZnVW1Kck1XVU5wLUxwUmxCOEFDVjBYWDN1ZnUtcm9PSWphLUY1OWpCbUprWHB3QWdQQ3hmV1NOMF9hd042UzFlUzdGaUxPSGtvRWxiT3BfanZHUlI2VHRmSHVhWUJweVZSOFVZTlhXUjBNVkxMbllKUFlSX2ZHcFBvZkhiZXg5aEJyYk5pcmtUZ0luV0tiQU8zejBsTmY4OEFKSW52WUl0TXhFWXp5MU5DdjE2cHZKUkNQTHRBWHVyS25kdHo2RmtxV3dINjd4d1FWNUdvMnZNanZmcGZtaWZIQU1EcjEyU1FURVRnSFJsdw?oc=5",
+      "source": "El Debate",
+      "published_at": "2026-12-20T18:13:04+00:00",
+      "score": 73.14,
+      "corroborating_sources": [
+        "El Debate"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "c1fc51c5f697ee14",
+      "title": "“La política exterior de Milei va en contra del interés nacional” - Diario Jornada",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWotOXdKeXZEMi0tWnFyMmh6bDQ4VUE2WHJtNXhRZFBPS2VpNUt4TU54T3FGOEZOSkJ3VDFKSDFkV0JjcmFKcGl6TkFMeTJvS18zMF9LZ0o1cHh5NHNZUTdRUlFkUVlnQWZQeGpJV1J3TlR1Nm00NHZOc1VKdHo0RWlsOG9tWnFJMkVLY2dYaFZtMk5XNHJ1Wl8yOElXR0xBNUlRUFhxaG1Ec001OXduTThB?oc=5",
+      "source": "Diario Jornada",
+      "published_at": "2026-12-20T17:59:00+00:00",
+      "score": 72.87,
+      "corroborating_sources": [
+        "Diario Jornada"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "a6f90349b0b12e77",
+      "title": "This Democrat won by doing the opposite of what his party advised - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaUFCZHVNWWMwNy1DWEN6dExSVElQRnZra1VRTG01a2J0ekJRUkZLV0RtTFhmVmg0OHBZUXNlT1lTQlNaR04ybFFXZ0VWNUVsZEpVVzBMeVo2bklJdVJIQW5QbXNyZU9yNERiZ1Q1MkViMTdzZlZLaGx1S2RQTTR4QVBVZTlHZEdybWYxb2RXbTlVZnRPTVNtdEZHc0JtamktT0lTMkF6WW1CTnhMMENSdXBFdWp4T3dBTkI2SWhPenJJQQ?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-20T15:00:03+00:00",
+      "score": 69.5,
+      "corroborating_sources": [
+        "The Seattle Times"
       ],
       "signals": {
         "source_count": 1,
@@ -26,7 +86,7 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHlPRFI1NUtPelJFVFRXb3hkbHRTR2FRdmRFZkFfR3lIdXAyekVnNy1UNnlxN1hOanRSOGtJQjR0V0JyRWJYbVBiLUVJaElSYWNEYW9lcjNqN3poR1dUY19kcTNLWmJxOGxkdFhaTEZXU0pNV1ZLMUQyVnBGbHJITnN3VURvdTYtSkh4UUk4amV2bHJWM3I3N24yVmdXMDdKdV80XzRMZThiSzVpNy0tTmYtdw?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-20T12:02:47+00:00",
-      "score": 75.39,
+      "score": 69.42,
       "corroborating_sources": [
         "Poder360"
       ],
@@ -41,7 +101,7 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcFZPSDlBNzRfdFNTMVVRNlJ3WFlOMnZJMzUwa2pwTHV4N0psZC0tU19TRF9pWXFHOGFCNXJYNE1KZzFub2ZPYll3MFJDRG1BX2ZxTnVoQkdPa1VLcjJvYmdEMGwyUHlWZFBsVENwZDJueUduZWdEbUF2SlM4eVVLNEIzQi1fV3RZaE0ybl9LLUJqcExOWjVwR2Y4Z2RBNWlMNFFnSVNYc2Vib2FiR1NsVk0ydlJubUJUc3EwMVVKbFp0dlR4aUZteFNQa3dCU3fSAdQBQVVfeXFMTnJRTmpvMWt0QWNhYjZEc0c5aV9Pb00wZ3drUEJUbkNIRGxvYi1KZWtpdlctVmpreEVKcnpOOTlNZ0dhQmRaSnI2S0RzSkxfWlZIX3lVSjUySktQcGs3MHRjWUVjWHFqMUZlOGJjV2NJVkI4eDlMdXVGYnFYb0tWcUVUNFZ3dFR0WWZKT09FZF8zUTRqVVp3ckd2Ujh4UUJTOGhWaUpFY1ptLTRXaDFqNFBXZWdYQ2JTWGNRY21nSVVnN1BXWk5sSE1RWnVxUzZtczgxdXk?oc=5",
       "source": "Hoy Día Córdoba",
       "published_at": "2026-12-20T14:09:50+00:00",
-      "score": 74.93,
+      "score": 68.6,
       "corroborating_sources": [
         "Hoy Día Córdoba"
       ],
@@ -56,7 +116,7 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeE9uTkoyaldHZkpXUEJCOWxEZzZTaU9oUVVsQUNXWkZ2X2pRVmVWUjAxUms2dk9NWkV6UFhOWVRRWmUtU1lQSjItR2h3czNiWWJpRGE2dGlfUUV2bTZKQlBtWHlBT1MydkdjS2VrZmozaUZualcydzBLd2tYM3hXR3U5RWtWSkhHR3I5bFZ5SEZ3UmM?oc=5",
       "source": "Diario El Norte - San Nicolás",
       "published_at": "2026-12-20T14:05:21+00:00",
-      "score": 74.84,
+      "score": 68.52,
       "corroborating_sources": [
         "Diario El Norte - San Nicolás"
       ],
@@ -71,7 +131,7 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMHF3QThUNlBPN1AwTVBKWFNOeDJqWEJ0R09yYldPbGhURmxyMXNHeTI2LXFoc1h0bktILWN6MU1oVlR6clNjUjdyeVhvRURFSnNXU1RIamtJc3pMUXMxR19hd1RwREV4eDNsQ1BzU01YZHJndF9JRmJIRkRFdmE4RVpPY0tiZ05TZk10cWgxaWpITUYzWXJYZEUxYnNQazlrZlFCUXJZeGRhZUJDYzV1dGl2UTd4RHVkSTJMcGNZNHBLdU9uVGk2WXNlZw?oc=5",
       "source": "Open Magazine",
       "published_at": "2026-12-20T10:17:05+00:00",
-      "score": 70.39,
+      "score": 64.71,
       "corroborating_sources": [
         "Open Magazine"
       ],
@@ -86,9 +146,24 @@
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNThtTE5jOXN4QmM3UndqTWdUOFdDZ0FGTm5ZUnZrNUU2Yk5HYlg4VXRoVC1aNUJWbFdPZDJsRjB3WmVEam93NXZSclpUMjVaVlVtaFozbkVJVDdTakNxeUNJVTB2ZnZwWlM5eWxOQUJfNG5MejdrOXlURFdtTzVlU3JYLTVNRC1XTzVfcy0yRHY4Nk5WQlBRRGpBTk1Ka1VOR29SQm9hWUZVenF4VHE0RzRESlFvTzhwc05ja1I3eW8ycGhRRGRrd1FHQ2lRTVdtcUVPLUZoRVRUT3N0X21YaXh3LTlUZzdLY3lETNIB8gFBVV95cUxNdW0yQlEzOGdoc2wwb0I3dUcyVXZ5Z2UyTkYtaHY0Nmp0aGg2RElZd3NBN2o0OEdsMWZBRzVXR3M3S2hPa1NFM1N3QzlpLUpZXzU1RzJjMmZ3djRzS1pzMzdEUkFCaElnb2o1MkRrbWhkcW9wLThRbENMZnp0THdlUklnTzhyaF9CcUNKc1pUT3MwSzdZa043aU5ZalJsM3UwejlBZ1Vqak0zUE5pZmY5T1VxalZzOXhpYXZCVjNkNk41MERkNGJOSmliSUJkcVR2T0lvUlgwUkhGeVoxS3gzS1pjX3QybEJaNTd2Q1VlXzNQQQ?oc=5",
       "source": "Diario en Positivo",
       "published_at": "2026-12-20T08:29:52+00:00",
-      "score": 68.46,
+      "score": 63.05,
       "corroborating_sources": [
         "Diario en Positivo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "82042554a879bcdf",
+      "title": "¿Estados Unidos gobernaría Cuba? Opositor en el exilio plantea cómo sería el futuro de la isla tras una eventual caída del régimen - La FM",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTjRPZGFVTXFYZFlNNy1TQ2paTVIwNUpMMHNDUUNuN05aekUtbW95SW1zR05vdDVoR0Jxd1VWU1ZDcFJ6TmI0ZUllMjFOTGtxUXRvOVRKX2RTREE2N0NQREczNGJDUnB2UGI1MEVZbmtNNDV1SnlmWlZ1UEp3MlNlNUVUTHBMNEVNTTNEbmNfMTJrOWVZQmJpdTh4UmM1ZlVpSUJTbWlSVUdzb3hrZFFXZNIBsAFBVV95cUxNSnpKNk0yYjRQeGtHOVQyQ18xaDcwN09POVJrVGpxaUNxNnY1SGhNUldWZXMyUnN1dXJBYUJKTEVnU3JBYVpOV2RVQko5V3RuODdEMUpoQjQyVzlWS25Gc3VHTnFMNTNwcHJjSVc1em5xUEhJQ0UtSmdSNnJVT3E2elpBT29ESzJWa3RvdHpvcFhFblZEaElkVWNQZlMxVWloaWV1dDNlempIRE5CZVNzbQ?oc=5",
+      "source": "La FM",
+      "published_at": "2026-12-20T16:06:03+00:00",
+      "score": 62.71,
+      "corroborating_sources": [
+        "La FM"
       ],
       "signals": {
         "source_count": 1,
@@ -101,7 +176,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1p4a1h1MXFRaTAwc3F4Q3lteWYtcDNGV1d0NHFRZ0xIVDM1ekZONTdpbDNKdUJnbTBScV9GamtuYjhkQk12Ym9LNTMtU1N0WHhNSmUwRDBwV3FqMTNuWVIyUFdXS0pBdzg3NGw3aC03TVdkdkl0U1Y2RG5fcmRncFFDb2tkWUlMUloxb1BOTVQyTXVXcGFDTmVERURseG15WnJCZVlXV0vSAa4BQVVfeXFMTXNVUzFIc0IwYmU3TXQ3WXdBdkZrZVZocnM1aFp1MkV3VnVSWWc0U2pacEJ2MXJmWm9fX3hyZ2lmRjlwX25DZnF3YUpuV2M0T2FyUVdCb09hYTI2Uy12T1BzRk9uRzVOVS1VdmwtQWJ4YklNNE5UVXRlWGh5ZmU2VXh2eHpzQ2FmTVZtTkNjZkp1UGd4MGhBeVJieG1RcU04RG5HQXk5WEc2SnBFTVJR?oc=5",
       "source": "Excélsior",
       "published_at": "2026-12-20T08:04:15+00:00",
-      "score": 68.01,
+      "score": 62.66,
       "corroborating_sources": [
         "Excélsior"
       ],
@@ -116,7 +191,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNREdraUtPVUYxSjJEU3ZPWW1hRU1lczJYSkhVbmFkLTN2LUlsMEJPVDd4RGlFazR2WWNQZkwtZnhNUGsxNXNYQjBfQ2VoeUYwLWpKQWNfTTJTZ3hOcVRKS1BJRXZ0SHY4d1lQWllqOE9GWlVKTEZTQ1lIOTdxSDVfVkJrMmtvVllDYW1WbmxzQjdDQWNLUjN3RXA4RGx6akFPSEFWelJrSk8?oc=5",
       "source": "El Periodista",
       "published_at": "2026-12-20T14:31:12+00:00",
-      "score": 67.37,
+      "score": 60.98,
       "corroborating_sources": [
         "El Periodista"
       ],
@@ -131,9 +206,24 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT3REOV9lSnlVaUJnOTJVVlQwMEcwa21wRzdZT3g3R3ZTRXpuVEtHRWJpamdpUHF0cWRZTmQxeXJ6X0dHTUhjQndCM2c2Y3o5cENINEVLR0pYeXlpME9tWE1OWEhhZ0hlLXBUZ2RIVXNhMkVJQ0hsenBaOVl0NnhiVWVIZWlHVW5GWlRWWHQ4ckN0cmJ4M2tXNjRrRV9Xb2d1X3Q0Yk80UE5oUE93?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-20T11:20:15+00:00",
-      "score": 66.57,
+      "score": 60.72,
       "corroborating_sources": [
         "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "37d3b816dc4fd311",
+      "title": "La reconfiguración del orden mundial: la cumbre del G-20 de Miami - El Diario - Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnVlazVpNlZiOGdTN25SQ3JGOXFYNDV2WkoybjRWTTVYV0ZsZDJBQWUtNTZNcHFuS1BvUkxacmREMDRNaEJRUHRTVnFMa1J6NTMzb20zbkVlLV83d0NqczFtSFlUcmZKSm9aLUlvTzhNU0RZTzV3SDRNYWZza3pWY0xTU2VvNm15RVdsVlJsUV9obXJaM291Z0xvc2NHdFBUOFZfd2lEazJVczUx?oc=5",
+      "source": "El Diario - Bolivia",
+      "published_at": "2026-12-20T13:31:13+00:00",
+      "score": 59.93,
+      "corroborating_sources": [
+        "El Diario - Bolivia"
       ],
       "signals": {
         "source_count": 1,
@@ -146,7 +236,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUDFpdHVVbHF5bHRiRnAyeXlPWXFKUEFkRDE5ZDVublFhMXRtOHZ3Q1pSYi1STmNhTnBVSlVFZXBLeWE1M2praEtkWFNGQ2tET1E2anBRdEdTc0NhSFdvaG9jSHFfeTlmM0EtenBJVmlBd1ZmZDVxeHRhYmNHRENOOFVacTZPVWZOU3F0aWd1T3IxcklkMVVyVWJvSGdLTmc5dlJkdm1HS3DSAa4BQVVfeXFMUDlXaEJFR1R5MEhVSDdQRFRFV0tNVjFsbTNsekdrd2dVU3dGSUJfVW52VU42RGhXRGxYNldSOVdmQUQ0X1NOdVo3ZWpEeFdYYU5oTXdZZ0JuRUl1bG9FZjRQcm9JdjNwdWE1RGpSbC1DVjF4aVZoM3NPNVQ1X21KLWFWTGk4dzBqeUJCMDRaSGNSaFJYd3hVb282WEs4TWRCQml5aGtRdDVuTDBoZzNR?oc=5",
       "source": "Europa Sur",
       "published_at": "2026-12-20T11:39:39+00:00",
-      "score": 63.94,
+      "score": 58.04,
       "corroborating_sources": [
         "Europa Sur"
       ],
@@ -161,7 +251,7 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY1pYQ3RqREs2a3RHclAwcE1UcmlSVU1ncVh3bmRZc2l0TzROb3ZQY3RoeDZaVFY4QUlSUFFjMkdyM0x3NkIwSi1nQTBLMVZxdlB0blA2dlF6cGxlTmtFOG41NEp4S1p3MDQzb3NCZFRMd2dvTVprM0NwcHpPblFHNE43MmlsVnhrUC1IS3h6UExFY0hSYlp3RHNjd05PeHlXclgyMzdqN0FEZzJuVk85cDR2UmdzRXhIMUdXdXhjZXhaVDZLd2pudDU5c0ExbFU5R3YyNVhxLWNXZ1ZWT3pWeA?oc=5",
       "source": "Perfil",
       "published_at": "2026-12-20T09:03:10+00:00",
-      "score": 61.05,
+      "score": 55.55,
       "corroborating_sources": [
         "Perfil"
       ],
@@ -176,24 +266,9 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRXZaWEFaM2U2NDFPQXFMVG5lWGp3TElkLWhQcVBRSG5YVDItRVpJczEwaDlmNkl0OXQ1cHJ1VHR2elJNZUxqTHNiVVF2MUM3TG85ZlFQNmhhTFZaTmtJMTQzeTRZeUNNeDZ2QjZnTkY2UWFsNmU3SzllSkVFSFVoeVpzOUFma2NJSGtIRTJQeFhPOGhwclhZ?oc=5",
       "source": "The Japan Times",
       "published_at": "2026-12-19T22:57:00+00:00",
-      "score": 59.61,
+      "score": 55.46,
       "corroborating_sources": [
         "The Japan Times"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "6bd1b1d4e074eff4",
-      "title": "Del “Gran Reseteo” a la “Iberosfera”: así son las ideas y los socios internacionales de Vox - EL PAÍS",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUW50NVZDSnVoLUI5OVJ2SWd2MVBzWFFac0ZKcUIwbFJqUmU0Rm1EMUM1ZHVWY2E5Rk5LdHpPTzVYNWFKNU90VDU4OWVzSkVpblNHTkU2dEpOY25rR21Cc1l0OGNaVVBaWmk3a25neWtlZ3VhNFFHbl9QWlN1UEJzd2M2aTlNcEVIU3lMR1d2aGdfbVp3RWZhN2x5RnFDblplek5ld3ZsTHhXQlowSGxMeGVGWlhETnRiZm9pdnN4Wlg1cHJLYjNB0gHbAUFVX3lxTE9aUzRuXzN1ZjQwVkdsdXl1N21xbkxSOHFmaUFuckp0NEFiY0g5YnlBVmVwcVRwYUJqU2FPcURpUVVqNENuNUtWdlVOSk1ONUtiRXY5ZWRuZHJZdmZZak1OTllCVkExYXpmbXhQMWJWQ2FHSTFzVWhOcGdVVlY2VmdYSXhPMDNIZEtoNlJUWXp3S1BEdFM0NDFyV2s1eU9QZmZFVUhBR2pRT1ZDWktOLUt0RmNaTjNKMXNDNUVCcEtaZ1BQRGpYU1FBdm5wdHdPTGhjam9tNUVIdnhvcw?oc=5",
-      "source": "EL PAÍS",
-      "published_at": "2026-12-20T04:30:01+00:00",
-      "score": 56.46,
-      "corroborating_sources": [
-        "EL PAÍS"
       ],
       "signals": {
         "source_count": 1,
@@ -206,7 +281,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQmYybUR0Z2JzX1VnSFlpLWV4b1RiTWpmX1pqXzhJZ3hzeXZ4RlNnLVlnanMya3ZKb1FUcDFZRUp1UHdEZ2dRa3c0Ui1ZSW5mZE9jaGo0dEIzTC1lY181WDlFMEI0LURfejg4U0NqWlljZl9GQzVyZXRFUzlWRVdIQkdtOHFreGZJYzRrOGExYmh6RjJ4NnkxeDRQVmZ0Um1SVW9Yc1BLMW9vQ3lldWN2cEFINEVPVk9veDBFZHBCMHMzMnJDMlFrbWFYeV9hUTVTRl9HNDF3SlVZUjhEQjNwUllxbGowSW52ZkZKTmRRQkc5dGtmR2Q0WmNVMHVpczZQOG5lZkpwaUM?oc=5",
       "source": "vanguardia.com.mx",
       "published_at": "2026-12-19T18:11:01+00:00",
-      "score": 56.0,
+      "score": 52.36,
       "corroborating_sources": [
         "vanguardia.com.mx"
       ],
@@ -216,14 +291,14 @@
       }
     },
     {
-      "id": "f05f49cbc67a7249",
-      "title": "Balance de 2026 y perspectivas para 2027 - Últimas Noticias de la República Dominicana",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZE93dXZxVDlHcU1TR2RMMV9YT0x6LXpiamRBUzhUbFhub0Y4MC04NUtwVnJCMjVKdHRZWnVRRFZha0tGUlFJajdHelRpUVBWNEdIaVA1NTVpelJaWm9oUXB4U0lsUmw2V1JqM2l5QTExY1ZFNlpxMy1mMllHeVA0S3J4SF9CTUZHTlFz?oc=5",
-      "source": "Últimas Noticias de la República Dominicana",
-      "published_at": "2026-12-20T01:57:58+00:00",
-      "score": 54.15,
+      "id": "6bd1b1d4e074eff4",
+      "title": "Del “Gran Reseteo” a la “Iberosfera”: así son las ideas y los socios internacionales de Vox - EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUW50NVZDSnVoLUI5OVJ2SWd2MVBzWFFac0ZKcUIwbFJqUmU0Rm1EMUM1ZHVWY2E5Rk5LdHpPTzVYNWFKNU90VDU4OWVzSkVpblNHTkU2dEpOY25rR21Cc1l0OGNaVVBaWmk3a25neWtlZ3VhNFFHbl9QWlN1UEJzd2M2aTlNcEVIU3lMR1d2aGdfbVp3RWZhN2x5RnFDblplek5ld3ZsTHhXQlowSGxMeGVGWlhETnRiZm9pdnN4Wlg1cHJLYjNB0gHbAUFVX3lxTE9aUzRuXzN1ZjQwVkdsdXl1N21xbkxSOHFmaUFuckp0NEFiY0g5YnlBVmVwcVRwYUJqU2FPcURpUVVqNENuNUtWdlVOSk1ONUtiRXY5ZWRuZHJZdmZZak1OTllCVkExYXpmbXhQMWJWQ2FHSTFzVWhOcGdVVlY2VmdYSXhPMDNIZEtoNlJUWXp3S1BEdFM0NDFyV2s1eU9QZmZFVUhBR2pRT1ZDWktOLUt0RmNaTjNKMXNDNUVCcEtaZ1BQRGpYU1FBdm5wdHdPTGhjam9tNUVIdnhvcw?oc=5",
+      "source": "EL PAÍS",
+      "published_at": "2026-12-20T04:30:01+00:00",
+      "score": 51.63,
       "corroborating_sources": [
-        "Últimas Noticias de la República Dominicana"
+        "EL PAÍS"
       ],
       "signals": {
         "source_count": 1,
@@ -236,7 +311,7 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYzNmRm81RnZRNEg5ZERUME1YTWFaakNWVUxwSURpWkU3cHBSUTJwWU1ReEVQTW1lSFhlVWRTcmN2eG16aldPWDBkc0Ryd0EtWlJ2REZweHl4bUkxX2JKT1dSWlRnckNuekRSNEhYd2s2N0lwYndEalRzZkx5LU9PNGFUQdIBgwFBVV95cUxNRFFrNVVuV19KUF82VHQ4bGJ4Sm5ObzB2LUdZUWlGQkVkdE1taUZtSjIwOXUyQVlhenV3UGRpa1A4Rk9HU3ZXTGoxN3pJTGJ2S01xeTJXSUpqS09ubHY5Ni1laTBBeXJ2MnJ3VTF0LVZQcTg2cUdKVlRDREVuS1hpZzJHQQ?oc=5",
       "source": "El Mundo",
       "published_at": "2026-12-18T22:24:01+00:00",
-      "score": 53.21,
+      "score": 51.11,
       "corroborating_sources": [
         "El Mundo"
       ],
@@ -246,12 +321,27 @@
       }
     },
     {
-      "id": "7f9a8804c72600cf",
-      "title": "Lula passou 173 dias fora do Brasil em 4 anos do 3º mandato - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGl2aTR4S1AzcWp5enNaSkR5REJJeEJRX3doakVxY0hfV0I2NU1QWnZQMmZJZE1uX0RLX3JLZXktdm8yc0JCdUE0SVRaMjRBSWt0M25qQWlKVDkyUERSODRsYkhXdlQ0M2t4a3RxcXlWalVDWEVSTlZEWER1QVNyRlFmU3VZOVlhRHZ2Sk9STDkxQU9Xdk9xcklvOHBmQjJzcG4taA?oc=5",
+      "id": "f05f49cbc67a7249",
+      "title": "Balance de 2026 y perspectivas para 2027 - Últimas Noticias de la República Dominicana",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZE93dXZxVDlHcU1TR2RMMV9YT0x6LXpiamRBUzhUbFhub0Y4MC04NUtwVnJCMjVKdHRZWnVRRFZha0tGUlFJajdHelRpUVBWNEdIaVA1NTVpelJaWm9oUXB4U0lsUmw2V1JqM2l5QTExY1ZFNlpxMy1mMllHeVA0S3J4SF9CTUZHTlFz?oc=5",
+      "source": "Últimas Noticias de la República Dominicana",
+      "published_at": "2026-12-20T01:57:58+00:00",
+      "score": 49.64,
+      "corroborating_sources": [
+        "Últimas Noticias de la República Dominicana"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "b032b32a1fa31685",
+      "title": "Governo prepara nova política de data centers para 2º trimestre de 2027 - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFEyZnp4Z3lyWWl3NEo1Tm1oVXBUWTBjY0JUUHJQWjFrX3IwWEJrTHMxTWlSVm9NZnc1eXhOa1Frem82R2pqb282MmFnZUpwMEw3MUVGM2hlUjd1eW91Z2pibzRvT3ZuSU14Rl9NNXNnWlNhbHQ5cnQ4aGZmZUc1LURnSWJobEJNc2J3STNiV2Foak9MelZTUGNMOHVQYWc2SWJCYzh0WnN5ekFHTWx1alNvQS0?oc=5",
       "source": "Poder360",
-      "published_at": "2026-12-19T17:34:12+00:00",
-      "score": 50.56,
+      "published_at": "2026-12-18T00:54:07+00:00",
+      "score": 48.43,
       "corroborating_sources": [
         "Poder360"
       ],
@@ -266,22 +356,7 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVWlvU0d5akFkRjhvc3U0eldfUE0tNFJ1T0luZVdkYTRBaFhXcFhmeW9HRWtwcG1idFcxV19TS2FCdjlESWJON0ZqaGgzUXdvcU8wMmEyVUZFMk5Oa0tzLWFmNlBKdFJsdUVvYTBvOHpRb0lzcE54Y08xQ3NfMTdIYXp1WW1GQlpXUFJEU0RfQm9KZ1pBUC1XUzRLd050cGhOd0NiYVpsS3l4b1ZxZU9r?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-19T16:32:07+00:00",
-      "score": 49.85,
-      "corroborating_sources": [
-        "Poder360"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "b032b32a1fa31685",
-      "title": "Governo prepara nova política de data centers para 2º trimestre de 2027 - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFEyZnp4Z3lyWWl3NEo1Tm1oVXBUWTBjY0JUUHJQWjFrX3IwWEJrTHMxTWlSVm9NZnc1eXhOa1Frem82R2pqb282MmFnZUpwMEw3MUVGM2hlUjd1eW91Z2pibzRvT3ZuSU14Rl9NNXNnWlNhbHQ5cnQ4aGZmZUc1LURnSWJobEJNc2J3STNiV2Foak9MelZTUGNMOHVQYWc2SWJCYzh0WnN5ekFHTWx1alNvQS0?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-12-18T00:54:07+00:00",
-      "score": 49.58,
+      "score": 46.38,
       "corroborating_sources": [
         "Poder360"
       ],
@@ -296,9 +371,24 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXFkcFAybThTMFYzS3MwcFM2YVlwRnVza3c0NWthMlExZHdZTU8wekNQcUNCbHk1UzlacjdxVHg4VFRhNFoxeXJNMXc5LTZhVm5PV2dhRzAtaEo1OFdUMlRVU3dEVmpQLS1ITW1TMXdkVVpwS3VPU3NCUk9xclNMd3R0Q0h3cl9Wal9HNVZxWXg4ZTk1YThIX2Y0V3lVT00xMWNOajZ1SzRoU0EtQVZ4RzlqRQ?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-19T15:03:42+00:00",
-      "score": 48.88,
+      "score": 45.54,
       "corroborating_sources": [
         "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "b0f2be1e864e73cb",
+      "title": "Trump administration bypasses Congress to advance nearly $7B in arms to Israel - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNkNXT1B4aktrNlNhZFpLV0FXOF9QMWllS3VLejZ4eEhWTjNwb0x1d1dnaWZKX0FtUkVUZnNDS3puVkYwQ3U0Z0pwTUw4RlRhcWVmYmVzVEEtSTE5WG5mQzI2bndBLUlaR2s5TWs2YUFzdDg5dTFneEhCRnNUd2t0Z3NvaDJVWkF1TmE3N1JSNjZXZTE2NHNGRXMyVktfU3JLblQ4WmFjN2pHVEVwTlY5cWlZMEh2QVVDNTU2cjdzekU4LVhFLTVkamlsVXJ0eEREVnc?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-19T01:57:16+00:00",
+      "score": 44.42,
+      "corroborating_sources": [
+        "The Seattle Times"
       ],
       "signals": {
         "source_count": 1,
@@ -311,7 +401,7 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPalpMSU5jQUFrUlIyMjZ5V25MZTQxRDZocTNJVVJXVEhvT2VpWXcxVHloVXI5SUZmSGtWOXUyX1JiWVc4R2l0YmcycDIyU1JlWm0tTW1xUWJrV1UtT25Qek5xNmg2T1F4MlVPWlZ4UWxBUnNoQXMxR2xGdzZ1UVpzaGpRM2hmQ0JxSVpkYVpoYTdzazhBSmgxVWZLeXVpcWFCaXlEdDloa01UMDdJem5CeWpiOVV3VUZxWDdFd0U3QTVUWEZCVEJzZWp1YUM?oc=5",
       "source": "Blog do Gustavo Negreiros",
       "published_at": "2026-12-19T12:04:44+00:00",
-      "score": 47.02,
+      "score": 43.95,
       "corroborating_sources": [
         "Blog do Gustavo Negreiros"
       ],
@@ -326,99 +416,9 @@
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTkxmWHJGMDY1Q1UwSVJIcXdJYzIyYnZ2ZXptZ1RmZGNhenNMZFp5bHNxUjg5RU0yNnRXazRheXVPSEZxMEREWWs5N3VkcEQySTMyZmFEeEFCRm5YRl9qZk1BemNvR3ZnZFZVeXI1aDlCZWJsNGpfZlR6bWpicjRuWXdqZ3Jpa0pOS2hsY0UyRjZPclFhV09mUHVoRXZTX1dEV1Q2WHV5MkRnMDJwbk45enEzajZJRkkwVHR0MUdtS2J2N05nLWhWXzBTU0lTOURld0pkWDNyeFZmbFNRQlcwS2VwX3EtSjFSNWc4bXhTV0c?oc=5",
       "source": "elconurbano.com.ar",
       "published_at": "2026-12-18T23:32:24+00:00",
-      "score": 45.68,
+      "score": 43.52,
       "corroborating_sources": [
         "elconurbano.com.ar"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "af66ce3afe962165",
-      "title": "Filipino political dynasty on its knees after impeachment trial - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbzZSVEdmWjlkOU41RVJSVHYtZE9mOERCMzZOd0syX3I3ZERtbjJHbmRDbzV0ZF9IUnRyZDZYazdnR0J4VFhfWWdRd3FZdm5RbmJ4TlY3SkhtRDZKdEhSUVQ1VGVJRFB0WVB0T0JFaklUNmdKMWZONkltd1c3eS1fZXgwUHlrZlFNZURz?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "published_at": "2026-12-18T19:13:57+00:00",
-      "score": 43.97,
-      "corroborating_sources": [
-        "ABC News & Headlines – Australian Broadcasting Corporation"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "1d80cb1a26d5e904",
-      "title": "Lisa Nandy's £25k business class trip to World Cup and back in one day - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EU0tSNFBYeUxTSm5HQUtOS0IzVzVFNXVaZWx2bTFRME5vSThUelZFMEY1a0lNMHRWR0ZOZ3FTd3RoVlNMd1BUdWJ0RlJrckhGakU0ZFM1RHMwQ1E?oc=5",
-      "source": "BBC",
-      "published_at": "2026-12-19T11:30:36+00:00",
-      "score": 43.68,
-      "corroborating_sources": [
-        "BBC"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "abd019f3f7a1a963",
-      "title": "Francia y Alemania, ¿hacia una estrategia común frente a China? - Política Exterior",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOW4zNEJpRHhOVER1eFJWaUhIZHZCY2RDbzh3bGtpU3Q5dG1lWnZ6NHRtdXNkdFlnT2VpclVSYnZCU0MtcjNYcjNnVHFkUEljMWJwNi1KRG1Ea3o1cTZCWVhyTkloQmJGR0xSNXpNU05ONENTY1IwRVpmNXozNVk5MUEwYS1NWTMzaVVVMHVFdDdZRHYwMzhIN29R?oc=5",
-      "source": "Política Exterior",
-      "published_at": "2026-12-18T13:43:38+00:00",
-      "score": 42.05,
-      "corroborating_sources": [
-        "Política Exterior"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "fdc6b520321df985",
-      "title": "Deputado Alemão Alerta: Europa Excluída da Política Internacional em Recentes Cúpulas do G20 e APEC - Repórter Maceió",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMTZEZkNPVnBaSGFyWEhoZGw0aUs0YjZ4TXdUdlFnR2tJMmVkdmFUMkRrUTFHR2NnYk9kWDc5Q1pRbkYzemtUdjEwUDUxd2xCLWpHWlFENC11RG11QnRpM19tbmY1cVRhaTI0ZnZPLTNUQmlBTlJLbmxzRzkwX2kySW5LWjdNY3FfdW0zZ2RrLVlJcXR1NUUxWnpkY0xTTlAwaEVxVGtTTXdDRl9jaHRlVTRobE1pU2FQNVdhVFd3Y0xBOXo3RV9XQQ?oc=5",
-      "source": "Repórter Maceió",
-      "published_at": "2026-12-18T12:40:00+00:00",
-      "score": 41.72,
-      "corroborating_sources": [
-        "Repórter Maceió"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "cf6536e9598550f6",
-      "title": "AI makes it cheaper to go global. Politics makes it harder. - Georgia State University News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWx6LWJLeXJrMExwQ3RhTFVnSVBic1cyT0paYTE5eWxYZ3h0R29iLTN2TjlOZ3R0VWNiTU5PZFNnMlZ0MGpRclptdFNnSDN6YWlGMkhZU3FiaEJBTzV1R04yT2FhT0ZKNWRuRkhqMUNmcEY1WlNxVGllclhtZi1qdHFNbVppZ0VvVnN3QklDS3VDRTAz?oc=5",
-      "source": "Georgia State University News",
-      "published_at": "2026-12-18T12:13:45+00:00",
-      "score": 41.58,
-      "corroborating_sources": [
-        "Georgia State University News"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "a847c22ebb22fa59",
-      "title": "Relações com o Sul Global, América Latina e política internacional pautam debates na Coreia do Sul - Fundação Getulio Vargas",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONUlPRWZRRHVZaVppQV9DdVNQOWc4b0d2TDAtUEVjbTV4a29qSW1SNjdQaDg2LXRuRGNOMEkyOUgzTlFaRGRBUHVpaHJ2YjRsWHVpRzBob2xlZk9BWWpjNDlYM0RaZFAtTks5Z04zb1BTTXA1V2lMVG5uNE9jTDhUTTRBZnhNVlkzQTJCbGhoeDFhMmdQVm9ZUllVcVhTdnBEWDhaSDdRd01sTWF1Rl90X0NBMTBXNGZIZTh6NU9B?oc=5",
-      "source": "Fundação Getulio Vargas",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "score": 41.51,
-      "corroborating_sources": [
-        "Fundação Getulio Vargas"
       ],
       "signals": {
         "source_count": 1,
