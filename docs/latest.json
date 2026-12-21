@@ -1,19 +1,64 @@
 {
-  "generated_at": "2026-12-20T23:38:47.628786+00:00",
-  "next_update_expected_at": "2026-12-21T03:38:47.628786+00:00",
+  "generated_at": "2026-12-21T05:47:37.646410+00:00",
+  "next_update_expected_at": "2026-12-21T09:47:37.646410+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
+    {
+      "id": "fafafff0be552afe",
+      "title": "La nueva política exterior de Israel debería comenzar en Siria - La Voz de Galicia",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUXdfMFpmMjd2R0NZcjdsZ0Y0LXlfemx1SElvWWJlQV93ZTRrOXl3TlhIU3BHcktTMVdkN1A1OG54LUZiWnJtM1JTSER2UXMxTFdTNnh5UEl1MnJaeVhZalA2dGRlTzBaUjVvMjVjV2lzMFJQYVlQQnRlTFE4WWJ4R3lwQ2FJcDFSUExUbUszeExGTHc0QlVtbE1wS2x0eGRoRk1VZ0Ntak9MSG05Sk9faVlURm9kOUFfTjQxVVpfTlZob1BmZjJpMHRCWExBQ002Nk5sTjNYZkY?oc=5",
+      "source": "La Voz de Galicia",
+      "published_at": "2026-12-21T04:02:23+00:00",
+      "score": 73.34,
+      "corroborating_sources": [
+        "La Voz de Galicia"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "ec8dfd46d689c15c",
+      "title": "Venezuela, la primera gran prueba de política exterior para Feijóo - Artículo 14",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNamFsbFJHQjZDZ24yS1BmTXAyZkpaRHFNNWZfSi1EVi1uR2xhV3lwSEZZeWhZUGIwWFdJbGdleGcwM0IzWFpEbTFESU92V3Y2cFBXdHRRdXM1d3A4WHNoTUEtRjRCUXE2XzdqV0NLZGlWVklzcHBGQlNUWlA1UVFEZmd0TFhZRzVQaWtDM2xjbWdIb1M3SWM3R3Y3dV9HRU1FX1J2eklQbG9jeUt2QjlpZlpXSnIteFgxeG5mZG42MVFmR1JiVF9CckljMA?oc=5",
+      "source": "Artículo 14",
+      "published_at": "2026-12-21T03:10:00+00:00",
+      "score": 72.31,
+      "corroborating_sources": [
+        "Artículo 14"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
     {
       "id": "30be43620ad595d7",
       "title": "Diplomacia en llamas: la disruptiva política internacional de Milei - Agencia Noticias Argentinas",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjhkZ3BPQTN0WFdFd3A3UkdWZ2wwVURBR0c3aU5mTWo1QWxkLUpUN240RjlEUm01WEFTb3I2N09ucjZYWkFKTzZ0OWVhSjRxaWVCQ3hPdXFuNkVjMDdTRC1zM29LQW9PN1pROV9SOGQwSWFmT25NUG81bU82NktTQUtBWmtFV25JVklQdTV0MWdnRkN1Wk9LLXVyaWtWbFdMcDQ5WlItQmk1TlYwOHpXVnFVWVVVbjVUYTZteU83a0hBbzNMMHctTkd6LVY4UdIB3AFBVV95cUxOMTJJRk51ei1yME5uMzVrWjJZeTQyNU5QUl9zTGNfY1JHUVJSRUxTdTBQMVhBcmFmbjNYY3NqMmhnNERkSGY2NG9JNk5PQmdxM2tUb3RXMU1na3BCTXhQN1ZXa1RJUFBaVTBaT2RVckpWRm9OQ1hQQzg5aGVJc1JuaU9BSW5XdVdWVzM5ckU1ZUxOclhWQVltbEFfZUFqT3pXNVVmX3Z0TEx3WTdiemRNVzBzZnlxcDU5LWo4T2k4QzJJR0dYVXM3ay00aE1YNTVYeHBtWGFCanVIYkg1?oc=5",
       "source": "Agencia Noticias Argentinas",
       "published_at": "2026-12-20T13:25:13+00:00",
-      "score": 72.35,
+      "score": 67.03,
       "corroborating_sources": [
         "Agencia Noticias Argentinas"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "da20732c7af164a5",
+      "title": "A PATH TOWARDS ENERGY SECURITY - PressReader",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56YTQwclVNLUVnMHg1LUg5SzNtVFltT2dESl9ocHh1ZGNMTERxdkhZV2k2emp3VkFyR1BUZGhONTV6MHhYUnVxbWNDbER6aTJmTVpabmRsQWdTQjBhRTA1WFg3NnNQOFdwZHRGZXd1bVRGOG1JNHNtMEQ0WlVjSjg?oc=5",
+      "source": "PressReader",
+      "published_at": "2026-12-21T04:19:28+00:00",
+      "score": 65.68,
+      "corroborating_sources": [
+        "PressReader"
       ],
       "signals": {
         "source_count": 1,
@@ -26,39 +71,9 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWHprTHpiQzVfbUJRRHhEazlEb25MUkdDZGZpcFY5aGo5NVdxenNvcS1DbGs2V3dWUmlKaTN0MW5tMHJrdFJZWWRQSzNkSFJMSWJzc1hiZTBha0I4eUl5R1Q0NGtRbGl5VzVlbEJ5OS1Oa3JEYk5oY0NkcWpFUWwwcjlGcWNiWmpfVjBQMnlaOU1raFNPd1JqcHdaMndxX1ZqTlJQQllQa0VBOUpIZmRYWXZLUWZVUVpKSTlTOWNLQUNseWpMbVp3a09BNjNNQnpoTS040gHYAUFVX3lxTFBWYm8tOEJCQW5odmxsUzU2QTUzLTkxQnpRaG0teVNqUDRhWmJTLTZTSndQNTlyYjN5QmZwQUYtWGZ1TmR1a0ZpUll5MUpIbWkyRnlUS0ZBai1URHB4NUIxd2JxNG9Hc0pQUGpTeDhsdjFERFdpVC1ZX1pqc0lfNnJWSV85bDQ0bFJQM0VSRW9Ld09JZzc5SVNpZm5NYXZyanlGYzVEeWpHLVIxeXJ4UG53aTRYZ1NtajNFZnNSZjk5dXQ3c1FHTkdBbXpnTHZXU0JCZ0s1bXlzNg?oc=5",
       "source": "elDiario.es",
       "published_at": "2026-12-20T20:24:11+00:00",
-      "score": 71.6,
+      "score": 65.14,
       "corroborating_sources": [
         "elDiario.es"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "6ba295813694d6ae",
-      "title": "Off the Record: Great Replacement politics cannibalise the centre ahead of bumper election year - Newswav",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZnlZVGZRdmxVNG1QQXIyM2FLeFBzMlhyaGpocVlqTkVHaU1VTjh0SExxX3JZNWtlZ3RkTG5DRmVzaHplWXpPT3RvUkxpckR1LWNNZnlWcFRMa0k5UGZGX2txRjlZWUZxVXM0cnNiUG16TEQ4YmFlZDhPYS1IakZscXhUR09LdDg0VVhNT1ZLNDhJTUl6enFSUHMyU0wySXhzYXlpZ0UzY3Jqb0hkRldoVlJhZlZ5TFE?oc=5",
-      "source": "Newswav",
-      "published_at": "2026-12-20T12:11:30+00:00",
-      "score": 71.21,
-      "corroborating_sources": [
-        "Newswav"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "9f12edd995a004a5",
-      "title": "Presidenta del gremio diplomático: “Debemos cumplir con los lineamientos de política exterior que determina el Presidente” - Corrientes Hoy",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ21xV2diS3o3bnA4T3gxSDZzYlRzS3I5Rl9yWUpMdlk5a2NTNzR6dHNDS2Q2NFd6UTVsMVdlYXFBY05GNW9OUHNnOWg4YnJISVNzWFNWc1dHR2JBMFNZS1c0OHNxSU0xQ0dkVnZDQy1mc21WTzdoRUVjUkI0QnJmOWRkTjdqZlRNeF9ZU1Jya0Q1anVmVjB4WDUwTmVsRjYwRmRTLWtwY0xORUdySElHRUttZHhBaktBVVV0bnZkclFiWEdUdnJQVmlVVW5yT3pIOGRfTDE2d29kNlhjR1BfYWpQdUxQS05pSXlzUl9WTmZjZENib0ZN?oc=5",
-      "source": "Corrientes Hoy",
-      "published_at": "2026-12-20T11:30:04+00:00",
-      "score": 70.59,
-      "corroborating_sources": [
-        "Corrientes Hoy"
       ],
       "signals": {
         "source_count": 1,
@@ -71,7 +86,7 @@
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNXzNVNzBELTFTN1NGV1ZGeTBQTk8zVWFpQ3ZVUDVHTXpBRl8tZGNzZXZPRm50RkRxOUFRNVk3eWZXVnFXZ2dpaUd4bE9POWFzczk5VU1LSjVRYTd6LXZsUExuaGsxVHdwMTJKVGJhT29IbmE4U1QtTlBoOUlyNlBzUktuT1V3R0Zic3BsTDVBU1FQNUxMd1hiRWN3U2sxVUNieWFoRTFWZ1RqU2M4VWVNbDBNOFlEVGVQNFBCZnJCOFp5MFhUbWFaTGdWY1VuX3l4dXRDTS1EYzVmWmFycVFTeUxBV2RPQTg4ZVhjedIB8gFBVV95cUxNd3ZnVW1Kck1XVU5wLUxwUmxCOEFDVjBYWDN1ZnUtcm9PSWphLUY1OWpCbUprWHB3QWdQQ3hmV1NOMF9hd042UzFlUzdGaUxPSGtvRWxiT3BfanZHUlI2VHRmSHVhWUJweVZSOFVZTlhXUjBNVkxMbllKUFlSX2ZHcFBvZkhiZXg5aEJyYk5pcmtUZ0luV0tiQU8zejBsTmY4OEFKSW52WUl0TXhFWXp5MU5DdjE2cHZKUkNQTHRBWHVyS25kdHo2RmtxV3dINjd4d1FWNUdvMnZNanZmcGZtaWZIQU1EcjEyU1FURVRnSFJsdw?oc=5",
       "source": "El Debate",
       "published_at": "2026-12-20T18:13:04+00:00",
-      "score": 69.18,
+      "score": 63.1,
       "corroborating_sources": [
         "El Debate"
       ],
@@ -86,7 +101,7 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWotOXdKeXZEMi0tWnFyMmh6bDQ4VUE2WHJtNXhRZFBPS2VpNUt4TU54T3FGOEZOSkJ3VDFKSDFkV0JjcmFKcGl6TkFMeTJvS18zMF9LZ0o1cHh5NHNZUTdRUlFkUVlnQWZQeGpJV1J3TlR1Nm00NHZOc1VKdHo0RWlsOG9tWnFJMkVLY2dYaFZtMk5XNHJ1Wl8yOElXR0xBNUlRUFhxaG1Ec001OXduTThB?oc=5",
       "source": "Diario Jornada",
       "published_at": "2026-12-20T17:59:00+00:00",
-      "score": 68.93,
+      "score": 62.89,
       "corroborating_sources": [
         "Diario Jornada"
       ],
@@ -101,7 +116,7 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHlPRFI1NUtPelJFVFRXb3hkbHRTR2FRdmRFZkFfR3lIdXAyekVnNy1UNnlxN1hOanRSOGtJQjR0V0JyRWJYbVBiLUVJaElSYWNEYW9lcjNqN3poR1dUY19kcTNLWmJxOGxkdFhaTEZXU0pNV1ZLMUQyVnBGbHJITnN3VURvdTYtSkh4UUk4amV2bHJWM3I3N24yVmdXMDdKdV80XzRMZThiSzVpNy0tTmYtdw?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-20T12:02:47+00:00",
-      "score": 66.08,
+      "score": 60.96,
       "corroborating_sources": [
         "Poder360"
       ],
@@ -116,7 +131,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaUFCZHVNWWMwNy1DWEN6dExSVElQRnZra1VRTG01a2J0ekJRUkZLV0RtTFhmVmg0OHBZUXNlT1lTQlNaR04ybFFXZ0VWNUVsZEpVVzBMeVo2bklJdVJIQW5QbXNyZU9yNERiZ1Q1MkViMTdzZlZLaGx1S2RQTTR4QVBVZTlHZEdybWYxb2RXbTlVZnRPTVNtdEZHc0JtamktT0lTMkF6WW1CTnhMMENSdXBFdWp4T3dBTkI2SWhPenJJQQ?oc=5",
       "source": "The Seattle Times",
       "published_at": "2026-12-20T15:00:03+00:00",
-      "score": 65.87,
+      "score": 60.31,
       "corroborating_sources": [
         "The Seattle Times"
       ],
@@ -131,7 +146,7 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcFZPSDlBNzRfdFNTMVVRNlJ3WFlOMnZJMzUwa2pwTHV4N0psZC0tU19TRF9pWXFHOGFCNXJYNE1KZzFub2ZPYll3MFJDRG1BX2ZxTnVoQkdPa1VLcjJvYmdEMGwyUHlWZFBsVENwZDJueUduZWdEbUF2SlM4eVVLNEIzQi1fV3RZaE0ybl9LLUJqcExOWjVwR2Y4Z2RBNWlMNFFnSVNYc2Vib2FiR1NsVk0ydlJubUJUc3EwMVVKbFp0dlR4aUZteFNQa3dCU3fSAdQBQVVfeXFMTnJRTmpvMWt0QWNhYjZEc0c5aV9Pb00wZ3drUEJUbkNIRGxvYi1KZWtpdlctVmpreEVKcnpOOTlNZ0dhQmRaSnI2S0RzSkxfWlZIX3lVSjUySktQcGs3MHRjWUVjWHFqMUZlOGJjV2NJVkI4eDlMdXVGYnFYb0tWcUVUNFZ3dFR0WWZKT09FZF8zUTRqVVp3ckd2Ujh4UUJTOGhWaUpFY1ptLTRXaDFqNFBXZWdYQ2JTWGNRY21nSVVnN1BXWk5sSE1RWnVxUzZtczgxdXk?oc=5",
       "source": "Hoy Día Córdoba",
       "published_at": "2026-12-20T14:09:50+00:00",
-      "score": 65.06,
+      "score": 59.63,
       "corroborating_sources": [
         "Hoy Día Córdoba"
       ],
@@ -146,7 +161,7 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeE9uTkoyaldHZkpXUEJCOWxEZzZTaU9oUVVsQUNXWkZ2X2pRVmVWUjAxUms2dk9NWkV6UFhOWVRRWmUtU1lQSjItR2h3czNiWWJpRGE2dGlfUUV2bTZKQlBtWHlBT1MydkdjS2VrZmozaUZualcydzBLd2tYM3hXR3U5RWtWSkhHR3I5bFZ5SEZ3UmM?oc=5",
       "source": "Diario El Norte - San Nicolás",
       "published_at": "2026-12-20T14:05:21+00:00",
-      "score": 64.98,
+      "score": 59.57,
       "corroborating_sources": [
         "Diario El Norte - San Nicolás"
       ],
@@ -161,9 +176,24 @@
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XeU9QVzJHU2NuTHhNRU83UmZYZF9yclJIRW0xdmhxYWxWZzVHeS1uREpuWV9WamRjeDJIcThGSGd2RjBkTncxTGhhTF8yZzBXeDFyaWU3ZXNid2hwLW9BcWtGTXJlcmlxd1BNWTZhSS0teHBSLXVqeXJ2Yw?oc=5",
       "source": "PressReader",
       "published_at": "2026-12-20T20:08:04+00:00",
-      "score": 63.29,
+      "score": 56.89,
       "corroborating_sources": [
         "PressReader"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "540e9798cc380c27",
+      "title": "2026 IN REVIEW | From Trump's Nobel medal to Nepal's rapper PM: 15 moments that defined world politics - Open Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMHF3QThUNlBPN1AwTVBKWFNOeDJqWEJ0R09yYldPbGhURmxyMXNHeTI2LXFoc1h0bktILWN6MU1oVlR6clNjUjdyeVhvRURFSnNXU1RIamtJc3pMUXMxR19hd1RwREV4eDNsQ1BzU01YZHJndF9JRmJIRkRFdmE4RVpPY0tiZ05TZk10cWgxaWpITUYzWXJYZEUxYnNQazlrZlFCUXJZeGRhZUJDYzV1dGl2UTd4RHVkSTJMcGNZNHBLdU9uVGk2WXNlZw?oc=5",
+      "source": "Open Magazine",
+      "published_at": "2026-12-20T10:17:05+00:00",
+      "score": 56.65,
+      "corroborating_sources": [
+        "Open Magazine"
       ],
       "signals": {
         "source_count": 1,
@@ -176,7 +206,7 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN1pUWVF2SUl6bndCRWlydXFaeVFRNkNteVpTeWpJbTlVclVURXRJcHY2NkhBemoxcVJxdXVla24tZGNOX2wyV0VEOWVSWGRXSWZGdzAtd1VZejRWZ1lPX1kzR3dJQ2pUNVhKQ01EdFBTWngwdEktUnpVcWdMNnIyNjIxUmVFZDFBbUdIOGpTaGt1Y3pkLVhMSEZrNnFaaERmSUNLaUlWeE02MmdCYzR2dllZTkVoOXlTbkdiX3FjOTlMN0ZjUFJ0NDZFWdIB0AFBVV95cUxORjFEV0RteHNoN2RTS2o2bzVWMEdVdGRSUVNRMkNmaWRJYWdabWZRbzRGOTRSRFljazJmRU1uWmZjRkhGSnZsTzJpNlhvX2JRNHJ2VkNmbUU5dnpBc0MtSk1rMFBQamVnY0tVMlBUd0cwajhPcG82bjZoTXVNZnl5MjhZN3dMZ2taVU5udUVnWUlWTi1MM01hWnN2X3dsTUxLOXdZSVFLQkViNlhEMWpJOTFfNkFXZVF0dllUd0hwSW5kd3pNX1pXOUN0Q2ZpRVNp?oc=5",
       "source": "Estadão",
       "published_at": "2026-12-20T16:16:00+00:00",
-      "score": 62.14,
+      "score": 56.38,
       "corroborating_sources": [
         "Estadão"
       ],
@@ -191,24 +221,9 @@
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUWpvNm9HemozZmwtWUk2UDNZSFdoS3p3VVpyQWx2T0JZVUdrR2NSUERBbUR0ZHdES2lXNm5QNWtNUC1Ca0kydGZmR0lobEdQNmZoM0xheWJSRnpfeHBpcjI4d3RuYkk2elZNUEl1WlBRZFJzQk9LMTJMRUFNQmQ3R2E1QkxEaEpoUkNMTnJEZWRxS0pFY3ExNlVlaTlyd2RZc0U5RUxUYmUwaTl1MkxCMGlQLXNoa29pN1ZfNTh2aEhWcWw0NkZfNW5xYkF4Y0dhWWVuRjcwMFl5YWZwZ1NFa3ZveHVqZHBhUURFenhSaw?oc=5",
       "source": "Perfil",
       "published_at": "2026-12-20T18:48:02+00:00",
-      "score": 61.81,
+      "score": 55.64,
       "corroborating_sources": [
         "Perfil"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "540e9798cc380c27",
-      "title": "2026 IN REVIEW | From Trump's Nobel medal to Nepal's rapper PM: 15 moments that defined world politics - Open Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMHF3QThUNlBPN1AwTVBKWFNOeDJqWEJ0R09yYldPbGhURmxyMXNHeTI2LXFoc1h0bktILWN6MU1oVlR6clNjUjdyeVhvRURFSnNXU1RIamtJc3pMUXMxR19hd1RwREV4eDNsQ1BzU01YZHJndF9JRmJIRkRFdmE4RVpPY0tiZ05TZk10cWgxaWpITUYzWXJYZEUxYnNQazlrZlFCUXJZeGRhZUJDYzV1dGl2UTd4RHVkSTJMcGNZNHBLdU9uVGk2WXNlZw?oc=5",
-      "source": "Open Magazine",
-      "published_at": "2026-12-20T10:17:05+00:00",
-      "score": 61.52,
-      "corroborating_sources": [
-        "Open Magazine"
       ],
       "signals": {
         "source_count": 1,
@@ -221,7 +236,7 @@
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNThtTE5jOXN4QmM3UndqTWdUOFdDZ0FGTm5ZUnZrNUU2Yk5HYlg4VXRoVC1aNUJWbFdPZDJsRjB3WmVEam93NXZSclpUMjVaVlVtaFozbkVJVDdTakNxeUNJVTB2ZnZwWlM5eWxOQUJfNG5MejdrOXlURFdtTzVlU3JYLTVNRC1XTzVfcy0yRHY4Nk5WQlBRRGpBTk1Ka1VOR29SQm9hWUZVenF4VHE0RzRESlFvTzhwc05ja1I3eW8ycGhRRGRrd1FHQ2lRTVdtcUVPLUZoRVRUT3N0X21YaXh3LTlUZzdLY3lETNIB8gFBVV95cUxNdW0yQlEzOGdoc2wwb0I3dUcyVXZ5Z2UyTkYtaHY0Nmp0aGg2RElZd3NBN2o0OEdsMWZBRzVXR3M3S2hPa1NFM1N3QzlpLUpZXzU1RzJjMmZ3djRzS1pzMzdEUkFCaElnb2o1MkRrbWhkcW9wLThRbENMZnp0THdlUklnTzhyaF9CcUNKc1pUT3MwSzdZa043aU5ZalJsM3UwejlBZ1Vqak0zUE5pZmY5T1VxalZzOXhpYXZCVjNkNk41MERkNGJOSmliSUJkcVR2T0lvUlgwUkhGeVoxS3gzS1pjX3QybEJaNTd2Q1VlXzNQQQ?oc=5",
       "source": "Diario en Positivo",
       "published_at": "2026-12-20T08:29:52+00:00",
-      "score": 60.02,
+      "score": 55.38,
       "corroborating_sources": [
         "Diario en Positivo"
       ],
@@ -236,7 +251,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1p4a1h1MXFRaTAwc3F4Q3lteWYtcDNGV1d0NHFRZ0xIVDM1ekZONTdpbDNKdUJnbTBScV9GamtuYjhkQk12Ym9LNTMtU1N0WHhNSmUwRDBwV3FqMTNuWVIyUFdXS0pBdzg3NGw3aC03TVdkdkl0U1Y2RG5fcmRncFFDb2tkWUlMUloxb1BOTVQyTXVXcGFDTmVERURseG15WnJCZVlXV0vSAa4BQVVfeXFMTXNVUzFIc0IwYmU3TXQ3WXdBdkZrZVZocnM1aFp1MkV3VnVSWWc0U2pacEJ2MXJmWm9fX3hyZ2lmRjlwX25DZnF3YUpuV2M0T2FyUVdCb09hYTI2Uy12T1BzRk9uRzVOVS1VdmwtQWJ4YklNNE5UVXRlWGh5ZmU2VXh2eHpzQ2FmTVZtTkNjZkp1UGd4MGhBeVJieG1RcU04RG5HQXk5WEc2SnBFTVJR?oc=5",
       "source": "Excélsior",
       "published_at": "2026-12-20T08:04:15+00:00",
-      "score": 59.67,
+      "score": 55.09,
       "corroborating_sources": [
         "Excélsior"
       ],
@@ -251,7 +266,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTjRPZGFVTXFYZFlNNy1TQ2paTVIwNUpMMHNDUUNuN05aekUtbW95SW1zR05vdDVoR0Jxd1VWU1ZDcFJ6TmI0ZUllMjFOTGtxUXRvOVRKX2RTREE2N0NQREczNGJDUnB2UGI1MEVZbmtNNDV1SnlmWlZ1UEp3MlNlNUVUTHBMNEVNTTNEbmNfMTJrOWVZQmJpdTh4UmM1ZlVpSUJTbWlSVUdzb3hrZFFXZNIBsAFBVV95cUxNSnpKNk0yYjRQeGtHOVQyQ18xaDcwN09POVJrVGpxaUNxNnY1SGhNUldWZXMyUnN1dXJBYUJKTEVnU3JBYVpOV2RVQko5V3RuODdEMUpoQjQyVzlWS25Gc3VHTnFMNTNwcHJjSVc1em5xUEhJQ0UtSmdSNnJVT3E2elpBT29ESzJWa3RvdHpvcFhFblZEaElkVWNQZlMxVWloaWV1dDNlempIRE5CZVNzbQ?oc=5",
       "source": "La FM",
       "published_at": "2026-12-20T16:06:03+00:00",
-      "score": 58.97,
+      "score": 53.24,
       "corroborating_sources": [
         "La FM"
       ],
@@ -266,24 +281,9 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT3REOV9lSnlVaUJnOTJVVlQwMEcwa21wRzdZT3g3R3ZTRXpuVEtHRWJpamdpUHF0cWRZTmQxeXJ6X0dHTUhjQndCM2c2Y3o5cENINEVLR0pYeXlpME9tWE1OWEhhZ0hlLXBUZ2RIVXNhMkVJQ0hsenBaOVl0NnhiVWVIZWlHVW5GWlRWWHQ4ckN0cmJ4M2tXNjRrRV9Xb2d1X3Q0Yk80UE5oUE93?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-20T11:20:15+00:00",
-      "score": 57.44,
+      "score": 52.43,
       "corroborating_sources": [
         "Poder360"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "7f542aa952bf7de1",
-      "title": "Vance abucheado en encuentro conservador por divisiones republicanas - El Periodista",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNREdraUtPVUYxSjJEU3ZPWW1hRU1lczJYSkhVbmFkLTN2LUlsMEJPVDd4RGlFazR2WWNQZkwtZnhNUGsxNXNYQjBfQ2VoeUYwLWpKQWNfTTJTZ3hOcVRKS1BJRXZ0SHY4d1lQWllqOE9GWlVKTEZTQ1lIOTdxSDVfVkJrMmtvVllDYW1WbmxzQjdDQWNLUjN3RXA4RGx6akFPSEFWelJrSk8?oc=5",
-      "source": "El Periodista",
-      "published_at": "2026-12-20T14:31:12+00:00",
-      "score": 57.4,
-      "corroborating_sources": [
-        "El Periodista"
       ],
       "signals": {
         "source_count": 1,
@@ -296,7 +296,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnVlazVpNlZiOGdTN25SQ3JGOXFYNDV2WkoybjRWTTVYV0ZsZDJBQWUtNTZNcHFuS1BvUkxacmREMDRNaEJRUHRTVnFMa1J6NTMzb20zbkVlLV83d0NqczFtSFlUcmZKSm9aLUlvTzhNU0RZTzV3SDRNYWZza3pWY0xTU2VvNm15RVdsVlJsUV9obXJaM291Z0xvc2NHdFBUOFZfd2lEazJVczUx?oc=5",
       "source": "El Diario - Bolivia",
       "published_at": "2026-12-20T13:31:13+00:00",
-      "score": 56.44,
+      "score": 51.11,
       "corroborating_sources": [
         "El Diario - Bolivia"
       ],
@@ -311,7 +311,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUDFpdHVVbHF5bHRiRnAyeXlPWXFKUEFkRDE5ZDVublFhMXRtOHZ3Q1pSYi1STmNhTnBVSlVFZXBLeWE1M2praEtkWFNGQ2tET1E2anBRdEdTc0NhSFdvaG9jSHFfeTlmM0EtenBJVmlBd1ZmZDVxeHRhYmNHRENOOFVacTZPVWZOU3F0aWd1T3IxcklkMVVyVWJvSGdLTmc5dlJkdm1HS3DSAa4BQVVfeXFMUDlXaEJFR1R5MEhVSDdQRFRFV0tNVjFsbTNsekdrd2dVU3dGSUJfVW52VU42RGhXRGxYNldSOVdmQUQ0X1NOdVo3ZWpEeFdYYU5oTXdZZ0JuRUl1bG9FZjRQcm9JdjNwdWE1RGpSbC1DVjF4aVZoM3NPNVQ1X21KLWFWTGk4dzBqeUJCMDRaSGNSaFJYd3hVb282WEs4TWRCQml5aGtRdDVuTDBoZzNR?oc=5",
       "source": "Europa Sur",
       "published_at": "2026-12-20T11:39:39+00:00",
-      "score": 54.73,
+      "score": 49.67,
       "corroborating_sources": [
         "Europa Sur"
       ],
@@ -326,39 +326,9 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRXZaWEFaM2U2NDFPQXFMVG5lWGp3TElkLWhQcVBRSG5YVDItRVpJczEwaDlmNkl0OXQ1cHJ1VHR2elJNZUxqTHNiVVF2MUM3TG85ZlFQNmhhTFZaTmtJMTQzeTRZeUNNeDZ2QjZnTkY2UWFsNmU3SzllSkVFSFVoeVpzOUFma2NJSGtIRTJQeFhPOGhwclhZ?oc=5",
       "source": "The Japan Times",
       "published_at": "2026-12-19T22:57:00+00:00",
-      "score": 53.14,
+      "score": 49.58,
       "corroborating_sources": [
         "The Japan Times"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "2d087785ddff4117",
-      "title": "De soltarla a rescatarla: el vaivén de las relaciones carnales entre Argentina y EEUU en un mundo nuevo - Perfil",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY1pYQ3RqREs2a3RHclAwcE1UcmlSVU1ncVh3bmRZc2l0TzROb3ZQY3RoeDZaVFY4QUlSUFFjMkdyM0x3NkIwSi1nQTBLMVZxdlB0blA2dlF6cGxlTmtFOG41NEp4S1p3MDQzb3NCZFRMd2dvTVprM0NwcHpPblFHNE43MmlsVnhrUC1IS3h6UExFY0hSYlp3RHNjd05PeHlXclgyMzdqN0FEZzJuVk85cDR2UmdzRXhIMUdXdXhjZXhaVDZLd2pudDU5c0ExbFU5R3YyNVhxLWNXZ1ZWT3pWeA?oc=5",
-      "source": "Perfil",
-      "published_at": "2026-12-20T09:03:10+00:00",
-      "score": 52.48,
-      "corroborating_sources": [
-        "Perfil"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "f52597ae5c224e32",
-      "title": "Revela un nuevo informe que a violencia política mundial sube un 16 % en 2026 y que 1,400 millones de personas la sufren - vanguardia.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQmYybUR0Z2JzX1VnSFlpLWV4b1RiTWpmX1pqXzhJZ3hzeXZ4RlNnLVlnanMya3ZKb1FUcDFZRUp1UHdEZ2dRa3c0Ui1ZSW5mZE9jaGo0dEIzTC1lY181WDlFMEI0LURfejg4U0NqWlljZl9GQzVyZXRFUzlWRVdIQkdtOHFreGZJYzRrOGExYmh6RjJ4NnkxeDRQVmZ0Um1SVW9Yc1BLMW9vQ3lldWN2cEFINEVPVk9veDBFZHBCMHMzMnJDMlFrbWFYeV9hUTVTRl9HNDF3SlVZUjhEQjNwUllxbGowSW52ZkZKTmRRQkc5dGtmR2Q0WmNVMHVpczZQOG5lZkpwaUM?oc=5",
-      "source": "vanguardia.com.mx",
-      "published_at": "2026-12-19T18:11:01+00:00",
-      "score": 50.33,
-      "corroborating_sources": [
-        "vanguardia.com.mx"
       ],
       "signals": {
         "source_count": 1,
@@ -371,7 +341,7 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYzNmRm81RnZRNEg5ZERUME1YTWFaakNWVUxwSURpWkU3cHBSUTJwWU1ReEVQTW1lSFhlVWRTcmN2eG16aldPWDBkc0Ryd0EtWlJ2REZweHl4bUkxX2JKT1dSWlRnckNuekRSNEhYd2s2N0lwYndEalRzZkx5LU9PNGFUQdIBgwFBVV95cUxNRFFrNVVuV19KUF82VHQ4bGJ4Sm5ObzB2LUdZUWlGQkVkdE1taUZtSjIwOXUyQVlhenV3UGRpa1A4Rk9HU3ZXTGoxN3pJTGJ2S01xeTJXSUpqS09ubHY5Ni1laTBBeXJ2MnJ3VTF0LVZQcTg2cUdKVlRDREVuS1hpZzJHQQ?oc=5",
       "source": "El Mundo",
       "published_at": "2026-12-18T22:24:01+00:00",
-      "score": 49.93,
+      "score": 48.14,
       "corroborating_sources": [
         "El Mundo"
       ],
@@ -381,14 +351,14 @@
       }
     },
     {
-      "id": "6bd1b1d4e074eff4",
-      "title": "Del “Gran Reseteo” a la “Iberosfera”: así son las ideas y los socios internacionales de Vox - EL PAÍS",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUW50NVZDSnVoLUI5OVJ2SWd2MVBzWFFac0ZKcUIwbFJqUmU0Rm1EMUM1ZHVWY2E5Rk5LdHpPTzVYNWFKNU90VDU4OWVzSkVpblNHTkU2dEpOY25rR21Cc1l0OGNaVVBaWmk3a25neWtlZ3VhNFFHbl9QWlN1UEJzd2M2aTlNcEVIU3lMR1d2aGdfbVp3RWZhN2x5RnFDblplek5ld3ZsTHhXQlowSGxMeGVGWlhETnRiZm9pdnN4Wlg1cHJLYjNB0gHbAUFVX3lxTE9aUzRuXzN1ZjQwVkdsdXl1N21xbkxSOHFmaUFuckp0NEFiY0g5YnlBVmVwcVRwYUJqU2FPcURpUVVqNENuNUtWdlVOSk1ONUtiRXY5ZWRuZHJZdmZZak1OTllCVkExYXpmbXhQMWJWQ2FHSTFzVWhOcGdVVlY2VmdYSXhPMDNIZEtoNlJUWXp3S1BEdFM0NDFyV2s1eU9QZmZFVUhBR2pRT1ZDWktOLUt0RmNaTjNKMXNDNUVCcEtaZ1BQRGpYU1FBdm5wdHdPTGhjam9tNUVIdnhvcw?oc=5",
-      "source": "EL PAÍS",
-      "published_at": "2026-12-20T04:30:01+00:00",
-      "score": 48.92,
+      "id": "2d087785ddff4117",
+      "title": "De soltarla a rescatarla: el vaivén de las relaciones carnales entre Argentina y EEUU en un mundo nuevo - Perfil",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY1pYQ3RqREs2a3RHclAwcE1UcmlSVU1ncVh3bmRZc2l0TzROb3ZQY3RoeDZaVFY4QUlSUFFjMkdyM0x3NkIwSi1nQTBLMVZxdlB0blA2dlF6cGxlTmtFOG41NEp4S1p3MDQzb3NCZFRMd2dvTVprM0NwcHpPblFHNE43MmlsVnhrUC1IS3h6UExFY0hSYlp3RHNjd05PeHlXclgyMzdqN0FEZzJuVk85cDR2UmdzRXhIMUdXdXhjZXhaVDZLd2pudDU5c0ExbFU5R3YyNVhxLWNXZ1ZWT3pWeA?oc=5",
+      "source": "Perfil",
+      "published_at": "2026-12-20T09:03:10+00:00",
+      "score": 47.77,
       "corroborating_sources": [
-        "EL PAÍS"
+        "Perfil"
       ],
       "signals": {
         "source_count": 1,
@@ -401,7 +371,7 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFEyZnp4Z3lyWWl3NEo1Tm1oVXBUWTBjY0JUUHJQWjFrX3IwWEJrTHMxTWlSVm9NZnc1eXhOa1Frem82R2pqb282MmFnZUpwMEw3MUVGM2hlUjd1eW91Z2pibzRvT3ZuSU14Rl9NNXNnWlNhbHQ5cnQ4aGZmZUc1LURnSWJobEJNc2J3STNiV2Foak9MelZTUGNMOHVQYWc2SWJCYzh0WnN5ekFHTWx1alNvQS0?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-18T00:54:07+00:00",
-      "score": 47.78,
+      "score": 46.79,
       "corroborating_sources": [
         "Poder360"
       ],
@@ -411,14 +381,14 @@
       }
     },
     {
-      "id": "f05f49cbc67a7249",
-      "title": "Balance de 2026 y perspectivas para 2027 - Últimas Noticias de la República Dominicana",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZE93dXZxVDlHcU1TR2RMMV9YT0x6LXpiamRBUzhUbFhub0Y4MC04NUtwVnJCMjVKdHRZWnVRRFZha0tGUlFJajdHelRpUVBWNEdIaVA1NTVpelJaWm9oUXB4U0lsUmw2V1JqM2l5QTExY1ZFNlpxMy1mMllHeVA0S3J4SF9CTUZHTlFz?oc=5",
-      "source": "Últimas Noticias de la República Dominicana",
-      "published_at": "2026-12-20T01:57:58+00:00",
-      "score": 47.12,
+      "id": "6bd1b1d4e074eff4",
+      "title": "Del “Gran Reseteo” a la “Iberosfera”: así son las ideas y los socios internacionales de Vox - EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUW50NVZDSnVoLUI5OVJ2SWd2MVBzWFFac0ZKcUIwbFJqUmU0Rm1EMUM1ZHVWY2E5Rk5LdHpPTzVYNWFKNU90VDU4OWVzSkVpblNHTkU2dEpOY25rR21Cc1l0OGNaVVBaWmk3a25neWtlZ3VhNFFHbl9QWlN1UEJzd2M2aTlNcEVIU3lMR1d2aGdfbVp3RWZhN2x5RnFDblplek5ld3ZsTHhXQlowSGxMeGVGWlhETnRiZm9pdnN4Wlg1cHJLYjNB0gHbAUFVX3lxTE9aUzRuXzN1ZjQwVkdsdXl1N21xbkxSOHFmaUFuckp0NEFiY0g5YnlBVmVwcVRwYUJqU2FPcURpUVVqNENuNUtWdlVOSk1ONUtiRXY5ZWRuZHJZdmZZak1OTllCVkExYXpmbXhQMWJWQ2FHSTFzVWhOcGdVVlY2VmdYSXhPMDNIZEtoNlJUWXp3S1BEdFM0NDFyV2s1eU9QZmZFVUhBR2pRT1ZDWktOLUt0RmNaTjNKMXNDNUVCcEtaZ1BQRGpYU1FBdm5wdHdPTGhjam9tNUVIdnhvcw?oc=5",
+      "source": "EL PAÍS",
+      "published_at": "2026-12-20T04:30:01+00:00",
+      "score": 44.77,
       "corroborating_sources": [
-        "Últimas Noticias de la República Dominicana"
+        "EL PAÍS"
       ],
       "signals": {
         "source_count": 1,
@@ -426,14 +396,14 @@
       }
     },
     {
-      "id": "e047374e17efee06",
-      "title": "Bolsonaro pede para receber Jair Renan e família de Michelle no Natal - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVWlvU0d5akFkRjhvc3U0eldfUE0tNFJ1T0luZVdkYTRBaFhXcFhmeW9HRWtwcG1idFcxV19TS2FCdjlESWJON0ZqaGgzUXdvcU8wMmEyVUZFMk5Oa0tzLWFmNlBKdFJsdUVvYTBvOHpRb0lzcE54Y08xQ3NfMTdIYXp1WW1GQlpXUFJEU0RfQm9KZ1pBUC1XUzRLd050cGhOd0NiYVpsS3l4b1ZxZU9r?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-12-19T16:32:07+00:00",
-      "score": 44.44,
+      "id": "f6db70b70208546f",
+      "title": "Diplomacia vê fracasso em tentativa de governo paralelo - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVW9FUzJVdnp1ZHZ0OWlZLUpGWDFXLTBUUGQ2TFh3T0dnTFRpdlNvbmlDTmVXVkpYRV9sX2xqVkZ2dXhjYlk0MS1WT0pGR2tmUmUwUzdSeWtjS3AxdTltUzlZc1R5dWpRUzRtaDZvdUpQX3h6ZXRPS0FQUkcwX1dYM0hkQVlvTXBudG9oS0hJa3JnckRyTE10UGZR?oc=5",
+      "source": "CNN Brasil",
+      "published_at": "2026-10-29T07:00:00+00:00",
+      "score": 41.48,
       "corroborating_sources": [
-        "Poder360"
+        "CNN Brasil"
       ],
       "signals": {
         "source_count": 1,
@@ -441,14 +411,44 @@
       }
     },
     {
-      "id": "5f2233dbd5c761f7",
-      "title": "Saiba quais ministros já foram definidos por Lula para o 4º mandato - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXFkcFAybThTMFYzS3MwcFM2YVlwRnVza3c0NWthMlExZHdZTU8wekNQcUNCbHk1UzlacjdxVHg4VFRhNFoxeXJNMXc5LTZhVm5PV2dhRzAtaEo1OFdUMlRVU3dEVmpQLS1ITW1TMXdkVVpwS3VPU3NCUk9xclNMd3R0Q0h3cl9Wal9HNVZxWXg4ZTk1YThIX2Y0V3lVT00xMWNOajZ1SzRoU0EtQVZ4RzlqRQ?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-12-19T15:03:42+00:00",
-      "score": 43.68,
+      "id": "59f86c0d1c2d6cf3",
+      "title": "Lula (PT) é reeleito presidente, projeta Datafolha 📲Leia mais na #Folha: folha.com/politica 📷 Marlene Bergamo/Folhapress - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wWWlNMWFfeFVWUkNkZmtIcXRTRFhhbnAybXVPS3lydEVHbWo3YTY3bE1wX0dZYV9qRTF1OHpPMnNMYldNelBBUzhHX2h1RHhFN2c?oc=5",
+      "source": "Instagram",
+      "published_at": "2026-10-25T07:00:00+00:00",
+      "score": 41.48,
       "corroborating_sources": [
-        "Poder360"
+        "Instagram"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "53af32fc7a480f7e",
+      "title": "Datafolha, 2º turno: veja intenção de voto por região, gênero, idade, identificação política, renda e religião na véspera da eleição - G1",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObzd5WEEzYWRxM01tTjFxa3pNb0ZfRVc3T01ucklUR2ZhUEFBYlJodzF0RXpEbDA0Y0FQZzFWdS1qTHV6Z09vQkJ2cWFwWjczdG10dU04STIyZEktM2Nwd2NWZms4ZVpxUm5mSHJBRG5zZkZXVHBnQkZlWkNOVnY3VTVNVjg2WXRnN3N6U05XUk54V2VsSWJWVWFlUUpSOExPNzFHRG9uYi1oZzZWRHZoTzIwOEdxQno0YUxvcmRzWV9vUGZ6N2JB0gHWAUFVX3lxTE9tSDA3MVZvT2UyS2RhaS1nWERFOFJ1aGxMcm41WUdYVUVMOGxXNk4wUFFxWUI1ZkRsMl9TNUtMOEJ6TUpWdzRfTHo2ZVRLMEZNMGVnelBITzdvSUp1SEotTlhWS1hKS0N2NU4yR1pPcXpSN1E4bnhnMHdhS3RUc0V2UjVoQXh4dTVjWDh3UDBySFljc3k3VHRkVUxLNFo3UVpuQUd6eEFBR2tqbDRLUGZ1dUM1d2EycmItN2UtSzZlMmxQdkRBbDlSRGIzZl96VnloWEwwUVE?oc=5",
+      "source": "G1",
+      "published_at": "2026-10-24T07:00:00+00:00",
+      "score": 41.48,
+      "corroborating_sources": [
+        "G1"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "a90a200b6075934b",
+      "title": "Os números da pesquisa Real Time Big Data para governo e Senado no Tocantins - Gazeta do Povo",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVWRCcnNRcm9ta1BDXzdKWHZueFV1Y3pSSnFiNnFhXzBxRldMeGxsNHRjeWpOdDRURUR6LUpLRkJSdUhjRm90U0dDQnpTOTVKUVAxbXdIakRzaEpyVXJ5RVVmM0RtZ01HV041My14LTFuZ3FZM0Ita2p6MzZMR0pVbEx5UEZDYzNyU1J0dkU1TzZwVmlhR0VXT1VIbkV3MVhoMnRCMlAzenFDU252ZUNNb2lmMWFaTjhhMGZDcE96dWEwODlDLVpkclV6cw?oc=5",
+      "source": "Gazeta do Povo",
+      "published_at": "2026-10-02T07:00:00+00:00",
+      "score": 41.48,
+      "corroborating_sources": [
+        "Gazeta do Povo"
       ],
       "signals": {
         "source_count": 1,
