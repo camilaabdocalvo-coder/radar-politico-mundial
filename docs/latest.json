@@ -1,19 +1,94 @@
 {
-  "generated_at": "2026-12-23T00:31:03.280011+00:00",
-  "next_update_expected_at": "2026-12-23T04:31:03.280011+00:00",
+  "generated_at": "2026-12-23T11:32:59.648182+00:00",
+  "next_update_expected_at": "2026-12-23T15:32:59.648182+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
     {
-      "id": "df26b076a5c4069f",
-      "title": "Trabuco escolhe Samuel Pessôa para a Secretaria de Política Econômica e Santoro para nº 2 da pasta - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR2JBVFFPWnBBV1dBbUJYYXdUMVZNVEFpTXpqMTJ5NlQyZlo2Um9YVUN1STZ5Q3hNNEc0NXlERjBpeDV4T0RFYjVRcXJfVGxUYzEtdGg5bDN2NUZuMXY5Mmp3Zk13Rzg2UW5qbWFON2xMR0RsNHI2Rk05TWItM1k0d25GT3NEUTZfYlZ5a2pvZDBwWUdBMWU2VjJaTXTSAaIBQVVfeXFMUHp5alVlZkxPbDRFbXdwYU5zSDIxMjd5UFoyZjZXdGdodjVvTHRXODdKSWRnVno4ek12NjRRZUk1c1d5YkFEeFJGWW43aEd6Q1ExbXpqcGdxR0d4S3g0dmZrQjhGZ0xFODBad2hXQTA3RkZNXzFteUl4UkJnQjduUEFlanJwaWtiRk0yRzRrVmw5RWFJdy1PMUJwdUdHOUhpckZ3?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-12-22T19:20:00+00:00",
-      "score": 72.44,
+      "id": "dc2cd42352add69e",
+      "title": "Mudança de governo em Israel não deve alterar política externa, diz professora - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkJYbWo5UFhPRUVSZzdzYnhmSEZidzNRbkFzcjJzTWFOSjdLN0cyOVNYb2EyTlFpb2dsOC1uVDRBenJGYzF3MFk4NThCSzVhaFlSU3hwSUQxekpXXzB1WFpPel9xT19VcFByYVVVTzJIOE9hTEgyLThlOEZCWlNOeU5RUTNJUFBHeUxLWGp4UkVXX05MWDRTQ19WR2FWVktrblFUWVQwVFNSQzN3WnhvcEQ4MG1FYi1TMzM3MnFn?oc=5",
+      "source": "CNN Brasil",
+      "published_at": "2026-12-23T07:08:18+00:00",
+      "score": 78.29,
       "corroborating_sources": [
-        "Estadão"
+        "CNN Brasil"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "ee4eaf95c5e99305",
+      "title": "🎙️ PODCAST | O Café da Manhã desta quarta-feira (23) analisa como deve ficar a Esplanada no governo Lula 4. O petista tem oficializado nomes aos poucos, e ainda segura respostas sobre pastas consideradas estratégicas, como Casa Civil e Educação. - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94bk90RnRFanNrZGtKQW1nbHJWZkIzUUI1bElVWHFxaDZSTExDLW9UM241ZXI5M2JyV0JMSms1UjNBWUUwYm1IOEpIQnVvR3JqSmUxNkVR?oc=5",
+      "source": "Instagram",
+      "published_at": "2026-12-23T08:00:22+00:00",
+      "score": 74.26,
+      "corroborating_sources": [
+        "Instagram"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "700a134ff22857db",
+      "title": "Colombia’s President Is Waging an Unsustainable War - World Politics Review",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vQ3o4Wk9oVGo2ZGpPdF9PZWVyN2FiS0V1NGotdHpIb3ZjRjV6UnNTUVJiMjE5bHpSbW05S1BMbVhjVDZBdlQ1SXRBRXFSZmVPRXhmb20zNGg5c3JIeEc1VVEtVG1ZLVNOTnV5dEk3QWNMczJrZy1CdzdneWRqb3c?oc=5",
+      "source": "World Politics Review",
+      "published_at": "2026-12-22T13:54:44+00:00",
+      "score": 71.15,
+      "corroborating_sources": [
+        "World Politics Review"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "03c0746f44f216d1",
+      "title": "Hasina’s allies prepare return to Bangladesh amid rising political tensions - Newswav",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaVpTS2lXQVVnM01XQmJKZFlsVXZORzRLWjZpQWdtVG8wZ3loYzRTTWw4TllvRmpyLU9nbnNmVkZaTHV4aXd1V3dZanJSajVzemF1TUMzczBHQjFiVmVBanhzbTB6UnlLZER5NGdHN3ZxMEhfVkFNeFJ4VnJHTndhaURDNDA3MzIzR0lFc1NuSlpxRUQzZk9oZlNkbzdhSzhEQWFxdVcwU1oyZE9oVzFaRDZoN0pxTzA?oc=5",
+      "source": "Newswav",
+      "published_at": "2026-12-23T07:41:03+00:00",
+      "score": 70.89,
+      "corroborating_sources": [
+        "Newswav"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "4d4d1872c7c0d61b",
+      "title": "Bjorn Lomborg | As correções que você nunca vê no noticiário sobre o clima - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVNqUVZ2U2ZRREo3R2VHLXBGVEdDUG1yRnhnVkd5d0lLNG91NzJibEhRbzJxeUtSOUJwTUJNQUNINXlJZjVwOEZxbUZRRkRaNGRUVzNYT0R4WWM2aF9sRGVuZ2RyTmRYbUp4RjQ2eTRUN2ZPVDdrdEVBZVg0QjE3MERaWUJvNW43UzZteWFJZHljS2VxZ0gwT2lxQQ?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-23T08:56:49+00:00",
+      "score": 67.34,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "cc70cb2462cce0c8",
+      "title": "Diplomacia é principal ferramenta da América Latina para conter pressão militar dos EUA, avalia especialista - Tribuna do Sertão",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbGNOOTI4cV9BQkhNQk16Y3BLVGhKYXpIUG1zOV9JMzJmajNUb3pkWEV5ZDlIbEM0QmpUTFI3RDIxMURkZGM5YU9YUHAzaktrT0JVS3dFeXl5VFFyU3REd1E0RDl3Si1UZG9BbVZsQTM1VTJVMmRqcnJjd1Q4cFg0cVdlU2ZYLVVNVEpkZVFZdjRBYkhKMi1hcThpb0VIOFo3TlRpa2M1Vkh0Y1VsYS1xMUlnQ29nQld5UFRZbDRmbHB4RUNhX0IzS3g0aWVRSzltRlh1NTQyQTd2czdpR1M4bWZETHVjNk9qbWw0MVRQQ2RRTGVWdkowbWVycw?oc=5",
+      "source": "Tribuna do Sertão",
+      "published_at": "2026-12-23T00:14:00+00:00",
+      "score": 63.34,
+      "corroborating_sources": [
+        "Tribuna do Sertão"
       ],
       "signals": {
         "source_count": 1,
@@ -26,7 +101,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEFiT0hnbE5PVkNaX0g2ZW9vNDdIQ1AtYjFGalh5VWNCanR2b3U2X0U5bEpMWlRBRnZzWTIzTHoxSklRenY4R08wa2tTMktrX1dLTjJDZUxmQzRKenJydDhNYjVJUHIyNkVzTWg4QVNKZG0yblFSUWg1N1duVGIwR1YwNFZjeFkyWkZJS2wtYWtFVnZzVnJLd09XcDcwVkhZLUN3dWZB?oc=5",
       "source": "Brasil Paralelo",
       "published_at": "2026-12-22T18:33:35+00:00",
-      "score": 71.61,
+      "score": 61.55,
       "corroborating_sources": [
         "Brasil Paralelo"
       ],
@@ -41,9 +116,54 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZUZ5TURDUV82U25VbU56RjhydTMyREMwajE0M2M3UEY2aHdUWk03bjVGbDA5MHdCcFA4enpuYUFVMWFVSnNES2dRRmNoUmY5aEpwQ3F4c25FWkJiR3hvUWdHV1lMdFItN05tUGZHLUplXzFCN0lkNk9FMkRUb012WW83TXNrdTNhUUladmp5V253TW9VT2lPLU4zZExnRFFLUTYzSm13YmNLdEVtN2MxRFE0MFFqc1FPcDc2VlFFbmRYQ0hrUnpadFZ1MTdNRkY4dk9iN1ZOUUNQNGZKdmhBV1BFVTk?oc=5",
       "source": "Telecinco",
       "published_at": "2026-12-22T20:29:30+00:00",
-      "score": 70.72,
+      "score": 60.09,
       "corroborating_sources": [
         "Telecinco"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "2aebc2a68127f690",
+      "title": "The IWP Internship Experience: Ben Balent - The Institute of World Politics",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLWZXbGFkdVlaNW4xYjBacGlXUzRPZk9zZ1YxVy16cmc2MDRoaHotV3JsbzQ4VFpFYTAzY1o4TzJDeGQ0bFgxVTU2OHJLT2QtOVo4R2ZNUFpUYm1oM3pHZTZ0b3BWS0dqSkVPWnFWbXV1SjJpa0NWVXlkdmJtQi1kQVFlMjI4Vmxkc3pjOEpCbDdBVWF1eUlvcS1ZRUlKdHc?oc=5",
+      "source": "The Institute of World Politics",
+      "published_at": "2026-12-22T20:18:00+00:00",
+      "score": 59.94,
+      "corroborating_sources": [
+        "The Institute of World Politics"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "ee369640b614a04e",
+      "title": "Chapa Lula-Alckmin pede ao TSE fim de ação de Flávio sobre uso de estrutura pública na campanha - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWVRIZVNDWFZHbVowTDF0TEd1eXp5QlJ2ZE5tR2VQUVppZXJQejhFZFBFbll2Q1pvcEkySzdHYm1RT3NWMkp1ZndiYmFYMEphb3lKak1VVEk3NlBJZzUtanUwVTIyRWQyR1lCRTlUVTVSbXh6YVRqaDU3Ul85eU9vaGZRZ2F2U0lIbnZxeTVRX0lKUy05WnZ4MXM1UTFNREhkdGxfTkJHRC02eFJMTlY2b1dZaWJBY1k2cVJYRTZ3TdIBxAFBVV95cUxNZGlRc2ZsbGZsc2hPbnE3bzFKTFFyM2ZlWHY1R0V2TzF6UjUwQ005LXZkU2FJM051VlZnRml5elBZRVdENURDek5ndUZjaUxaaEYtTTZxeGIwajZjX19HRzVxN05YUVVaTC0yeVRJd1luSDRRQXo3bmZNd0pWa0dYZlctZ1FMZ2RCWHoyVUppTk4xdkkwU0RhdzkyOXhRem1uT045RTNKVHRZeVZiLVAydDhSb1k4RThIMUE5TVc3NUdkNmRP?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-23T01:20:06+00:00",
+      "score": 59.36,
+      "corroborating_sources": [
+        "Estadão"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "ded8865f92a8ef10",
+      "title": "El lugar de la soberanía en el siglo XXI - El Mostrador",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE13dzYwdWxLNnBfN0lMVmo0eklGRXFBeVRmQ0hCTlBfQXR5S1V4RXd5dTZqb3k4ZmUzdXhETXFXTFBpM3FEMWNMREtsdkZ0TlZOa0U2Vjg4cWV6ZVJzaHFCYi1LMnFnT0dZb2VUS1dmcmVBUmM4OFVGSnJVeWZkN1BSb1p2NVNjb2Y4b0tDUGJCcm1iTkp1ampmempIX0lTdkt1ckdBdU0?oc=5",
+      "source": "El Mostrador",
+      "published_at": "2026-12-23T04:08:32+00:00",
+      "score": 59.11,
+      "corroborating_sources": [
+        "El Mostrador"
       ],
       "signals": {
         "source_count": 1,
@@ -56,7 +176,7 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORFRKbTlOWGxpT284Q0VxZ0tmQ2Y4QmpCTGNveUJtTG1DN19KNEliVWxwRU9WeVZmOURxSTNpNVZJQUg5ck5aYTZrNVZVUThIUUhVQV81VFQydkF1OVI0N0hVZFVnRDJneDcwSzZUaEZFdUd4ZXpkN1d5TmdGWXVKMVNaNEQtNW01XzhzZ0lIUlRtVldMY19YaXJsX2RNRlo4eUFXeEZJSlBrTWNMZHc?oc=5",
       "source": "SWI swissinfo.ch",
       "published_at": "2026-12-22T19:00:00+00:00",
-      "score": 69.08,
+      "score": 58.89,
       "corroborating_sources": [
         "SWI swissinfo.ch"
       ],
@@ -66,14 +186,44 @@
       }
     },
     {
-      "id": "d7cf8203bb2ced90",
-      "title": "Principales cambios de gobierno que se produjeron en América Latina durante 2026 - Reporte Indigo",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRUh4Qmt3ZmUyMWJZOUl5dGdNOG5FRUNvWHRUWmVJQzlINzlCZU5MN2JfNGRDLW5FdVlGZ0ptb3dUM2FobFAtZno5d0JsTmw5czNNcXZGVWRlUW9IbDVRRlZtdWFPbHVhQk10b3RQc0t4NkcxUFdBUTBDRFF0b2QxclAyOWJvdnAxZVhvRGxCLVVwZEc3TldIR056Umppak5BdmotTWFWRGRtMW5ST1BDQ3VlS09FZDQzOTlLTlpFZVRSRThnM2FzVEI4WmZmdGRkMmV2bVdoWFljR3c?oc=5",
-      "source": "Reporte Indigo",
-      "published_at": "2026-12-23T00:11:51+00:00",
-      "score": 67.08,
+      "id": "0d698dbffb41d4c6",
+      "title": "Los 12 libros de autores iberoamericanos más importantes del 2026 - El Debate",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV0QzVHNpamxSNHB6djFxdjB6YzdGa1JMS3NOVDhITU5oY3FZTU42SnlqeHJMNHVueUVUMnIwNTZ4bk9ZclIxZXVDczEtMk5BbnE0R3ZDQUpXcGJ2UGhiLURKU2g1c2VOYkxvaTk5UWpodVpqaW85UDl3akFpMmdVZ0VtdUNtdm9jZEJPc0kxVVNOTktUaDZOaUd2ZlVnSEl2blUtNlN6S09EcVA3S1M0TkVRaTQ5TnRCNXQyanN1V1rSAcYBQVVfeXFMUHpnM3J0VG9DVXZPTk04c1hSU1dnQ0duREZXS2hsYlZBdDMxTlJvTXBFVWZNdkdQeFVVSHVET0xPd2Zsa1ZEQ1NONW95UlB3eEtUSEIzVXdMTVFKdlZxZlJJNlN5NWZyTkpZZmdxYXlyUGtzSzUzMnhwMHVWVjYxeWdiZHNMTjB6NC1FeGdyWjk3VEJtVjJxWm5lZTVDaFV5ZzJLcWdFcXpVMnNCUUFWZFVxUHhYV2xfU2p2SGlQcW9VTDROTXZ3?oc=5",
+      "source": "El Debate",
+      "published_at": "2026-12-23T03:30:00+00:00",
+      "score": 58.46,
       "corroborating_sources": [
-        "Reporte Indigo"
+        "El Debate"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "7ed3c0def01509f7",
+      "title": "Trump chooses new communications director - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWGFIaXA5ZXZGcVRZZjVzRFZRMHc3OWRjdkhQcjdGdzhiWUU1UVpZOTZlVEJxNjNGOXFGZGhWZlF6YXdIcXhpTXk0dC1RTUI1Mmg1bXRnbkNmaW5xZkNGTUlvRGZMMjlTVjM0Mi1xNzcwTHdlTVRpWmJoLVNSU2NBT01vQ0VfWE9IVWxSTVFNd2NnSENQZ0hfZVkzTmJ2VFgtVERHTmNPLU9QamdsTmhaLVRkX3dmSFNUNDczZkxBc0c3OXJ3OFBCUE93?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-23T03:08:48+00:00",
+      "score": 58.11,
+      "corroborating_sources": [
+        "The Seattle Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "e5ad73131ccc4cd8",
+      "title": "From peacekeeping to political economy, the International Politics Department celebrates a year of academic successes - City St George's, University of London",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlViWi1aeEdFNGFtOG9kLW82U2FldmN0aG55WmxFdlg5ZTBRSDI2b2FJbVpEc2xXNWpFS0J6Y0hTRHBTcHMtMURLbXBRbm9mSkVaamdaaWZEWEh6VlQzOEZDYUNsRUs4MnpsX0RWQmdfM1Q5VHk5T0FFRjIzTWlPNVZfRnQ4eW13QnF0M3JGWXowZUpLUGhER21ha215U1pVYWEwV1R0V1Z1aXBFUThzeEVqWTY?oc=5",
+      "source": "City St George's, University of London",
+      "published_at": "2026-12-22T02:43:11+00:00",
+      "score": 56.55,
+      "corroborating_sources": [
+        "City St George's, University of London"
       ],
       "signals": {
         "source_count": 1,
@@ -86,7 +236,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTQwZjl2WW5XNUZaY0JWNHhfNXY5X2QycFZWQXp3YWw0TzB3UVZ6a3JvRVR4X0JVSFZwMGZXcmFMbS1ET2VBVTM4SEpoUjlfVFUyRlo2alJ6Qmh6R0E4S2dDaDFMSDUyQ0pGaWxTbU5ZNHQ0RExsU1NEZlRyZExrSWdicXRCNkRNUFdoZlJST3lkVVBLakE?oc=5",
       "source": "tmc.com.br",
       "published_at": "2026-12-22T15:33:09+00:00",
-      "score": 65.56,
+      "score": 56.3,
       "corroborating_sources": [
         "tmc.com.br"
       ],
@@ -96,14 +246,14 @@
       }
     },
     {
-      "id": "bb27b7029f8cb47c",
-      "title": "Metrópoles Talks: André Janones fala sobre impacto das redes sociais nas urnas - Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RZGNqMUxPa1V0aXFJNml5bjUzMk8yZ3N2VU90eDJ3aFpId3VmOS1TV29EX2EtYmFxU2hsbnB0LTZjY0tjTUg3eGQ0MFRRMGcyT2htSG9ZYTdiZVYyZ29fdXlmc2x6TE9TSURBUFNyQXRoVzJfYkVXTHE1dHU5dw?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-22T18:30:00+00:00",
-      "score": 63.55,
+      "id": "c85a8acb4f4e6020",
+      "title": "Entre jatinhos e hotéis de luxo: Hugo Motta e o estranho caso do banqueiro generoso - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQktva0c1NmJ4b3I4b1ZMUmVERlBnMXkxV0dBRVZYVFNrVl81aE8zdHZwOGpZa1pad2R2bzRNNWw1eG9jMGdfTDVKWUs5WXhGZndwQ0prQjdiYUhkeEJBMU9DYk14cl9VSVRPeHdDcXFveXQzck1lcHk1TW5haDl4T3otMHgtRTBTNHVUQm9aNjB4VTFaaDU5NTdxMGlrSEdXRlR2UzFQNHVhOXM3c3Awdm9mekhpOE94RklicHRlN1h4N1ZHWFNBeno3X1lYTlJlUlHSAdcBQVVfeXFMTnVHSWJwX2pvVFY2U082Z2h5Z19Za3R2ZDhPU09nUTJyT0dvZG5qbnBhQ20zUTY4UU9hdGM5c1pydVVLUFhaeUkzYUNCZlBGaHJuTjRwZ01hOEx6WDdBZGZFNERja19GNlN2eGk4ZXhWWThHXzBCOVplc3VKTmcybDluN2N6Z2FJZGlIN0J1OElSVnhJWmFSbkQwa0hZaWhtVWY1Q1hDLWl3SmpyVENnc0Z3WE44R2plYjdmOXh6Vm9kYmtjUEdDdHhjN2RaRm42a3hxSGs4Ync?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-22T21:23:02+00:00",
+      "score": 55.84,
       "corroborating_sources": [
-        "Metrópoles"
+        "Estadão"
       ],
       "signals": {
         "source_count": 1,
@@ -111,14 +261,14 @@
       }
     },
     {
-      "id": "9af8e5f39c31145f",
-      "title": "Colombianos en el exterior: discurso y realidad de la Cancillería de Omar Bula en rendición de cuentas - Colexret",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNVJvVHZ0S0RveG9BN1dqcGdCeVUtTHpBZjV2UUhCMVg2RGs0VG4yZFdKdlpHYk1rWnpsSVBDT2ZGcjR1ZEV0U2VHM3BpLS1pSEdpTlRqSEdqNjZmdkcyOHpSNEJoLUpsc2NBQm04Vnh0bHAtMTdZZW5sSUVCX1otVHRoTTZnYTBtY1Vnc1dWX0lwOWJLcGNBcVZlN0V5NDJ4cE81NXZINURTakdydWRkNlBDWGhndzktcUJCU01SMjJ0bkRlTmc?oc=5",
-      "source": "Colexret",
-      "published_at": "2026-12-22T20:26:20+00:00",
-      "score": 62.66,
+      "id": "7e0cef2322fa06eb",
+      "title": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wRXRLcWNDYzZMMWpsQ0xycV9STjJNT2JpZV9hb0h2RXNfdzI0NEp4Vm9vQlNOM1ZjaTd1WWlqbXM0bVMwN1JMTEQwOGRNNzlWUHFTVDJRcExDTDB50gFiQVVfeXFMT3oyaFJCTDVKNS0zVFcxc3NjbzdLRDVKSXJGVDM4VURHVmd5bl9pVnF4ZHo5SnFxQ3F3VmtlWUhDU0p5ck1qbnZWNlFIcmQzQUJrZ1ljc3ZDbDJWQWF0QmlaVGc?oc=5",
+      "source": "BBC",
+      "published_at": "2026-12-22T14:17:14+00:00",
+      "score": 55.41,
       "corroborating_sources": [
-        "Colexret"
+        "BBC"
       ],
       "signals": {
         "source_count": 1,
@@ -126,14 +276,29 @@
       }
     },
     {
-      "id": "8ca2c008224d0271",
-      "title": "Conoce los eventos más importantes de la política internacional en 2026 - Reporte Indigo",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd3VSTHZ1OHAyMHRWR2FoRnFkU25EWlZSTFZYS2tPa1Y1WUZNWl93ZGVsMFR3TmhUS3RHTmtuWXdzNGRXRFF2LVcxd0E2bU91QlppSWRIb0E4dnY3Nk5SeGx5SFpDdXE2Nlh5cXdIb0U5Wk8tX2xCaDRmcVV4UmFXajFjY1daVGttRlc2bzFldVNzeUlodXBJa2RhX2QwRDg1eWMzNDdVRzVGa1hham9HSzBlcDlpTFRUVE9sY0hGcnBabS1vdHFUeEg2ZUJSX0U?oc=5",
+      "id": "d7cf8203bb2ced90",
+      "title": "Principales cambios de gobierno que se produjeron en América Latina durante 2026 - Reporte Indigo",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRUh4Qmt3ZmUyMWJZOUl5dGdNOG5FRUNvWHRUWmVJQzlINzlCZU5MN2JfNGRDLW5FdVlGZ0ptb3dUM2FobFAtZno5d0JsTmw5czNNcXZGVWRlUW9IbDVRRlZtdWFPbHVhQk10b3RQc0t4NkcxUFdBUTBDRFF0b2QxclAyOWJvdnAxZVhvRGxCLVVwZEc3TldIR056Umppak5BdmotTWFWRGRtMW5ST1BDQ3VlS09FZDQzOTlLTlpFZVRSRThnM2FzVEI4WmZmdGRkMmV2bVdoWFljR3c?oc=5",
       "source": "Reporte Indigo",
-      "published_at": "2026-12-22T11:00:00+00:00",
-      "score": 61.39,
+      "published_at": "2026-12-23T00:11:51+00:00",
+      "score": 55.31,
       "corroborating_sources": [
         "Reporte Indigo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "68840f3a00fdf78b",
+      "title": "Ala majoritária do PT fecha nome de Rubens Pereira para liderança na Câmara - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeS1aRTlaYzd6Skp3dXFVZ1Y1LUUzbnJLQ1Q2dTdzYlloUTk1YWJRQmVnNHU2cWY5QmxxSi00cXZmOW5XZmFqdGpUQ0JNektEV3ZIOWRLSTVFUzZwRllwWS1aalNaalRHVWhMRk1jNFFlUmFjbzZ2RmsxaUFtbXRLZDB5MDRsakQ5V05uMlltVjFEcGNqbUd3MEFZeFZJdDM2VnhWQ2w1cUdMX0FXYjJzdFI3M0RxSHhnRlIxcHpwWkVQYlY5R2EyRA?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-22T19:53:28+00:00",
+      "score": 54.6,
+      "corroborating_sources": [
+        "Poder360"
       ],
       "signals": {
         "source_count": 1,
@@ -146,9 +311,54 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUE1nM0NzTmIxSFhRd29CNjJ6RVNfM1ZxX09UQ0liUmFnMmlMaHlqOER1NlpZLUI0cVlZcXc0T3Z3dklIVHZXaWxTNFF6OFVPNW42VVlvYVU1RHVma3NXc0c0aHYwMmlPSGkyMnNMZVY1N1Y5Yl9UMlBPMzhWX1RfXzRFTFViZnZnRHBmWGYzOXItb2JCa0tUZnBKaGlhNllYSXl5MnB1V2c0Ry12?oc=5",
       "source": "Metrópoles",
       "published_at": "2026-12-22T07:00:00+00:00",
-      "score": 61.14,
+      "score": 53.84,
       "corroborating_sources": [
         "Metrópoles"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "bb27b7029f8cb47c",
+      "title": "Metrópoles Talks: André Janones fala sobre impacto das redes sociais nas urnas - Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RZGNqMUxPa1V0aXFJNml5bjUzMk8yZ3N2VU90eDJ3aFpId3VmOS1TV29EX2EtYmFxU2hsbnB0LTZjY0tjTUg3eGQ0MFRRMGcyT2htSG9ZYTdiZVYyZ29fdXlmc2x6TE9TSURBUFNyQXRoVzJfYkVXTHE1dHU5dw?oc=5",
+      "source": "Metrópoles",
+      "published_at": "2026-12-22T18:30:00+00:00",
+      "score": 53.5,
+      "corroborating_sources": [
+        "Metrópoles"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "8ca2c008224d0271",
+      "title": "Conoce los eventos más importantes de la política internacional en 2026 - Reporte Indigo",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd3VSTHZ1OHAyMHRWR2FoRnFkU25EWlZSTFZYS2tPa1Y1WUZNWl93ZGVsMFR3TmhUS3RHTmtuWXdzNGRXRFF2LVcxd0E2bU91QlppSWRIb0E4dnY3Nk5SeGx5SFpDdXE2Nlh5cXdIb0U5Wk8tX2xCaDRmcVV4UmFXajFjY1daVGttRlc2bzFldVNzeUlodXBJa2RhX2QwRDg1eWMzNDdVRzVGa1hham9HSzBlcDlpTFRUVE9sY0hGcnBabS1vdHFUeEg2ZUJSX0U?oc=5",
+      "source": "Reporte Indigo",
+      "published_at": "2026-12-22T11:00:00+00:00",
+      "score": 53.23,
+      "corroborating_sources": [
+        "Reporte Indigo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "f9d05cfb5e19bd9c",
+      "title": "Vorcaro autorizou R$ 43,7 milhões a empresa de cunhada de Motta - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0l5QTY1cnB3VUtpRkFOTC1GSFVJMy0xSHp3Y3hwUUV4dTJ1dWhGMUI0bzZneW5MRV9LQ1VOVUFhRVRubkd2QUVkcGszMHhqcDdSbWNvQzZ0QTdjdVBEd1VPQjdSMXdZbXBqMWoxR21aeklGUGFiWXpFTWtfa2JwS0lMeUdkckFsb1ZkU1pPOUF4bGVscndYcTlHV2VaZllFN0t4NVh5dw?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-22T18:04:53+00:00",
+      "score": 53.18,
+      "corroborating_sources": [
+        "Poder360"
       ],
       "signals": {
         "source_count": 1,
@@ -161,7 +371,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oRmZHdnFPN3hZdVFVUkdzc1B2dnQxRllGNnFuNGZPbUxybHVtZlBJUV84cGVMLVdSQlVOcVBZaFVVRE0yNnh0SmVZWVpIeUlnZXREOVVCZUtuLTRmMThQNVY5SXU0Zw?oc=5",
       "source": "Nueva Revista",
       "published_at": "2026-12-22T09:08:38+00:00",
-      "score": 59.84,
+      "score": 52.09,
       "corroborating_sources": [
         "Nueva Revista"
       ],
@@ -171,44 +381,14 @@
       }
     },
     {
-      "id": "300e7c613e19d24b",
-      "title": "Destaca Cancillería balance positivo de México en política exterior - El Porvenir",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaXotTHRMM2FMdFFDcE9xR1FLUlJWMEdQM3ptMmFKQkpWYmdnU0dhb3JXZDRCd0FNZW90YlVPZVBrbVk5b2NYYmpuU2M5VE1KWDBxSnhGZWVlS2lnRjRWek9VdExGZjl1MW9iejE0LVlWSnN5ekJDYmpjYTNwV3VxbXpjYWtZckh2dUFmQ0w0SGstNkIzTlFrTVNJLS1wbGhSNnRwWDJZOWRTQdIBrwFBVV95cUxNRl9TdVZUQ2dxUm16MUlfcnZBMXFuTXZqTnNVTmNibW5lNzZWLXdPQWk4RVV0X3N6aFJyaHdEVDdQM3V2cUZVS1FHSTNNU3BpVHA0a0ZzcGpqSmZwOXZ6MDkxdFIzRVRxRTQzajFqLVhCdkFNUGZCeEdldEEwR0gtdU5YaXpHbmJNVk5MNHBrU3pSVXFFT1NaVVNna1p2cWNHYVBYV01XUVVjOWZMYW5Z?oc=5",
-      "source": "El Porvenir",
-      "published_at": "2026-12-22T06:40:00+00:00",
-      "score": 57.88,
+      "id": "9af8e5f39c31145f",
+      "title": "Colombianos en el exterior: discurso y realidad de la Cancillería de Omar Bula en rendición de cuentas - Colexret",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNVJvVHZ0S0RveG9BN1dqcGdCeVUtTHpBZjV2UUhCMVg2RGs0VG4yZFdKdlpHYk1rWnpsSVBDT2ZGcjR1ZEV0U2VHM3BpLS1pSEdpTlRqSEdqNjZmdkcyOHpSNEJoLUpsc2NBQm04Vnh0bHAtMTdZZW5sSUVCX1otVHRoTTZnYTBtY1Vnc1dWX0lwOWJLcGNBcVZlN0V5NDJ4cE81NXZINURTakdydWRkNlBDWGhndzktcUJCU01SMjJ0bkRlTmc?oc=5",
+      "source": "Colexret",
+      "published_at": "2026-12-22T20:26:20+00:00",
+      "score": 52.05,
       "corroborating_sources": [
-        "El Porvenir"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "c689e90ee18d3626",
-      "title": "China amenaza con represalias ante las nuevas restricciones de Estados Unidos a los chips de inteligencia artificial - Perfil",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcVlLQk5Fb0h6UTN6bE1aRTFnY1lTZGFhM2JsX1JXOFUxZFRON3FaWW1tQTVjQmhoYktibEhEOUhmd3hiWm5wb0phd2hSZkU0TEtrQkRxVTA0cW1SLXBXMEczbkt0TXZ4ZnpBSWIwc1VkUzJSNy1QenBrdHFIU1FKUFk4TjVkb0tfVkpXcnN3QmdEM1UwaXBIWmFhWHRGV1BWUzk3NmJxdVVJdkRPR3lGQVpkVGNqNGRid3RDdlN0ZlhSWFVSeldWb0wwZnJDZDNPT293d3pJWmxKblN1YWptbWoyRDJuWWlTT2pKUDVXTkQyeUE?oc=5",
-      "source": "Perfil",
-      "published_at": "2026-12-22T15:15:56+00:00",
-      "score": 57.28,
-      "corroborating_sources": [
-        "Perfil"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "871260b222bbfe0d",
-      "title": "2026 deja un año de giros políticos, guerras y sorpresas que cambiaron el mundo - Tribuna de Salamanca.",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOemRZUE16aW84YU1Vb0hmWlZocmNCc3doMkpOVGdkR1BfN3JiUjc5eTUyeG5OZzFOWS13emNIckl2aHBJcS1PbkRYSVNOc2ZuSGNfbUY2TDYyQzFKNVZkVHAyOF9GX01vVy1DZm96ZTZJdzBoVlBOc0RuRXJablp4Yno3a291M1h6S0FMMU9JOThMa2ZxNFRaSGZjMFpINExMWDlZazlueloxSW81VmJCU1JkQ0syRDZjYUpuT2lXWVVjUTRWdmc?oc=5",
-      "source": "Tribuna de Salamanca.",
-      "published_at": "2026-12-22T15:02:07+00:00",
-      "score": 57.06,
-      "corroborating_sources": [
-        "Tribuna de Salamanca."
+        "Colexret"
       ],
       "signals": {
         "source_count": 1,
@@ -221,7 +401,7 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQXzhGV1dSUXd0bDJpLUg1eWQ2cEo0UzRVSnpkOXgybjZsYm16SEtDbkhXQ2FiYm1Hd3M1R054MFZOT19hWVdJTTZXbVY3YV9nbld3QmlfTXlWU3ZobWdiLXMxTWpPLXQ4dERaYm5ZcVpjUXBfV0NTUThyQTN5NFFBR2pWcUNjNzQwQlEwRUpjdTRzNU80ZFZ5a3B0SjZPR0psdDYxSlgwRQ?oc=5",
       "source": "Cabo Mil Radio",
       "published_at": "2026-12-21T16:48:29+00:00",
-      "score": 56.42,
+      "score": 51.5,
       "corroborating_sources": [
         "Cabo Mil Radio",
         "Diario en Positivo"
@@ -232,14 +412,14 @@
       }
     },
     {
-      "id": "acaf6c7a70d9a8c8",
-      "title": "Canciller Roberto Velasco califica como positivo el balance de la política exterior de México en 2026 - XEVT",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdkd2a09lR2ExbmUtYmU3QlFmWTU1Y2ViMXJDa0tNN1FRcGY5MGxkckxhTnkxTlNTYTdxc1c1TDN1MUZtaE4takFGMlduQ2tfRkowS3dDcFR1YUMzUkpMQzM2U3hGTXllN0JlM0tuTU13bmdNTDlfWXFUdmY0Q1RCSUR5NllFRngyU1FuRzVFTXZBX1ZCYTA4X01RczNGLWl6Z2N5TjJnYlNvNWNsZlU3RkZjX1RkS0pNTWZQejhRWTNlOXJMb2c4VEFiLWlIRzVuaTJNRg?oc=5",
-      "source": "XEVT",
-      "published_at": "2026-12-22T03:40:00+00:00",
-      "score": 55.69,
+      "id": "8d4b9490abf53cc1",
+      "title": "India bans foreigners and OCI holders from participating in anti-government protests - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFczFVQ3VsTk92V0s3TVBRS2t4dUstQ1dxd2hST0MxTC1TMnB0NlZjNVJYRmRpMHJwZ2h2dW9TMmFrMExJeVIxam1BYUFFQnpzVVV6dVN6LVhUTEk?oc=5",
+      "source": "BBC",
+      "published_at": "2026-12-22T07:46:08+00:00",
+      "score": 51.28,
       "corroborating_sources": [
-        "XEVT"
+        "BBC"
       ],
       "signals": {
         "source_count": 1,
@@ -247,14 +427,14 @@
       }
     },
     {
-      "id": "3328475c8e34fdd8",
-      "title": "2026: la reconfiguración del poder internacional y sus costos - Grupo Animal",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZVplaVphRnV0TkNDUmJnakxPS1B3UkxJM3hMRTloTm1yYUp1SUQzWjhlTDkzMWhRcm8zQksxSmVZLXMtZWlKeFIycEZneVF0bDlnS3g0YkJuaG42Z0wwR19saUVoZlBuYlVlcjc4WUxPNjdFcjdZbHNicWtoQnBpTy1TZ3A?oc=5",
-      "source": "Grupo Animal",
-      "published_at": "2026-12-22T11:01:11+00:00",
-      "score": 53.41,
+      "id": "300e7c613e19d24b",
+      "title": "Destaca Cancillería balance positivo de México en política exterior - El Porvenir",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaXotTHRMM2FMdFFDcE9xR1FLUlJWMEdQM3ptMmFKQkpWYmdnU0dhb3JXZDRCd0FNZW90YlVPZVBrbVk5b2NYYmpuU2M5VE1KWDBxSnhGZWVlS2lnRjRWek9VdExGZjl1MW9iejE0LVlWSnN5ekJDYmpjYTNwV3VxbXpjYWtZckh2dUFmQ0w0SGstNkIzTlFrTVNJLS1wbGhSNnRwWDJZOWRTQdIBrwFBVV95cUxNRl9TdVZUQ2dxUm16MUlfcnZBMXFuTXZqTnNVTmNibW5lNzZWLXdPQWk4RVV0X3N6aFJyaHdEVDdQM3V2cUZVS1FHSTNNU3BpVHA0a0ZzcGpqSmZwOXZ6MDkxdFIzRVRxRTQzajFqLVhCdkFNUGZCeEdldEEwR0gtdU5YaXpHbmJNVk5MNHBrU3pSVXFFT1NaVVNna1p2cWNHYVBYV01XUVVjOWZMYW5Z?oc=5",
+      "source": "El Porvenir",
+      "published_at": "2026-12-22T06:40:00+00:00",
+      "score": 50.65,
       "corroborating_sources": [
-        "Grupo Animal"
+        "El Porvenir"
       ],
       "signals": {
         "source_count": 1,
@@ -267,189 +447,9 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FN05ZemlNNUR0NXRIdGxLTktURjBWSllmSm1DRXBCX2xaM0FRM2p2a0VOX2ZzcG5KaG93U0ozWjVLYjZPNkNlbzBiY0h5WVhsTXRHam5DeXg2enZySUtaVUJha0hWd1Bp?oc=5",
       "source": "World Socialist Web Site",
       "published_at": "2026-12-21T08:39:38+00:00",
-      "score": 53.35,
+      "score": 49.42,
       "corroborating_sources": [
         "World Socialist Web Site"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "8d0a7c7fdf5ac319",
-      "title": "Análise de ligas de futebol no Cade vira disputa política com a participação de parentes de autoridades - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZDdWQXV0QUMzdFg3WFFBMExDN1ZkNWJnYjRuU0dtVS1wU1lXRzhmN2kxQlpsUmg5RGd6VUYyRk5aLWo5aFFlVnU5aDVhb0R4QWlqRS1GalBKT3BEZzhoRURnSkVoam5pNlNuUVNnWEtKa2NTX1VqZzdoa1RveHpjSFAwYms4RjdLN2I1eDFuSmNMX1pyRzlMMGxmaUNIcEZDb1FZLWtpelA5ZEhfS1RVMXFkeHFaenA5WXBrbmhYTk96S1JfV3lWaWlqMHl5VnlXMXlUSk1xOExBd1pGanB0OW5ONm51alJjNUJr?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-21T18:06:00+00:00",
-      "score": 52.81,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "033933e929442758",
-      "title": "La política exterior “realista” de Trump carece de la ética del padre del realismo - La Nación",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLWZyc0FUM1lta21Ud205cG16M3FydHJMNW5HT0RXS01tQ0JDLUEzdENrU1gwTjhWSThnYXRYVlpPOUVTN0hwazluYTBsQ0RsdHFhbmx5cF9SYVNxVUdDNWlsTGZlWS1mSzNJUlZ0ZDBjRExYUkxxUnNjQ1lwSDRFQUQzYk8weVlEUXU5M3VMRWtPMXZ3UUd1aTlvUHEzRjJmbWoxRG5pVFl3NWQ4cmxBdzJNd1VyMjh4Q0xXeGx5TFpSdUpuVUZ5VGhB?oc=5",
-      "source": "La Nación",
-      "published_at": "2026-12-21T20:18:23+00:00",
-      "score": 51.03,
-      "corroborating_sources": [
-        "La Nación"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "6e05ac864ecc6ca4",
-      "title": "«La política exterior de Petro fue más ideologizada que pragmática» - Universidad Externado de Colombia",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNejV3b1F2TEhYdFRUVHZHWDEwaGVSVV9HbXppZUtnamRRNU0xRFREa3dEZjhFN19RRjBVeG1UY0xHd25uQkRzcUJsWVVBRWZUWDNIT0JjY3RnUmVmYVg5LUdjQS1ld0h0aHgxMnJ4ODhvME03UjRhMTk4Wlg2OU8xaERibWFUNTc4VEtId2IwWEtOeElEV3ZKa2VxbUE0aHZZQkZ4eXRDdXNCeU1SNldMUFNqYkhNSldMQ2hHdTQtX0lkTUlPcmNGYUpIMmI0NGpfaTNwc3pGNnlqeEE?oc=5",
-      "source": "Universidad Externado de Colombia",
-      "published_at": "2026-12-21T16:41:49+00:00",
-      "score": 49.07,
-      "corroborating_sources": [
-        "Universidad Externado de Colombia"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "e02f77b65ba9b26f",
-      "title": "OPINIÓN | México fortalece su presencia internacional y abre una nueva etapa de cooperación económica y política. - Metapolítica",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdUtqZTVocTlIOVNwaURfUnhQdHVtVWFFTWpqZ241SFJUdE1na05abWRtTl90QVVlaVFVU29VN3BpUk13SE44ZS1ZQXE1QXphVzRHOHZIY1NMTkhzaWJQNkFpamlEZ3g2OVVxTEloTEhHR0I3eU9nY0RHbnRuUFBlWXZfdlVoOTFjN0hUblM5Q2UyZnIwVTVqdXBoSjJPeFE2SW8xRll3T1RpLUc3NHlGVFV1SXM4dGJoQWVfUkpCUEdkNUZtSmVHbmp3am9INUxmQlI5TzlrYnNiOGlTMF92bVc3MUlzMkpIdlg3Y2VMNA?oc=5",
-      "source": "Metapolítica",
-      "published_at": "2026-12-21T15:49:11+00:00",
-      "score": 48.62,
-      "corroborating_sources": [
-        "Metapolítica"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "d18dbca6a2d5453a",
-      "title": "ASEAN2026 | El Sudeste Asiático y el arte de no tomar partido - Atalayar",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ21KelhybEtFTmRtQXlYcm1NWnFoaXlBYXAtTFFJdWt1VFlqN1ZUd3JOQjNwTnI0SWozZkRES1QzbjJLakZWcWFEbHNZS0VvVzE3STlpQk0wOHoxT2hWQS0xOHFFdlZNUlZyODVOMDZXOFhtemtIaG44aXo2ZGFKMzZOQ2lBd2M2SmZCZDM4RFJHUnBPTDg1dVVPZDI4bTR4MHlNX0VLOXo?oc=5",
-      "source": "Atalayar",
-      "published_at": "2026-12-21T14:30:00+00:00",
-      "score": 47.97,
-      "corroborating_sources": [
-        "Atalayar"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "de5b5d835c435a0c",
-      "title": "La UE e India firman ‘la madre de todos los acuerdos’ - Política Exterior",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDR4XzRKNmZ6dVRFaVRpSlBMeE16YW5HTEJJQ2ZXZFhOQkwyYkNPZTVZUlIwc3lLR2xBbGt6RU82QndvOGVWV29QU2tybzNOU1k3RW5sM1pySVo2UlA3UVhoZ2I2ZC05enI0TGpGaUYtMGVTb1NIUWI5X3p0RXEzTDhxTDEtT0VUSmxyUjlBOF9nREFqUTE5QUdn?oc=5",
-      "source": "Política Exterior",
-      "published_at": "2026-12-21T13:50:41+00:00",
-      "score": 47.65,
-      "corroborating_sources": [
-        "Política Exterior"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "30be43620ad595d7",
-      "title": "Diplomacia en llamas: la disruptiva política internacional de Milei - Agencia Noticias Argentinas",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjhkZ3BPQTN0WFdFd3A3UkdWZ2wwVURBR0c3aU5mTWo1QWxkLUpUN240RjlEUm01WEFTb3I2N09ucjZYWkFKTzZ0OWVhSjRxaWVCQ3hPdXFuNkVjMDdTRC1zM29LQW9PN1pROV9SOGQwSWFmT25NUG81bU82NktTQUtBWmtFV25JVklQdTV0MWdnRkN1Wk9LLXVyaWtWbFdMcDQ5WlItQmk1TlYwOHpXVnFVWVVVbjVUYTZteU83a0hBbzNMMHctTkd6LVY4UdIB3AFBVV95cUxOMTJJRk51ei1yME5uMzVrWjJZeTQyNU5QUl9zTGNfY1JHUVJSRUxTdTBQMVhBcmFmbjNYY3NqMmhnNERkSGY2NG9JNk5PQmdxM2tUb3RXMU1na3BCTXhQN1ZXa1RJUFBaVTBaT2RVckpWRm9OQ1hQQzg5aGVJc1JuaU9BSW5XdVdWVzM5ckU1ZUxOclhWQVltbEFfZUFqT3pXNVVmX3Z0TEx3WTdiemRNVzBzZnlxcDU5LWo4T2k4QzJJR0dYVXM3ay00aE1YNTVYeHBtWGFCanVIYkg1?oc=5",
-      "source": "Agencia Noticias Argentinas",
-      "published_at": "2026-12-20T13:25:13+00:00",
-      "score": 47.19,
-      "corroborating_sources": [
-        "Agencia Noticias Argentinas"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "53876d47c17f4310",
-      "title": "Israel, Ucrania, China y la irrelevancia de la política internacional española - Atalayar",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUlhJNkRydjRSYndkanZDdlZGeXd5NE90MVEwMWF3WGVfV0I5Z2lDODhKbl81d1BJb1dGV19ZemZlSUxUS3BEXzNaV29VVDhXVnhJV1oxYjk4QVhIZmNpRE00S3VwMXMzSFo4YXU0eVExTlkxSmFJZkR1UVJmQmtFdTlKRFVweURHMjVBMF9yaUJWVEN5NlUxcXNoM1BTQ1N3RVN3NGxHUmM2Q0plcjhVZFJOSDA4R1g2aVNxbWZFaE5vTHc?oc=5",
-      "source": "Atalayar",
-      "published_at": "2026-12-21T11:20:10+00:00",
-      "score": 46.5,
-      "corroborating_sources": [
-        "Atalayar"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "0527a4333ccdd8ac",
-      "title": "Sheinbaum se opone a una intervención militar de EU en Cuba y pide resolver diferencias mediante el diálogo - Baja News",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVjFtVjBfYkxHUVdXY2FvVlU2amx6c1liN1paSlN4Njc2dlJoU3dfSGNTYTZBOExGTlotZUF3VWJoc3Q5NkRoWnVtdWhDZlppdlB1QUpEUmNaLVJ1WGRGMGs2MnNDMjBocXdHWnhPNzc2dDc1dUhXWlByaThUdjJKVkI0dUM2YmR4ZDd1V2lGZi1MZzh4MXItYXRmeUg2WThNdjdSOGlHWFZiTXI2WG9lZy03dHVKNmsxY1otQ2FpemdDdGhYM2haOWZ3OXJNOXAzVFRyN3NxOVFkM1hUZzhkNA?oc=5",
-      "source": "Baja News",
-      "published_at": "2026-12-22T01:26:31+00:00",
-      "score": 46.18,
-      "corroborating_sources": [
-        "Baja News"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "deffc57a4bbf2a5f",
-      "title": "El Gobierno y el PP retomarán el martes el traspaso de poderes con economía y política exterior - Canal Extremadura",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeWJ5azMwYTFPa2N5UDZ1NDNSSXJwZ19ZVDViM2psQk9RaEwwVk94Smk3alpsdmFqeGg3Nm56UWNkMm81WGJkaERKZXh0Uk5LUEx0SHJLVGo3Ukw4T0pLYy1jeUpfU0N0Qldoa3JBZEtaWnNKX2pKSnhodmZRamlrNGdyTjBvRERqQ292ZGpZbXF0MS1NSXhMSnRCMEhqU0U5bzd5bzJFMkFxMGxKQUtMeXh3Qm1rRVc1cjN3cXktXy1Ma01K?oc=5",
-      "source": "Canal Extremadura",
-      "published_at": "2026-12-21T06:24:37+00:00",
-      "score": 44.45,
-      "corroborating_sources": [
-        "Canal Extremadura"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "53bd15e949e6d417",
-      "title": "As principais disputas políticas do Brasil no cenário internacional em 2026 (parte 1) - Tribuna do Sertão",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTHpzSG1BWDhoY2ppRWlmUDFvb1FtZUFVZmI5UnJMQzFicktXVHBZbXVYbG9MX19yckZkbEcwOEw0bWI0bXR0eUN6QTlBaEljbjhHTGFiT251Vy1kZDEyU0ZjQnQ0Y1R4T3E3aXYxclFZeEZRaTRyUTJqNkxGLU5INEtzZDdfNllXWkV0RXpldzJhT3U5dlhuOHFmX2hhNkRZbkhUbVVsNWlWVXBoeEt3ZTBQc3ZqZGw2dGpvcGlLX1NBcHNBa2hGbWJIazRmRl9VcDlIdWpsVW02Z3c?oc=5",
-      "source": "Tribuna do Sertão",
-      "published_at": "2026-12-21T21:31:00+00:00",
-      "score": 43.73,
-      "corroborating_sources": [
-        "Tribuna do Sertão"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "820d516274badca5",
-      "title": "Cita del Sábado: Diálogos sobre Cuba en la Política Exterior de EE.UU. - Radio Habana Cuba",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZHFfVk9ubGVQRDBub3dHRzVHQy1BT0FqT2lWME1GaHVEZVFnRThBNENhXy1jWmZtZV9La3lROWxjamRKRXJHR25aV2pfZHlUdzdfUGNLZjB0bnBFdXR2bUc0U09kRDM3VmJWSnZWQlI4MXgyVlVnT3BpME9EdVR3Vjhmb05NdTdSU3piNzlFV05XTnhrb3FN?oc=5",
-      "source": "Radio Habana Cuba",
-      "published_at": "2026-12-21T03:27:10+00:00",
-      "score": 43.35,
-      "corroborating_sources": [
-        "Radio Habana Cuba"
       ],
       "signals": {
         "source_count": 1,
@@ -459,16 +459,7 @@
   ],
   "source_status": {
     "configured": 10,
-    "successful": 8,
-    "errors": [
-      {
-        "feed": "Poder360",
-        "error": "HTTPError"
-      },
-      {
-        "feed": "Mundo — inglês",
-        "error": "HTTPError"
-      }
-    ]
+    "successful": 10,
+    "errors": []
   }
 }
