@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T11:35:43.133856+00:00",
-  "next_update_expected_at": "2026-12-25T15:35:43.133856+00:00",
+  "generated_at": "2026-12-25T18:45:39.284554+00:00",
+  "next_update_expected_at": "2026-12-25T22:45:39.284554+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
@@ -11,7 +11,7 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04S1F6YldLU3FSbTJTQzFDck5ydzRTbFBWLXVYUmFpdnJhQ05KZE9qNVhYVWhsYjBtRHdJUmVSVTJyTmUwRlUtSVg4LV9BRGRzVGc?oc=5",
       "source": "Instagram",
       "published_at": "2026-12-25T11:12:42+00:00",
-      "score": 78.0,
+      "score": 69.96,
       "corroborating_sources": [
         "Instagram"
       ],
@@ -21,14 +21,74 @@
       }
     },
     {
-      "id": "65652feebb7b0eef",
-      "title": "Las 7 mejores películas y documentales de 2026 para entender la política internacional - El Correo Gallego",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVXZ6NFN6WFg4NGpiMmYwXzE0UFlFLU43YWU4cDR6ZWU1N0dLem4tNDJNc0xkVHR1ck02ZVEtb3hySXJqc3d5aFRjS0ZfWVBodFZ0RENJeEhHaGMzZ2ptWjctNGI1TklHNDF5ajNja3c0b2lsSVVtQ0kzMzZFV0xCdHc2a2ttb1UxU1o5QlRZdFZUaXg1WHg2SEFMeXhZd0MyazRhMGF6bFRMTHZGOWFJT25fcDhqdmZINTNNYnYzTXlnTE4wa0VxMjhlcGNmTXk4eEkyLWdOa3JnYS0xZUQwektn0gHnAUFVX3lxTE5TYUpzeGNqVFRfU3pfZXBTVVhicEN3OHlyaU1fU0IycTdiUDdsNWZzM2Rfa0xENlNqTHQ4Ymh3QU9weG12R0l0cDEwcXMwSzJfcmtjWTg4VXdncXRjYnFMYjdOYXZfd3Q1c1FoNmdwc0t6U2VnX29BZW1HYkl4RVdodXZibFpMTHgtSnBobkV6UmsyeTB6bGFFaVR5aWNZOHdtLVZoZU9vRWEwRW1VZ3RPMFZlZGV3X3J6dmdNdGdCdG5HQkZvSGxLLU5mcjlybW9QR0pLVWhaWWhtOWVzc05OcmJCZTVvYw?oc=5",
-      "source": "El Correo Gallego",
+      "id": "a41195d3377e9aec",
+      "title": "Las 7 mejores películas y documentales de 2026 para entender la política internacional - El Periódico",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb3JIRFV3N3hkWlM1d2RRYzBaV1BReEpkelA5Q0NDNG0wOXpOZUVCbklnc3ZMZmQ0dGJwY1BrX0tycGtueG1XdFdhNG9Lb3NPZTFDNmVEMWIyeFBOR2VuNVVILXItTlhYNWRaWTk2NjZ0eExyODlmcVNLblFFQTdqcXhvYlp2bFg1SW9SY292NW1HZ2JZNk8zemJraGlsejh5eTRjTXZiVGI4NDFSRXZtaDNmTDlHUXVwWF91cTR0bmtyYzZyVDQzSlIyTl9WSURCeWJIS1dkRzhhc3R2d0x4dVM4VdIB4wFBVV95cUxPc1Bxc3FaZHkzdEVodHdXTk4wemlMbF9EZnRZYVh6RDlub1R0YjVpLTgwNENoUmZlQS12OXdoLUhIT1RIR2p5VmF0Q1dzdTQ1ME8xVVpvdTlQVldpdG0zaEZUV19Vbks1enFFLVpwMVJzbHBPbUhPcGxPeHRSZV9LYnpiOVNCcFUzS3RhOXlpUzlRWjZYRVVPSGllTmNBVDZyVnZBTzJTbExWcmxFVlM4U05jYnJndk5KZjhnVFpEMmsxZ1EtOURyTVcxdXB6cFJwdUxMY0p6MWZMUWsxS0R2MlYzMA?oc=5",
+      "source": "El Periódico",
       "published_at": "2026-12-25T11:00:57+00:00",
-      "score": 74.76,
+      "score": 66.77,
       "corroborating_sources": [
-        "El Correo Gallego"
+        "El Periódico"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "3651147f4ebbd0f9",
+      "title": "Wars, Trump’s declining power and Europe’s discontent: The world in 2026 - The Age",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzVLSG1UdUdPZHA1SjhDZHJWVW5vSkt3ZWR6Z3dwOC1uM1d0clI1dXFxWGY0cEM0Y2d4cERYdjI1VEtGVGJWbl9BcXJBVFVqQnJMNWVjTWd5XzV5VnhPRGRtbUUzSGc2eGIzdkxZel8xbXhETHA0c3VOaGk5Q1R0VUNRRXg2R0ZfLWNFa2I0UGxKMmJUbDVpaEpYcHBpLWtsbENSMmxKV2xnRUUybXY0N3dlYWtIc2tyZktvQ3kzbXNIMzRjT1AxUGZFT0ZsbldyU2sw?oc=5",
+      "source": "The Age",
+      "published_at": "2026-12-25T18:00:00+00:00",
+      "score": 66.54,
+      "corroborating_sources": [
+        "The Age"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "34d4f1fdfa5bd8e5",
+      "title": "Brasil não pode vender minerais críticos a preço de banana, diz Lula - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa2ktejdvaHhJOHQ4ZmVCdFY5OVloTC1QN01TejFHRUh1aWJsaXFJOG9rTGRFVmx3aTAxOG1LYTB6Rl9wbnhMektyZGZ2OEV5M2JwQnVqQlpCLUNWRlJlUV9RWGxvVExDMUJaRFVmeXdPRko0QTdyYVc0bUl3bHZTTGU2Tk9EWFBMX2JWWmxWMDhpbHVYNjVXODFxdEg3NGtIajNFLS1MbXR4S1FYNXVUbQ?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-25T14:48:37+00:00",
+      "score": 65.8,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "7565a6450e8e12f6",
+      "title": "China pide a Washington que ponga fin a las amenazas militares contra Cuba - El Informador",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY2ttY3ZZQXQ3dlVjYkc5Q1NDZHdHRFpfT2piZ1BCMTVZak9yaFpEZHRiUmNqNmpMYWhXX1pHTDl1ZmxBM053bGN5eHJBWnJhTkFIUGUxVFRQMzR0bmhIdl9KWHVfRlNGMEhFS0NuOTdvVUVIcGY3X3NiQzc2V2RaU1ByNmxPWGR0di0yemdnZjFoVGI5ZW13OEdrS1F1TDJVSFVBMlR5SkVjSkV1SzlxLXNza19qbEV0Q2ptR0x6SGxuX3BvMWNtSUNGY1hEbWRTN3BmVWNYZ21pRElGY2VQZDhn0gHnAUFVX3lxTFBBYzAzZHEtM1pLdHlFUlRmbThEZzZUZndfTXRfWnlzOU1BdS1INEFOTmdVc0xzd2NfQjNCVjlSaHl4dXREeDBKRkY5UFphRGEzZm00eC02bU1TZzhyR2Jkd2NDZTdlbmpOckk5OXdQblljS0VGcXhTWDBOQlJEMlpfZVZxaEZZaTFMMEhuQ2NJNUlERDh3blFwX2lXRlZxcTRLNUh1QTVHSjJoeWxZOHp0QXhVR3h6WlVRR2Z4bExFclZSeTdDc2JCV2hUY0lmN0dCT2RMT2dxa2dIcXRfb2pmMm9mWGgxaw?oc=5",
+      "source": "El Informador",
+      "published_at": "2026-12-25T17:02:42+00:00",
+      "score": 65.38,
+      "corroborating_sources": [
+        "El Informador"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "f7ac1b07ffe48bbf",
+      "title": "“El año más importante de la historia”: el mensaje de Navidad de Javier Milei y sus definiciones sobre la inflación - Canal26",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcnJZSHRmVHh3amFVOUFLaG1fQUJJUS1hMWJKb3RWdGczVm5PR1hJemlzNWlDYkoxUkFodnpvS3RhcF9OTnNiZ3ZHR0FYbXBNaDQ0UEdfM0VkQzBOc29UU0ZRVHQ2aHE5YnZacEpZTjhfcWF3dldYaXJUcFE3QlhEc21lNnpnbmlLekNJQ1V1aFY1UFpHZzhSaUFKaW5jLUtyUWRoWFdFdEpVT0tZS2N1N3psM1VqTnQ0TU9oTmRMa1RMSjNyOUg3N3pUY0ZMWnB4VnRtSlZHQjVvdkxGVnA3V09FdTZvLVBqU2QxVnZB?oc=5",
+      "source": "Canal26",
+      "published_at": "2026-12-25T16:00:33+00:00",
+      "score": 64.17,
+      "corroborating_sources": [
+        "Canal26"
       ],
       "signals": {
         "source_count": 1,
@@ -41,7 +101,7 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kamtTaHVsR2I0Zm9pbGEzTkRXZlktUk1CVnNzX29UMU0wa0Q5MlZEU19JSk1tQS1SOHZUaWRDVExLZzF0WnV0Vm0wQkh5R3ZQT2F3WWZkWDVSbm8?oc=5",
       "source": "Thai PBS World",
       "published_at": "2026-12-25T07:49:16+00:00",
-      "score": 71.0,
+      "score": 63.68,
       "corroborating_sources": [
         "Thai PBS World"
       ],
@@ -56,9 +116,24 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRFRSTV9xQUx1UU1lTTM0VlBCa21tMUdBU3lGaGlTVGpqS2VhMnBLc0F4N2VGbDE3REluN3E0a2lpa1VfdlNIdDlodTVmVjFoRHBkREZKOEYyT1FfY1FBV1dxcmw0dVR1X1hmTkkzMk5OWjgxczRhTGlPRWt5NW1mR1B2LUw0MFhGMGltVEhMSzFwM0lYZWpnUHp1UXp0S2hTWEttLVZMUkFGdC1kdDM0YTlUSUpKRWVsWTYxVlhiMzNVYzM2dUlneG80NHFQNWtoLUdKelF2b1diUVpxTHFFOA?oc=5",
       "source": "Soompi",
       "published_at": "2026-12-25T05:52:43+00:00",
-      "score": 68.87,
+      "score": 61.94,
       "corroborating_sources": [
         "Soompi"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "cfb7d7180c2316aa",
+      "title": "Uganda’s Ruling Party Backs Museveni’s Son for 2031 Election - World Politics Review",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRFExOUhRVkZ4SE5DV095NHk5N1dTNmF3SklXc2FrS0JQMXhicERKWEswZG9ETDF3dUJRYkNVN2hFdzNTUjItbER2a0NBZGdKWDkyOHNhLXlKeWZfWk5DTTNkZDJaN3BGdEJ0dEVhQURFZWRxb3BQV2NyaDVvVERaOGRDdU0?oc=5",
+      "source": "World Politics Review",
+      "published_at": "2026-12-23T19:46:53+00:00",
+      "score": 58.68,
+      "corroborating_sources": [
+        "World Politics Review"
       ],
       "signals": {
         "source_count": 1,
@@ -71,24 +146,9 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBibV8xcnlvNEtpXzkxOUFkUkE2N2tEaXJJVFpFS3ItX1FoekxnSlN4Nnp5bGtQWmJGdFJ3cjBVM21CTXVkX2dVb1dyWVg0ZHh2UUVraEZuZ1hrUnFmMXI1RkhzMGwxVVlqNzNaXw?oc=5",
       "source": "Metrópoles",
       "published_at": "2026-12-25T06:00:00+00:00",
-      "score": 64.0,
+      "score": 57.05,
       "corroborating_sources": [
         "Metrópoles"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "f58077f1e9e3d645",
-      "title": "¿Qué tipo de Occidente le conviene a Rusia? Análisis. - Por El Ojo de la Cerradura - Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9IcHNHWE5vcGhDVWZiUzhhMnJmZEozZUFWVGFFc24tODc2cTVYcGNXUWl1QW1xMGxnakJB?oc=5",
-      "source": "Howl.link",
-      "published_at": "2026-12-25T03:20:44+00:00",
-      "score": 58.26,
-      "corroborating_sources": [
-        "Howl.link"
       ],
       "signals": {
         "source_count": 1,
@@ -101,7 +161,7 @@
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmQTNabFliLVZnUUlCYUFldjNQcUFPRmxmT0dQU05nQ2hDNC1tS3BPZWZMU2dJYWlLR2tJb0R4T3JIeU5ZbTJNZHFjbw?oc=5",
       "source": "FarodiRoma",
       "published_at": "2026-12-24T17:42:54+00:00",
-      "score": 57.86,
+      "score": 52.92,
       "corroborating_sources": [
         "FarodiRoma"
       ],
@@ -116,9 +176,24 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU1k1dkZYNno3THlZVjNqNkNMOHJ4c1QtYVl5YXo3SkFIVzYzMW1tR0NSMmFkMUZqS00xcGRKdm9YZnBVZDNZdXpJMFZyNG5tSXZ4b0Z3c2hzelFXMGtpVTlVWVFXb0dPaUtPRVdfYmFKWVVpYlpwVmVqQjNsVldDMG5UTy1OTjRlTnFUTG5KSk4zeFBUSzFTOUpNQVNJRDB2UTFaRg?oc=5",
       "source": "Metrópoles",
       "published_at": "2026-12-23T17:01:00+00:00",
-      "score": 55.27,
+      "score": 52.78,
       "corroborating_sources": [
         "Metrópoles"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "f58077f1e9e3d645",
+      "title": "¿Qué tipo de Occidente le conviene a Rusia? Análisis. - Por El Ojo de la Cerradura - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9IcHNHWE5vcGhDVWZiUzhhMnJmZEozZUFWVGFFc24tODc2cTVYcGNXUWl1QW1xMGxnakJB?oc=5",
+      "source": "Howl.link",
+      "published_at": "2026-12-25T03:20:44+00:00",
+      "score": 51.8,
+      "corroborating_sources": [
+        "Howl.link"
       ],
       "signals": {
         "source_count": 1,
@@ -131,7 +206,7 @@
       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOdmthTEVabjE0Y0podjhKcVZiU0pfenJ2WWRqSEp6MlZCUlVUcjZ4Qlk0dWVVbFp2YkxYdXlFcXlsOGtUOVpFbU94aHBXck11WTI3RHFKQTlNbGlETU1XTnNHY0RBeExXZzlwbjRTVkdMeks1WG8teDdOSnN5LU80NnBpSDdKZTBYcmM0aUlQd1RteUxPOHgteHlnZm1PNmJtMHR5bFZzZmtrd3N1MkllbGhzT0NCUS1iSFU1NEc5eWw4TjgwLU41ZGg4bm1Mc05tWkF1QS1hWk8xMDNTS1FXZ0VzdS1tUzMyS2VUVHppSVNRR21xY3RDSkpYazd1WGNndktkVWtneHVwQlg4S01LU1B6bzRydXh1T1JCQUFORHFVX0k?oc=5",
       "source": "Folha de S.Paulo",
       "published_at": "2026-12-23T20:18:00+00:00",
-      "score": 53.58,
+      "score": 50.86,
       "corroborating_sources": [
         "Folha de S.Paulo"
       ],
@@ -141,14 +216,14 @@
       }
     },
     {
-      "id": "ab2ee17d109b4cc4",
-      "title": "Javier Milei: The US will help Argentina ‘recover’ Falkland Islands - The Times",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM3Zld2dzZDMwWmlWWUlvbF9QSEtWRDlMTUVFN0NzVXZTLTFES1BjczNOalBhTkxmc0s4dlZvbXU1RzVabXB6N0d1VEYwWjczeHUwcHY3NXgtclF5RndTUkFfQURnQlhiTEU0VzdOYVA1cXN3ak0zaXlySFp6WUJGWUpFXzNjRTI0UldQb1dOMlFRNTlhcFE?oc=5",
-      "source": "The Times",
-      "published_at": "2026-12-24T20:01:25+00:00",
-      "score": 51.68,
+      "id": "b0e06e0f73043ca0",
+      "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity in US politics - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaThpWVFGdTVVdC1FdE5VVTFhYkYwOXcyRFl3OUFkNnN4SkVNTXAtM2x1ZzVyM2phY1B6ZG4zcXBBWVc2TVMwZ0Z5WllzTlVKX1hzMk9uU0kzWU1vN0JuSHN1c2xZOUd4V0NoSXY1dHRMbHVvUkxLVmJ1S0Zic0FIU0k3QkNVNEFIZ0RwWWh3elNlOUJYRURXNE5ZSXZsaWl6RFkxa0dYbENsSkkxQUp2SE9wYTBzSUFrdDhJcG9qc2hmU3VOTlF3bXFVd2t5TFJoTGVmdg?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-24T12:03:14+00:00",
+      "score": 49.65,
       "corroborating_sources": [
-        "The Times"
+        "The Seattle Times"
       ],
       "signals": {
         "source_count": 1,
@@ -161,7 +236,7 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52ZmRQU0E4YTdlRUlncmM2dWdkb3RaMXBFZDZxR1NaQnVZUVlsWjJIRTdtSllXejk2RzJTdTBIRmc1QkJmLVBuREJaZzN3M3BocVHSAVdBVV95cUxPNS1lN3p1U19jYk9hZ2RROXVFQUtzZlJpcXFnTmE0TFdvTjBtb1kzOTI2cEhyZUYzS3lXSlljTUxvOUppeERNTnIzTGxDWGtsS2lReWdWa2M?oc=5",
       "source": "Armenpress",
       "published_at": "2026-12-24T08:02:00+00:00",
-      "score": 51.4,
+      "score": 47.63,
       "corroborating_sources": [
         "Armenpress"
       ],
@@ -171,14 +246,14 @@
       }
     },
     {
-      "id": "762c2a9e7c9e7bef",
-      "title": "La diáspora azerbaiyana reafirma su unidad y solidaridad en una videoconferencia internacional - Azərtac",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXlQbjU1d3NIcElpX2cwMXFteDVuNDFfTG5faklDQXgyN3B4NnE0bGtTX3NlRlA2ajN3dzBHRDBTeW8tcl9nUWlKeGFuMHBlTE4yNDlnNjVvZFZFSnZURURIalE3NG1jc1oxQkdRNUxXZTdscFRDWjJleG9VckdyQ1NhT1ZaMU44TjVGd2FBdnJRM2dkNTFZd2RIdlhQRTZUWVhvXzhQRFZwbW5xV3VXN19qWWs4bmdrR3JwLUZBWWExcFpaYWNDVg?oc=5",
-      "source": "Azərtac",
-      "published_at": "2026-12-24T17:31:00+00:00",
-      "score": 49.71,
+      "id": "dc2cd42352add69e",
+      "title": "Mudança de governo em Israel não deve alterar política externa, diz professora - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkJYbWo5UFhPRUVSZzdzYnhmSEZidzNRbkFzcjJzTWFOSjdLN0cyOVNYb2EyTlFpb2dsOC1uVDRBenJGYzF3MFk4NThCSzVhaFlSU3hwSUQxekpXXzB1WFpPel9xT19VcFByYVVVTzJIOE9hTEgyLThlOEZCWlNOeU5RUTNJUFBHeUxLWGp4UkVXX05MWDRTQ19WR2FWVktrblFUWVQwVFNSQzN3WnhvcEQ4MG1FYi1TMzM3MnFn?oc=5",
+      "source": "CNN Brasil",
+      "published_at": "2026-12-23T07:08:18+00:00",
+      "score": 47.07,
       "corroborating_sources": [
-        "Azərtac"
+        "CNN Brasil"
       ],
       "signals": {
         "source_count": 1,
@@ -191,7 +266,7 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1h6UjRUaUJ6NXZDRUFtcTA3SDdsNFprX0xMbjVfY1Y3OWt6ZFc3U2VIMnFuYXppSlJhRlZ0cGU2d3lKSTJmdnJuREMyMnN4ZThyZ21vM1YtakE4eVlVYldPR25WMlR3ck9IbnhlWmV2TlEzcExLRjc5TE1ydHJYczU1T3pLcHVPZHBfSFhsTjJObGR0b0JITFNZWVpnc21PMWRBRXAxSkF0VmdGUlNOdmlSZw?oc=5",
       "source": "The Seattle Times",
       "published_at": "2026-12-24T04:50:12+00:00",
-      "score": 49.63,
+      "score": 46.17,
       "corroborating_sources": [
         "The Seattle Times"
       ],
@@ -206,39 +281,9 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa0pKRWxBTDN6cnJXY1lKenc2QXlOLVg1M0RUakM0Y1dfdm8zelRGdFZWU21xX1hlTGhxZ3dQbDd4ckNnS1Z6Ni1HYWpyMVZydmM2ZkNaeV85S0NXZ0F2WVlXdzRSTktCX3VVLWdQd3h3dTAtM0xNZ1I5UG5LNEhQYTBXQ184bXp3X01mLTBha1h4cURfWFhvUXdCRF9DQkhSUFdFY2RJZnVST1owNmRkdFNIcU5KbkRJeF92TEFuS2ZpQQ?oc=5",
       "source": "Folha de S.Paulo",
       "published_at": "2026-12-24T12:24:00+00:00",
-      "score": 49.1,
+      "score": 44.84,
       "corroborating_sources": [
         "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "dc2cd42352add69e",
-      "title": "Mudança de governo em Israel não deve alterar política externa, diz professora - CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkJYbWo5UFhPRUVSZzdzYnhmSEZidzNRbkFzcjJzTWFOSjdLN0cyOVNYb2EyTlFpb2dsOC1uVDRBenJGYzF3MFk4NThCSzVhaFlSU3hwSUQxekpXXzB1WFpPel9xT19VcFByYVVVTzJIOE9hTEgyLThlOEZCWlNOeU5RUTNJUFBHeUxLWGp4UkVXX05MWDRTQ19WR2FWVktrblFUWVQwVFNSQzN3WnhvcEQ4MG1FYi1TMzM3MnFn?oc=5",
-      "source": "CNN Brasil",
-      "published_at": "2026-12-23T07:08:18+00:00",
-      "score": 48.96,
-      "corroborating_sources": [
-        "CNN Brasil"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "5f27724c0acaf81a",
-      "title": "Cabotaje y apertura de los ríos: “Estados Unidos protege su transporte y no lo desregula” - Cadena 3 Argentina",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLVVDT204dUkxRVp1S1BCU21kTTZhSmdBaDFBa19qY2RocjNHWDdtOGtKenMwWjk3UWlwVmdWdE4xZ3VndnFWdU5XVmVLUE40RndPSnVjdlNIcTR2bFFNczZlWHB6LVZrVUQ1TVVxZjVyQVQtX2NTbjBBY2ROMUZ3X0VITU1Ka3VnSWpCZ1lTVEt1Ym9zNzRZaG9xVWMxM2tKRVVxaWhwQXRveVhsLWI4b1ZqY3NLaHJIeHV1Mm9jMDB2SUdFSURHWnZQOEFJOTNSSWtiYmFUa9IB3AFBVV95cUxQZUNlNGZvY1pYMloxOWFPeVRsdVR4UGFYTWZiY0J3M3Z3M3JWY0VxTmUzcXQ2cFp0bk5WbkI2UUdOTDlJVGhXNkF3cEFCM3dnbzVUamFCdVpWQndJS3ZKZF9NMVRvNWZ2cUUwZFAyVFBsRkxCNUQwaFhsS2FtSnBvTndPT2l2Q0o5X3RSdlBac3I4VHFLX0ZPNDl1am01MkRMYzJsT2NTM05obFo0X3phNk5pRktJNjREWTk1Sk9USTloXzZZTHU2REc1ZVRJSG9fU0F4T3RFNjcyc1BZ?oc=5",
-      "source": "Cadena 3 Argentina",
-      "published_at": "2026-12-24T14:21:04+00:00",
-      "score": 47.42,
-      "corroborating_sources": [
-        "Cadena 3 Argentina"
       ],
       "signals": {
         "source_count": 1,
@@ -251,7 +296,7 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMklJYkxOM1hVSjNIRXZJeXBweHh4Zm5PaEF5T3ZjRVRUcjF4Z0JlMDRhcVU1ZV80UHctdHRqYmh6bUx1RnRrZmVlb1pxUVFURkJXU21vbFN5b2FTZnhQWUlRNFNWSjI1YjNubWExMXJWZ3pvVUNSd1dtOEVKMDJzWm1mT2JrekhMbWxNY1Qza2pCSnhqTWZUMnJCWGo4XzZsUC04ZVBMN1o4c0w1YW11dmswcw?oc=5",
       "source": "Metrópoles",
       "published_at": "2026-12-23T16:11:00+00:00",
-      "score": 46.95,
+      "score": 44.52,
       "corroborating_sources": [
         "Metrópoles"
       ],
@@ -266,7 +311,7 @@
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOemlBOVotVlBxV0lSeFRidjk0Um5DU3NzUlR0Nm9hZ1pPMHRaMjNKbS15T2FrRUJ3RUQ4Zk1HYXJTWVdxd0M3aVNJVFhseDhQUU5TaU1Rc0NWbU04R0RndkpvMkF6dFI5ZVQ1bVhCak9yVXN0N3RmWXl2bHJzd3FybE5OZzEzUW1tVE9TWGRoT0JyNmN5MUpEc1lRVjVaUU1LWl9VaXd1VWtoOXBTQlBuZDJMQ05HZVZLZXN2c2t3V25zQlJlb1Y2cFRGY212ck1MUnVPQktfcFN0Wi1LSU1NMXJteGpsTEJITWJiZ0JyT3BZLWFiMEttOE9rR0VNLVEyRlNIWNIBkwJBVV95cUxORUR4bnJLaE9PRmE5ZEJJMU14RWVxWjJYYjZFZkxGMkpGNXRpUVhZbGlKQmcwY3NxUGJzOGxsMjh4bVotbmFDWkZJNlE3OW1OWlBNSjRyWEdmNkNCTXVsMGJYWWU3SEdnUV9iQ3J4dHV3NUxVZURUd1VNNGFFQVFVMlF0M05HTzNBSEItbVRrQTVNZ0tScjJLYVVpOGktWnh3ZWtzWEYyV1JWaGJ5Yl8xV3Y0RkNHODJJUm53aUV6Y1ljY05TUnktcHM0QmFDUVQzZmRJemZOVUpOSGVBTTFfSk02NVZ6NWtJc01LV0gwb1pIekNJNy1tb3ptaW01SXNXUkhxcDhqWWZELVhwYkE1UGFQbw?oc=5",
       "source": "Agencia Noticias Argentinas",
       "published_at": "2026-12-23T21:34:00+00:00",
-      "score": 46.12,
+      "score": 43.3,
       "corroborating_sources": [
         "Agencia Noticias Argentinas"
       ],
@@ -281,7 +326,7 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQmFfbDVUcy1odFppaXFBdUZkMlI0dzVJemRWX0xGcWhQYTktdnRCSWpyem5pcTE4c2JQX0pnQTQzaHp0SHZKbkZEZjhKaEdHQWptWnMtN1czZ0ZvcnBsNklWSGRIVGVjMXVnWEZYV1FIbFVvLXZERmd0T0hmMnZLVGdHNWZmcjR6V0J2WEtueHEtY1dQZUNPeTdKcWJaVktRR3RBYVhyVlA4dFFIUDFTWHdScnc3ZjFVSVBsM2M3dm5vTnFnS2lKbFNheTY3UQ?oc=5",
       "source": "Filo News",
       "published_at": "2026-12-23T21:23:14+00:00",
-      "score": 46.05,
+      "score": 43.24,
       "corroborating_sources": [
         "Filo News"
       ],
@@ -296,7 +341,7 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT0RaVFgteU5TVldUYnFTLS1JNERuWVd5dXVYS0R2Smx3WFRsM0RNdklRSDJTRDV5bHdfR3B0LVZGSjFqX1Jqd09hMU5OM0Q3Uy1VV3FoMXNvbUFIQ0tXY09kZ3BCbGVvTXhMWFEyLVNlTkZwVFFucnI0NllWcG4tVmt5VmhRN1ItS2NVX0xsYVhOWGpIblFCWEVaUHFSRHBJYTVJWlNTVTdBRENrcDJRTWczdTNhRHgzTG5BOVpQSkd3WmQ2cUZ3?oc=5",
       "source": "Info del Estero",
       "published_at": "2026-12-23T21:17:31+00:00",
-      "score": 46.01,
+      "score": 43.2,
       "corroborating_sources": [
         "Info del Estero"
       ],
@@ -311,7 +356,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBadjFONEtjYzFmUTNMajZhbXNDdTdVSkJibHhIM1Nsb01lODFmYzktSDh2T1p3Nnh6NU04UjA5RGtfSks0SmtDVWhHeVdqSGJheTFGNTd4aE1Ca1RqT0t4UlFEVEFUSVk?oc=5",
       "source": "HOY ROJAS",
       "published_at": "2026-12-23T20:34:32+00:00",
-      "score": 45.7,
+      "score": 42.95,
       "corroborating_sources": [
         "HOY ROJAS"
       ],
@@ -326,69 +371,9 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT044d0NkX3pjTTNETkRPSnlNTGNUQmQwWnJXOFNxbFFOY2hGX1cyeXlZSE5ORG5oV1ZJRFpPdVdBUk5qSERkSjFGRU5zVC13cHdpVkswdWFHdFo3SHpTR0EzSmFDV1h0YzFEc1F5TG5zZDVKNThjS0drOG9aVHd1VHU1LXBpSDJHV0JpRUltLXE0bVl1Y1gxRlg2cWJYZWV6Zm9kX1hiRGFJWXNFVU9VaV9kc0RzbjR4S3Y5bEpwZmRDa3M?oc=5",
       "source": "Universidad de Chile",
       "published_at": "2026-12-23T19:59:35+00:00",
-      "score": 45.45,
+      "score": 42.75,
       "corroborating_sources": [
         "Universidad de Chile"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "96503e1885ce6a48",
-      "title": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSFRNMFUzcUdKMWJSSFpxN2tEWjJMQU5kRGN0dHhrZ0ZZMEZIZGt3OFlEXzlBMzJpdmVFTW5SVzhoTEZZbnozQ2xIZlhvb1k2QVNBNkNzelNoV2lvUW9MWDNQUjl2VnVEMnk3MXk2RVlHdUNSaWMyS3ZzdklKa181MDFmUjVlNWc4RWtyVmJ5MXVkRVg0d3RPc05nTjEybkxlN3NXVkxn?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-12-24T10:35:00+00:00",
-      "score": 44.94,
-      "corroborating_sources": [
-        "The Guardian"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "f40403edfda2da14",
-      "title": "Trump lauds Clint Eastwood's conservative politics after actor's death - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTBpWWQ3X01OQ2FqRE40V1ZBT2U2bTIzU19QS1dZMk1mVzYyRENscnFoRWVnaHp3cXRLX3hUNVhGd05TNWNjNHBadzUycExxMXplbHBRVXMyRGt6QjMwZmM0VVI4cldrclQyTzdrSjNEQTE2aE9xd05hdW9uWlB1cnkyazFCU0NXWVVqU1NISW1GZVpQUkRHQkN2blhOS005YW1VeHpVazZjYi14M0IxNk1DVQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-23T16:05:37+00:00",
-      "score": 43.92,
-      "corroborating_sources": [
-        "Reuters"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "7e2d4036ba571759",
-      "title": "Russia’s Globalized Market for Foreign Fighters Gets an AI Upgrade - World Politics Review",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGxxMnVGTi1PVnc4TEJxaWhKQW1uMWtvMjNJVGttZjZJaEZmYUR2Yk56dDlhTjY4X0pTTGJjMDdfYlotcjJIWU9rejdNN1JPaWlvSEpHTEc5RjB0TkwzczhtTzlwZ184WXhRamIyYno3cEhCR0NPMml0d2lXMENZZy1hVVlNMHVNUEt4dXliZWw2LTByRG14Xw?oc=5",
-      "source": "World Politics Review",
-      "published_at": "2026-12-23T14:33:34+00:00",
-      "score": 43.36,
-      "corroborating_sources": [
-        "World Politics Review"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "f08d9dc66870ea69",
-      "title": "U.N. Names Catherine Pollard Caretaker Secretary-General - World Politics Review",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTS00RU9oTnNPbVdtUGw0R2ZMNW45NUt2a2RjQ0FPSEh5bjZYakhPbXpBZElxaUxkcXRNTUVNNlc2MWJBczR5b0t4MnhGall6WkY5N3NQcnJnM1hWNU9QQW5WSWdjZk5hWFE4cHdhQkIwZUU2SFJ2Q2tkekFNajFXX0pQUl9wQV9WYVJEVnZTUEtRMkdSRkxPcjhB?oc=5",
-      "source": "World Politics Review",
-      "published_at": "2026-12-23T14:12:05+00:00",
-      "score": 43.23,
-      "corroborating_sources": [
-        "World Politics Review"
       ],
       "signals": {
         "source_count": 1,
@@ -401,7 +386,7 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFEyZnp4Z3lyWWl3NEo1Tm1oVXBUWTBjY0JUUHJQWjFrX3IwWEJrTHMxTWlSVm9NZnc1eXhOa1Frem82R2pqb282MmFnZUpwMEw3MUVGM2hlUjd1eW91Z2pibzRvT3ZuSU14Rl9NNXNnWlNhbHQ5cnQ4aGZmZUc1LURnSWJobEJNc2J3STNiV2Foak9MelZTUGNMOHVQYWc2SWJCYzh0WnN5ekFHTWx1alNvQS0?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-18T00:54:07+00:00",
-      "score": 41.79,
+      "score": 41.73,
       "corroborating_sources": [
         "Poder360"
       ],
@@ -449,6 +434,21 @@
       "score": 41.48,
       "corroborating_sources": [
         "Gazeta do Povo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "a92ad20de29b3675",
+      "title": "📊 DATAFOLHA | Pesquisa Datafolha divulgada nesta quinta-feira (24) mostra o cenário na disputa pelo Senado por São Paulo, Distrito Federal, Minas Gerais, Pernambuco e Rio de Janeiro. 📲 Leia mais na #Folha: folha.com/politica 📝 Bruno Ribeiro, Mateus - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ETjFOU1IxVWhEaWRObEZDT0h3VGFEZVh3VEdZWDNybEczM3dkTkppUUp6dTB0T0I2SDZXT25fYzBkMU1Id0lhR192dXBHMlFOS0E?oc=5",
+      "source": "Instagram",
+      "published_at": "2026-09-24T07:00:00+00:00",
+      "score": 41.48,
+      "corroborating_sources": [
+        "Instagram"
       ],
       "signals": {
         "source_count": 1,
