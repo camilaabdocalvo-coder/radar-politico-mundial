@@ -1,17 +1,108 @@
 {
-  "generated_at": "2026-12-26T14:55:52.383593+00:00",
-  "next_update_expected_at": "2026-12-26T18:55:52.383593+00:00",
+  "generated_at": "2026-12-26T20:09:58.085946+00:00",
+  "next_update_expected_at": "2026-12-27T00:09:58.085946+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
     {
-      "id": "5a692e8217aff28c",
-      "title": "#Resumen2026: Trump marca el rumbo de la política internacional durante este año - Netnoticias",
+      "id": "c9a9e9f6ce6eab9a",
+      "title": "Fim da reeleição não resolve os males da política - Repórter PB",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORWtDajlXQml4aHRnNmlDem1HMUcwYlI5c1hWSDBwQW5PcnZMdHlRQkdUanpoa3lGdFdyWjN3clRNejNQeWNaMEhMR00yNFJiXzROdXRqQWFIMEFfOGJEYlkwVjhPM0VKU1hxcVA5cHUxWWI4SDZ3VGplTHlhMmRBVFJWeGNqb19fVDhJV2xjRUJTcmNlellidG1uTE52aVFldGhJMkdqLWpWWms1Rm8tSXlzYnRJOEk?oc=5",
+      "source": "Repórter PB",
+      "published_at": "2026-12-26T19:00:00+00:00",
+      "score": 84.34,
+      "corroborating_sources": [
+        "Folha de S.Paulo",
+        "Repórter PB"
+      ],
+      "signals": {
+        "source_count": 2,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "5ac8bb2bf44962a9",
+      "title": "Política internacional. Cuba: una isla clave en el rediseño del orden global - La Voz del Interior",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOek9tMzBIZy1UOTBNTzdQNk1qdldIcS13aEJ3VUZCZ1puMkVtN1Uzc2VrbzNoNUgwVl9Ca19lY2paSThyYW1EQ2tZNm5UYkkwTGZNNXhfbGVXWEM1c2FBUjBPOTlGMU94Q1l6LVZ0aXdEN0hzdnA2UnloRDVybVpfZEhGV3FOSGFRNzNNYmpVSQ?oc=5",
+      "source": "La Voz del Interior",
+      "published_at": "2026-12-26T19:33:13+00:00",
+      "score": 74.72,
+      "corroborating_sources": [
+        "La Voz del Interior"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "518f4284b02c8a3e",
+      "title": "Fuel, fury and fallouts in Irish politics in 2026 - The Times",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUotZ2hCR2ZNUHRrMXNyYWVKc0ZhZ1FTTnpDal91QUw5SXp3Um9SMjE1REJfVkhEOUVwb1ViMll3VnZ5MkNGLVlrUlpmaUQ4UzNXdVg1Wnh0THJkSzNteW5lLVRtaHFPNXQ3cjJtTmM3dXJrck5OYXRBM2o5LUh0N3JkMUEtR3ZVNW45NkN1bGg1czE1ZTJxbldPS093Q01CYmdj?oc=5",
+      "source": "The Times",
+      "published_at": "2026-12-26T19:00:00+00:00",
+      "score": 74.04,
+      "corroborating_sources": [
+        "The Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "1f598a3117be2840",
+      "title": "Cuba y la geopolítica del sol: entre las sanciones y los derechos humanos - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLURoOENLalpLVGh4TVRmTUF4ZHB2QXF5SXNmdnFFc3Q4VXl3NXhyeVNJY0k4MHhSVnVqTnFucWRPMmhtWHphQUxTdm9ZdGtLc1NJenh4RFZmY0F5QjByeHhFYUxYbURwZkt2blNGUC1sRmJmTy1nMEVNamU2U2dSSlFEaFAtTkl0VG41Z3l0dWpneENmQ2MwcjgzbklMWUpvRTBnZ1pBb2wwTU5Gcnhtcko3dHd3QdIB0AFBVV95cUxPM3pNbURKdlJhSThxLUZhLWFTcmFMeUJxYmgyZTNNamtTYkV6S0hrVGVuWHJtekhyMXZNVTN2ZU9KbE9FcTNEdXprVHN4a0pzWkJnZjN0Sko2cHptUkx4UEF6azBwWDFfQ2U2S1NHbXpxd19nR3ZyZWluaUZkSWdfa0E0azY2UlplWTlqdTNWbU9UMmYxSjZYOWR0bTZ1TWltbGdocGpJc0VGTFNsLVRZX2ZxaUpFSmNlRlhjdTg4TzNSeVlQTFhZYTZEaHg3aVJR?oc=5",
+      "source": "Infobae",
+      "published_at": "2026-12-26T18:51:00+00:00",
+      "score": 73.86,
+      "corroborating_sources": [
+        "Infobae"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "681c07922f932ddb",
+      "title": "“El régimen está perdiendo terreno”: Mike Waltz, embajador de EE. UU. ante la ONU, defiende la política de Trump hacia Cuba - La FM",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLTNzeFg4N3JFTldnR2NrUXBoTW9Dc1NLR0NvZUpOSTV6bl9ycDNsMm5HcnJxclUzUk1LMElOdENycDlXTnA5amozNF9qckVGUHVMRno1dzFqdEZ2TTYzLTRGa091bExsQ29BNHY0WW5mZmlOc1E4Z1h6dFF4ZnFnVnVxdTNzZmtYMnhFWmxCaG1sM21DUlhXRDNZTjdJMnJrY2NHZlln0gGmAUFVX3lxTE9FbF9zbmZXbm9rNms3Ti1sZjlKVXVYTkpVSENJSjhoVlVTYnFNX29HSXZzVzNkeHE4OEZNS2ZiQTR2b0J0SV9od0dJU01ZYWpkYWo0djVJZjZSRFM3RXdpelJZSXppUEdYTHBxYmRDMDVxVnlMOW1PU2JIU0NhMjhkMVZoQWNSdVhWY2trZHY2amNsZFF6M3hpYmlxa01ER2Z2NzlCSVE?oc=5",
+      "source": "La FM",
+      "published_at": "2026-12-26T16:18:08+00:00",
+      "score": 70.9,
+      "corroborating_sources": [
+        "La FM"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "b3b1c1bad8ff7f52",
+      "title": "Elections 2027: votes in over 40 countries to reshape world politics - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhPaFFPMlN4Z01nY0d6djVWeUdhMm5pWmxEWmI0UHdUVThxdEsyOGtjRGEzQUgtVlFGSlI0bV9ZcEhRRUhNRVRwZ2p1Rk5LQnB6RXo0Z0VFRGkzQXhCZzFDMXpVdDh0SFhzQmpYWDg1bEppaF9uMkVFbGNJNURubVJfTHpYUGx4SWFBZU5JMUFQREs5eENQZzhna2hhYWhwLU9uWlAzMzFfQ0F6RXpCWA?oc=5",
+      "source": "Euronews.com",
+      "published_at": "2026-12-26T14:59:27+00:00",
+      "score": 69.45,
+      "corroborating_sources": [
+        "Euronews.com"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "d417d62b8626a773",
+      "title": "Trump marca el rumbo de la política internacional en 2026 - Netnoticias",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWS11MVlSSEVORHVCbWJtc3hrc0tFZVhTckZOTVFYWkFyR1NKekJBSjBvTW1kMmp0b2c1bzZ4T2tadUpkMFlwWXhNYURERkJ2eDRyYW1iUXJVT0YxVnJvUTR3ZDRJc2Y1c0t2cnNwREVwM1N3OS1tWjltc2VWNHRXVkVyODU5cEI3RzdhQ2EydUVmLWpHSnhqdVl5ZWNVOFVwWDJGYmY2ZTBkMkpXclhHa1dlSnY3Zw?oc=5",
       "source": "Netnoticias",
       "published_at": "2026-12-26T13:00:00+00:00",
-      "score": 73.13,
+      "score": 67.35,
       "corroborating_sources": [
         "Netnoticias"
       ],
@@ -26,7 +117,7 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOGZtdUNQdl9oMzFUQ3NSNERaQVJKdk04M1Q2eDJKZ1JmUlFVQ3R4S013YzVkbXM1NXZ5SnNfa0s5d1oxdkRWNHpuVUdFdHp3dkpJNGtQUEdvNTdvS2RCajRXTV9odV9QaWl4dVlYWlRHRDNXd1pXTlU0cFhBTy1MOFhRZkU0clJaTy1aTlFhd0RyMGdjVW5wRUpkcmPSAaIBQVVfeXFMTkFoREh0Ykp0WVdUM0xvSE5QQ0ptaW13SDhwSXFzT0xrcU9zNUxuUjBNNVR1azlORHNBQVJ2UFY3MFV6OUdIeG1CR3J2VE1XVFYzb08xQkFJMndLeXVUUjBkZF9VR2MwQXlQb2Y0eVhxOWlPRU5LakNOQkNnUzhxUkN3dlk3SURueWg1Y1lhX0NvN09tQ2pVMFhjN293SHVOSEFB?oc=5",
       "source": "Demócrata",
       "published_at": "2026-12-26T10:49:17+00:00",
-      "score": 70.62,
+      "score": 65.19,
       "corroborating_sources": [
         "Demócrata"
       ],
@@ -41,7 +132,7 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnTHktVmM1c3FFejhwUExOdnpWRUl3b3YydTVhZXB6aThCMVhST1JmeF93cTU0X1NGLU84N1VVNmZoNmpBZy0yZU5ERlgzal9vV3FYTUJjLUlCZVRxQ093c2Q2VHcySnVZM3lXNlpn0gFzQVVfeXFMTzU1S05WU2xCM3V6UDE4elBNd2ppRHhyd1U3N0hDN3Y0MndJTkhxMlZ3cUVuYWhLRHhSbGxuRmVoWG5zQVNndGVvNU8yd19zWDVweE9laWtIOXphQmNrQi0zNU53OGxFYnd5bTRiZWpZeE1jNA?oc=5",
       "source": "Demócrata",
       "published_at": "2026-12-26T10:49:17+00:00",
-      "score": 70.62,
+      "score": 65.19,
       "corroborating_sources": [
         "Demócrata"
       ],
@@ -56,9 +147,24 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSEZXZm1oRDBXVWRfU3BfZ3hWNDdGQk9vU3N3RktJUExJZEdUYktTX0xSMGhKVnJqeThKeFVNblp1R25DdmVFdUU1Q0ZZS1RsOEVEaHZIeXhhVkwwSGlBRjhPZnZKT21TQ20tZ3BWU0VyVnpBS0QxZWNiYmZTSTJyb3ByNk0xV3I5eDVuU19keWNfQzhSYmJEZV9HLXpsajhVZWozTGY1ZlIwWXZiZFF1Y2JR0gG3AUFVX3lxTE5xbzZFRHBwNnNjR1oteUo5djU3bjNxTGp1c0Fyak5tY1lfR1FNU1RaX2J0b0R6NnlGSXpqcUZadkEtTTF5dGhNMHpLdm9CMl8zRTJsLXBSei1FWmhHMC1MOEhnTGVnMHpvazNPU0xZVTBlamxBYjlSR1p4aFhRYk80ODEzWmVOQm9sWHdTM2hUM0wtU0NPYnpCdzVIMXJXekNwa0FBa3kzbXM4cFp6N2NzN0Y4cmxYSQ?oc=5",
       "source": "ESdiario",
       "published_at": "2026-12-26T10:21:02+00:00",
-      "score": 70.1,
+      "score": 64.74,
       "corroborating_sources": [
         "ESdiario"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "019e1e49e5a9f6b0",
+      "title": "Gibraltar, ¿primera piedra internacional en los zapatos de Feijóo y Abascal? - Diari ARA",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPODNoWUNiNlZ5M0xSMnNTbndpYUNIS09VSjhQaHlMZUgxR0FBYmJicVM2UGhnMGw5UUJwYkdjVzZtb29OQVdOUGR4a3NHaWxkR1p2SnVHbUJScGI1QzdMTEF3cHg3LUl0MnZRemFYMlZGWlJ1MVh1NDR2NWpyejNDcFpBeElQS0tzWkpjZjJPZ2dqQ0ozTXZUS1BkaUo3SDRvajV1OXJBNA?oc=5",
+      "source": "Diari ARA",
+      "published_at": "2026-12-26T17:08:51+00:00",
+      "score": 63.86,
+      "corroborating_sources": [
+        "Diari ARA"
       ],
       "signals": {
         "source_count": 1,
@@ -71,9 +177,39 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObTdCaGROWW9SQk9ZSmFLR0dTbHV5ckM1VlRTUjdKTDFjeXZZYy1nY1doUXhCNzFDNmt0b29Kak9VVUpJaTVQejlvTG1IMnRLaUowakNISHlYd3ZQVmoyNVBXODJPRS1mT3ZPcEI3UXJzM19sMUw4UTFiU3JwSlgzLVhzdGJiZ3lqLTBkZk5pTDJQV0MxaVYyU2tZSHVJYnBqX0IxNjJBeWM3M010akVENk1GT0s?oc=5",
       "source": "Newswav",
       "published_at": "2026-12-26T09:11:16+00:00",
-      "score": 68.84,
+      "score": 63.65,
       "corroborating_sources": [
         "Newswav"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "dfa46c974b10e4ef",
+      "title": "Trump convoca a líderes del Escudo de las Américas - La Patria Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZVd4OVpKemxHYlhNaENYRFFGWFg5TXhsa3ZPeWU0dTY2cS03cHhDMDJKNy13ZmRRcElPV1RmRmd6aC1jeGRKeHpEZ2hUMlR1anBVNXJjeVRfYVRINWhQT2N1Szk0ckZLRDcwNXkzVHNJNXAzZkRxLUZmQkcyZ01kTHQ1LXU1eDBuVUJYUWw4b2Z0dw?oc=5",
+      "source": "La Patria Bolivia",
+      "published_at": "2026-12-26T16:33:28+00:00",
+      "score": 63.18,
+      "corroborating_sources": [
+        "La Patria Bolivia"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "1c86b88e7799b3f0",
+      "title": "Sheinbaum recuperó la presencia internacional de México en 2026 - La Jornada",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWm5kZ2NsZDJnM3FhOFpNb3NvSnlMTFFpaFVJdzNmU2I1LWRCcWZfOGFZa09wSU5XWU1qd295MWdsajJoaVMzWHBYOWJJbmNRaEV0T2FaS1dwQXJqWU9VVFdrOEVDWUFKeGFQMXUxcms1VmtNa2VENWhQNVd0WkNzOWNNdUJGRGVHYkhxeUd2dGpjaUhLYmx2enEtdXFYaFJjUTRucjY0V2REUEZzV1pxNlljQmNfRVZHWVE?oc=5",
+      "source": "La Jornada",
+      "published_at": "2026-12-26T14:53:00+00:00",
+      "score": 61.33,
+      "corroborating_sources": [
+        "La Jornada"
       ],
       "signals": {
         "source_count": 1,
@@ -86,7 +222,7 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTHBlNng4ZXlWSl96OHRTN0dHQm0zV2FBMFVEWmVjbUxkeURVSm5Ld2pBLUN4ekJNU1lFMHRZTDlDSlRyQVNpVkFTbWVhYXlObGFieXBxN2h3RThfaDhIMmZLbkhReEc2SnJfTDFLdUYyUzdpSi1wLTNCdVctaVRjOEZLREYyLUJpbjJmeHJZRE9SNm1obnk4ajlBcEM1VWY0Zkd6RHZLaktHbzc3MEF5dTZJc01HU2tYYVpLV09Gc2VoZUZGNGhPeUp3?oc=5",
       "source": "Aire de Santa Fe",
       "published_at": "2026-12-26T14:10:00+00:00",
-      "score": 66.53,
+      "score": 60.57,
       "corroborating_sources": [
         "Aire de Santa Fe"
       ],
@@ -101,69 +237,9 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QcDZYNVNYMTg0M29wdTlZQkdpMnNQOE93QjNnYUdCUlVncG45a3ZHRTJMLUJqazRyQ0p4UllidnRuRnhWREJqWlFaM1NzM1NvYVNTNzF3a3NWZE1LSEZRU0hqN3h1Zw?oc=5",
       "source": "E-International Relations",
       "published_at": "2026-12-26T14:05:05+00:00",
-      "score": 66.43,
+      "score": 60.48,
       "corroborating_sources": [
         "E-International Relations"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "49879f09cbc440eb",
-      "title": "Carta abierta al Estado de Chile: dirigentes políticos y organizaciones llaman a defender a Cuba frente a la escalada de agresiones de Estados Unidos - Revista De Frente",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObWpUZG1OZEEwWXFySGNkdGtNWkk0UHFZTlF2TG1TeFZCR1pzLUU2SXo1UW9vdEJwRDNYdWtyY2tEbC1FbW1uM3ZqMDJQaDd1N29lS1kzcjdYdGdUclg1MmxSd21UX2ZrU0t2SUhYQ0JQM1JtNTBNcDlVRGRGVk82bkhRcmhMNE5oNjlqR3JmVlJXOUI5bFFMaUtaNVRxX2tQc3lRUTJKc1BwampvYzRMNGZBd0hzM3Nwb1RKbUUybGVSMVFVUWsweTlSTlJGbjcxYTBnajJyN3NiR1QwSnNBUnJrbzdSN1RQWXNjSUI1WTJFbk1VUDJIeE1lOWZ1N2Q5SUQ3NFc5SGp6OGxu?oc=5",
-      "source": "Revista De Frente",
-      "published_at": "2026-12-26T13:17:09+00:00",
-      "score": 65.47,
-      "corroborating_sources": [
-        "Revista De Frente"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "ee4589480ad0d5b6",
-      "title": "Milei compartió un video de Marco Rubio contra Cuba - Diario El Norte - San Nicolás",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHdJUzRCQ1ZRaUltYk11cDFVNnFuUnlMVmVrSGJnYlozXy1rSHRmQTlncFRoVU9xaV9nRnlBNWF1UVh2MFplbHRYU0ZzaDFDeUU3UzFVRlhGMTl4SkE4eWlTaUVPTGkwTG9kdTBWSlpJQV9FWnJCdjVMQkFwbExraEZwNEFRWElR?oc=5",
-      "source": "Diario El Norte - San Nicolás",
-      "published_at": "2026-12-26T13:06:31+00:00",
-      "score": 65.26,
-      "corroborating_sources": [
-        "Diario El Norte - San Nicolás"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "a6c42b1231ba1540",
-      "title": "A avaliação negativa dos ministros do STF (Supremo Tribunal Federal) recuou nos últimos três meses, mas se manteve num patamar elevado, mostra nova pesquisa Datafolha. Em dezembro, 40% dos brasileiros avaliaram o trabalho dos magistrados como r - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MNWtXNWdNNjJacG5UTE1MYjY5aWdaWW0xaWRWLURmUkJWYlNMV1V2Z3FSMTNic3RwNF9ZNDMxYnhQeW1KM0M5N3JmREhNNlFFU0ZlcTdR?oc=5",
-      "source": "Instagram",
-      "published_at": "2026-12-26T09:15:05+00:00",
-      "score": 63.91,
-      "corroborating_sources": [
-        "Instagram"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "2d01ad81b99ac077",
-      "title": "Lula vai criar assessoria para assuntos econômicos no Planalto e quer Guilherme Mello no posto - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbGRiaHJxTVRQcHFlSUZNSVBkTHRzMmJCV00wQjhYT0I0Y0lLVkZEa1Y2bnlidU10S1NKUUUxMWJTTEJZWnpvX25uSUVTMXEyT3kxQTZpNS1BX1lwZFFVMEp3U3ZIbmk2T3VVSy14OW5ieDd1ZkFOSkR5MjYyZ1FUT2o0SHJhaS1FMTA4TU9NeEJQTnB6a3lRVWFqTmcxVndvN0ktd0p2ajBIVHhXcUlKS2J6SXJJT1E5ODZEZmhHak5oQWxBT1lmcWJaOTU4UDlfNi0wZkZUakpwb1BPejVBN1lRZGc3a1A5NVFZ0gHwAUFVX3lxTFBSWkREZExLYTR6Q2hYdkZsNTlKQ2FXcGZUSTNJbHJFUkdlNkxxSHplU2Z6YVJXakQyakllT0NLQ2ZENmlPeTdreXNhWUQ4MVoyb0tNM2FVRlpzVXBackNlWldybDEyZ3A4eEVrRjIzdVREamdiMUVIanh3WFNvSXZ2alQtZU9HalZ2a1luWkE5RkZvTmxvWjBEbzgxNG4yb0VENEZFd1N1cWJONmhqQXZCZmlENWxKNjlaTG1XR2QzMkMweEQzWmFBZWNOZ1dIQUdCSFBSSTlmME5QbXd5TUVGaEx5cW90S003dDNzTlUwcg?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-12-26T08:30:00+00:00",
-      "score": 63.11,
-      "corroborating_sources": [
-        "Estadão"
       ],
       "signals": {
         "source_count": 1,
@@ -176,24 +252,9 @@
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTHkya0NoWW1ZTUx3LUR6OGVzTUpFVVczUHhibXBLOUJSYUJ3UFVXVjI0RWNwVVJvbllCMmIzV1labVZDZVQzOWIyMEhxZGlraWdialRHV09zd1U4bklfejNJczhxN0x1eGJ6Y3U4eEFOZkVjdmxrYlZtcEdtcTdfbFVuM1k5SEp5X0JpZ29uS1Jwa3BGT0tXZHhIOE1qYlNMaVNqUFVoU09DZDVkNmJmNC1rQm1LdVpQMUtHNm5NVWtlRHJYQndvN05zMXFqYmgtRjYxSmNqUVhsYXh5Y21xbVA5dkRpSlZiSkZqeXA1UzgwMlhLdTBKSWg2ZTNZRjQ?oc=5",
       "source": "Últimas Noticias de la República Dominicana",
       "published_at": "2026-12-26T01:05:28+00:00",
-      "score": 61.11,
+      "score": 56.97,
       "corroborating_sources": [
         "Últimas Noticias de la República Dominicana"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "41b411458dcba94f",
-      "title": "Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTEFHcndOd19DSllNOTlwY3NhOTB2ZTI4eDVrWTBZMExONlBaZ29iVllpakR2WkpHcGd6VVgzY2hpWV96a3VpbDNfVVhTdlBQR3FKZlJDUTJnbVpGcC03bDlvMS1vVFRJckZWdS1wNUFTU2Y5NW1fYzU4RzVaYUV1T0I3U0lKeVdES0prVUZKaDVsY081Sjc5MHFQWTlmWThmMmZYSU5sRnFnSS0w0gGyAUFVX3lxTE40dzV1aGRtZFEwenZpb3BiU2VOVlZiVEpvQ2N2XzJSaHV5M0RWWUZvY0I4QUxPMkZpZWNDYXFFeENUZFNMbU5NNHczSElSMFlCZkpGcEY3M0hOT0RjUkkyS0FYWi1ISFRMV3A0SDJqWDFja3dGaHFqWXNqanRTN0hyRTRUZFN6dDhOYjhNNks3QkFXU0NpVGNYa0hFaGtmUTEybmNyQTZsclVTZE5ybjJKT0E?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-12-25T16:57:00+00:00",
-      "score": 57.91,
-      "corroborating_sources": [
-        "Estadão"
       ],
       "signals": {
         "source_count": 1,
@@ -206,7 +267,7 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYUhxbzZEdmkwV1RrUFBOMnRlRTk4aUp2dXdCRjdJRGlNbDNEVDNuclFkbURUbENFcnFSenRSQmIxbm0walZnUm5FaWZYeGZJY1N3MVZ4Y1UtMlNQODVzRFhrQUFBSVpLT3JNYWY5a2dWdlEwbHdPWFZRNExyQVg3MnQ1Y1gxbDBaUlJkT2hEcFVsb0ZZT2c0ZWEzOEZEU3M?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-25T13:56:45+00:00",
-      "score": 55.96,
+      "score": 52.91,
       "corroborating_sources": [
         "Poder360"
       ],
@@ -221,9 +282,24 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLXZyVTBsSVllXzFZNi1lc0RzZlNjdG5lbDJqYU5JT2lWSWl3NEI3ZU11QmZvT2tvbk80YVVQNUFuQklhZTJUeUZGWFdsMXowem9zU3IyQ1dvX1NSSWJ3RnlmWHR2ZWdjNjFBcWhPaUg4cERyWTdqYUgxdmFLQ1RDN2ozVUpHMTZibFRrclE2ZF9LWTJpMndzb3pJZ1dvN01acDY2V2xWWTNhLVljUUkzWkFBSV9yUFViUDJvWE9ETUI1bWFfMUVEd20teUFNNjdRN1BzXzFvNWlmdzM5?oc=5",
       "source": "Brasil 247",
       "published_at": "2026-12-25T08:57:46+00:00",
-      "score": 53.05,
+      "score": 50.4,
       "corroborating_sources": [
         "Brasil 247"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "f2548b34603f06ec",
+      "title": "Qué dijo Milei sobre Malvinas que provocó el brindis navideño del primer ministro británico con fuerte respaldo a los kelpers \"mientras ellos quieran\" - Gente de Salta",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVUdDdC1zRmlMQnkzdHpNa0k3eXFuZHZEVDc0eFJOel9idm5oUk50NUdmSmcyYWxaWlQtMUdnWnBGM3VNQWdQQUFIYWpqdk9saTktLUFxYmVJcFlHclk3ME5idll2UXVKWVVEQnIyUGNIQ1kxNlJuNVdaYm10d3k1Z0piMER6QXVVOXVqSUhJTkNMQ1V4Y3lVVlhpWFhyMTZfUzl3ZEtzNmNnZjZXMDkwTkNkT2ctSkZodFFoR1N6dWd1dHFlMUl0MkFNZWl6NFE0aEdNYTFZWThhV0VRRHgtVC1sNXdrcG53cXlUaF9Wcmt4MnNHRGN0ZTAzUlRNNi1QZEHSAYcCQVVfeXFMUE5Kel91dFFua1FZQ1hBc2JVMjJWX0NFcTZxZGNRWi1acHRlRXpGVnZVRVJGSm9kTnhjTzhCWEZRY2lCcFhUYXpiMFhhTmxwWEtYZnp5TU94Q2tUY2I2RVJmZHBzZ29BSnE2UDJseV9fVzlsbGJ1VnZ0dFNfaFllWEhYRFRZUFlFeHZpWm1ncGdsZXVxdWEyWDhGTHpYWk95dm9XeGdENlAzTG1Ca1l2YkxZT3ZNaTZGUVgwWTNDRFJNanBNc3FkbTFfMXNxWHlRTFRWd2VTSDFnMDJtekJhdkdQdWR5R0dSeHU5Vi1NaDcyOUVIOVNac09aLThEVWM1a29wazBSNjA?oc=5",
+      "source": "Gente de Salta",
+      "published_at": "2026-12-25T11:50:00+00:00",
+      "score": 48.81,
+      "corroborating_sources": [
+        "Gente de Salta"
       ],
       "signals": {
         "source_count": 1,
@@ -236,7 +312,7 @@
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb3JIRFV3N3hkWlM1d2RRYzBaV1BReEpkelA5Q0NDNG0wOXpOZUVCbklnc3ZMZmQ0dGJwY1BrX0tycGtueG1XdFdhNG9Lb3NPZTFDNmVEMWIyeFBOR2VuNVVILXItTlhYNWRaWTk2NjZ0eExyODlmcVNLblFFQTdqcXhvYlp2bFg1SW9SY292NW1HZ2JZNk8zemJraGlsejh5eTRjTXZiVGI4NDFSRXZtaDNmTDlHUXVwWF91cTR0bmtyYzZyVDQzSlIyTl9WSURCeWJIS1dkRzhhc3R2d0x4dVM4VdIB4wFBVV95cUxPc1Bxc3FaZHkzdEVodHdXTk4wemlMbF9EZnRZYVh6RDlub1R0YjVpLTgwNENoUmZlQS12OXdoLUhIT1RIR2p5VmF0Q1dzdTQ1ME8xVVpvdTlQVldpdG0zaEZUV19Vbks1enFFLVpwMVJzbHBPbUhPcGxPeHRSZV9LYnpiOVNCcFUzS3RhOXlpUzlRWjZYRVVPSGllTmNBVDZyVnZBTzJTbExWcmxFVlM4U05jYnJndk5KZjhnVFpEMmsxZ1EtOURyTVcxdXB6cFJwdUxMY0p6MWZMUWsxS0R2MlYzMA?oc=5",
       "source": "El Periódico",
       "published_at": "2026-12-25T11:00:57+00:00",
-      "score": 51.2,
+      "score": 48.39,
       "corroborating_sources": [
         "El Periódico"
       ],
@@ -246,14 +322,14 @@
       }
     },
     {
-      "id": "34d4f1fdfa5bd8e5",
-      "title": "Brasil não pode vender minerais críticos a preço de banana, diz Lula - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa2ktejdvaHhJOHQ4ZmVCdFY5OVloTC1QN01TejFHRUh1aWJsaXFJOG9rTGRFVmx3aTAxOG1LYTB6Rl9wbnhMektyZGZ2OEV5M2JwQnVqQlpCLUNWRlJlUV9RWGxvVExDMUJaRFVmeXdPRko0QTdyYVc0bUl3bHZTTGU2Tk9EWFBMX2JWWmxWMDhpbHVYNjVXODFxdEg3NGtIajNFLS1MbXR4S1FYNXVUbQ?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-12-25T14:48:37+00:00",
-      "score": 48.5,
+      "id": "ccdc4f17f4a67b48",
+      "title": "Tarcísio reserva R$ 1 bi a mais para PPPs do que a obras do governo em 2027 - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbHRlRHJKaDVpSzVHd2pxeXQtSU1BckNsXzU0bFJEd3dpVzh1X3hfQ2pUdlQ2d1h5YXdpdGFFS19hNHN0TnpvU2xuWG1EcTRLZnBBdmxEaTBGZFVlTkdBMjB6a3RxdG9GTTZFRGl2a3U4ZU5VSTFuZUtxRHcwWTR2TDRDTDhXaUhCTEd0eFVwNElObk9yNnQ5RGVpdWJsd19DTmxOSklDbVNKR1djUVpjMXM4Ymg0VzRGWUJ5dVhkeTBrUQ?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-25T02:00:00+00:00",
+      "score": 47.43,
       "corroborating_sources": [
-        "Poder360"
+        "Folha de S.Paulo"
       ],
       "signals": {
         "source_count": 1,
@@ -266,9 +342,39 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU1k1dkZYNno3THlZVjNqNkNMOHJ4c1QtYVl5YXo3SkFIVzYzMW1tR0NSMmFkMUZqS00xcGRKdm9YZnBVZDNZdXpJMFZyNG5tSXZ4b0Z3c2hzelFXMGtpVTlVWVFXb0dPaUtPRVdfYmFKWVVpYlpwVmVqQjNsVldDMG5UTy1OTjRlTnFUTG5KSk4zeFBUSzFTOUpNQVNJRDB2UTFaRg?oc=5",
       "source": "Metrópoles",
       "published_at": "2026-12-23T17:01:00+00:00",
-      "score": 47.93,
+      "score": 47.06,
       "corroborating_sources": [
         "Metrópoles"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "34d4f1fdfa5bd8e5",
+      "title": "Brasil não pode vender minerais críticos a preço de banana, diz Lula - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa2ktejdvaHhJOHQ4ZmVCdFY5OVloTC1QN01TejFHRUh1aWJsaXFJOG9rTGRFVmx3aTAxOG1LYTB6Rl9wbnhMektyZGZ2OEV5M2JwQnVqQlpCLUNWRlJlUV9RWGxvVExDMUJaRFVmeXdPRko0QTdyYVc0bUl3bHZTTGU2Tk9EWFBMX2JWWmxWMDhpbHVYNjVXODFxdEg3NGtIajNFLS1MbXR4S1FYNXVUbQ?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-25T14:48:37+00:00",
+      "score": 45.39,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "a962f24d8290a8e1",
+      "title": "El futuro ministro apuesta por una política exterior 'activa y altiva', con reformas en Itamaraty y soberanía en el escenario mundial - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOdmthTEVabjE0Y0podjhKcVZiU0pfenJ2WWRqSEp6MlZCUlVUcjZ4Qlk0dWVVbFp2YkxYdXlFcXlsOGtUOVpFbU94aHBXck11WTI3RHFKQTlNbGlETU1XTnNHY0RBeExXZzlwbjRTVkdMeks1WG8teDdOSnN5LU80NnBpSDdKZTBYcmM0aUlQd1RteUxPOHgteHlnZm1PNmJtMHR5bFZzZmtrd3N1MkllbGhzT0NCUS1iSFU1NEc5eWw4TjgwLU41ZGg4bm1Mc05tWkF1QS1hWk8xMDNTS1FXZ0VzdS1tUzMyS2VUVHppSVNRR21xY3RDSkpYazd1WGNndktkVWtneHVwQlg4S01LU1B6bzRydXh1T1JCQUFORHFVX0k?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-23T20:18:00+00:00",
+      "score": 44.59,
+      "corroborating_sources": [
+        "Folha de S.Paulo"
       ],
       "signals": {
         "source_count": 1,
@@ -281,7 +387,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzVLSG1UdUdPZHA1SjhDZHJWVW5vSkt3ZWR6Z3dwOC1uM1d0clI1dXFxWGY0cEM0Y2d4cERYdjI1VEtGVGJWbl9BcXJBVFVqQnJMNWVjTWd5XzV5VnhPRGRtbUUzSGc2eGIzdkxZel8xbXhETHA0c3VOaGk5Q1R0VUNRRXg2R0ZfLWNFa2I0UGxKMmJUbDVpaEpYcHBpLWtsbENSMmxKV2xnRUUybXY0N3dlYWtIc2tyZktvQ3kzbXNIMzRjT1AxUGZFT0ZsbldyU2sw?oc=5",
       "source": "The Age",
       "published_at": "2026-12-25T18:00:00+00:00",
-      "score": 47.64,
+      "score": 44.23,
       "corroborating_sources": [
         "The Age"
       ],
@@ -296,24 +402,9 @@
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY2ttY3ZZQXQ3dlVjYkc5Q1NDZHdHRFpfT2piZ1BCMTVZak9yaFpEZHRiUmNqNmpMYWhXX1pHTDl1ZmxBM053bGN5eHJBWnJhTkFIUGUxVFRQMzR0bmhIdl9KWHVfRlNGMEhFS0NuOTdvVUVIcGY3X3NiQzc2V2RaU1ByNmxPWGR0di0yemdnZjFoVGI5ZW13OEdrS1F1TDJVSFVBMlR5SkVjSkV1SzlxLXNza19qbEV0Q2ptR0x6SGxuX3BvMWNtSUNGY1hEbWRTN3BmVWNYZ21pRElGY2VQZDhn0gHnAUFVX3lxTFBBYzAzZHEtM1pLdHlFUlRmbThEZzZUZndfTXRfWnlzOU1BdS1INEFOTmdVc0xzd2NfQjNCVjlSaHl4dXREeDBKRkY5UFphRGEzZm00eC02bU1TZzhyR2Jkd2NDZTdlbmpOckk5OXdQblljS0VGcXhTWDBOQlJEMlpfZVZxaEZZaTFMMEhuQ2NJNUlERDh3blFwX2lXRlZxcTRLNUh1QTVHSjJoeWxZOHp0QXhVR3h6WlVRR2Z4bExFclZSeTdDc2JCV2hUY0lmN0dCT2RMT2dxa2dIcXRfb2pmMm9mWGgxaw?oc=5",
       "source": "El Informador",
       "published_at": "2026-12-25T17:02:42+00:00",
-      "score": 46.98,
+      "score": 43.66,
       "corroborating_sources": [
         "El Informador"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "a962f24d8290a8e1",
-      "title": "El futuro ministro apuesta por una política exterior 'activa y altiva', con reformas en Itamaraty y soberanía en el escenario mundial - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOdmthTEVabjE0Y0podjhKcVZiU0pfenJ2WWRqSEp6MlZCUlVUcjZ4Qlk0dWVVbFp2YkxYdXlFcXlsOGtUOVpFbU94aHBXck11WTI3RHFKQTlNbGlETU1XTnNHY0RBeExXZzlwbjRTVkdMeks1WG8teDdOSnN5LU80NnBpSDdKZTBYcmM0aUlQd1RteUxPOHgteHlnZm1PNmJtMHR5bFZzZmtrd3N1MkllbGhzT0NCUS1iSFU1NEc5eWw4TjgwLU41ZGg4bm1Mc05tWkF1QS1hWk8xMDNTS1FXZ0VzdS1tUzMyS2VUVHppSVNRR21xY3RDSkpYazd1WGNndktkVWtneHVwQlg4S01LU1B6bzRydXh1T1JCQUFORHFVX0k?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-23T20:18:00+00:00",
-      "score": 45.55,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
       ],
       "signals": {
         "source_count": 1,
@@ -326,24 +417,9 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04S1F6YldLU3FSbTJTQzFDck5ydzRTbFBWLXVYUmFpdnJhQ05KZE9qNVhYVWhsYjBtRHdJUmVSVTJyTmUwRlUtSVg4LV9BRGRzVGc?oc=5",
       "source": "Instagram",
       "published_at": "2026-12-24T11:08:24+00:00",
-      "score": 44.15,
+      "score": 42.71,
       "corroborating_sources": [
         "Instagram"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "6168d83da20171cd",
-      "title": "Entre curtidas e votos: como as redes sociais transformaram as eleições - Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBibV8xcnlvNEtpXzkxOUFkUkE2N2tEaXJJVFpFS3ItX1FoekxnSlN4Nnp5bGtQWmJGdFJ3cjBVM21CTXVkX2dVb1dyWVg0ZHh2UUVraEZuZ1hrUnFmMXI1RkhzMGwxVVlqNzNaXw?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-25T06:00:00+00:00",
-      "score": 43.5,
-      "corroborating_sources": [
-        "Metrópoles"
       ],
       "signals": {
         "source_count": 1,
@@ -356,7 +432,7 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFEyZnp4Z3lyWWl3NEo1Tm1oVXBUWTBjY0JUUHJQWjFrX3IwWEJrTHMxTWlSVm9NZnc1eXhOa1Frem82R2pqb282MmFnZUpwMEw3MUVGM2hlUjd1eW91Z2pibzRvT3ZuSU14Rl9NNXNnWlNhbHQ5cnQ4aGZmZUc1LURnSWJobEJNc2J3STNiV2Foak9MelZTUGNMOHVQYWc2SWJCYzh0WnN5ekFHTWx1alNvQS0?oc=5",
       "source": "Poder360",
       "published_at": "2026-12-18T00:54:07+00:00",
-      "score": 41.62,
+      "score": 41.6,
       "corroborating_sources": [
         "Poder360"
       ],
@@ -379,91 +455,11 @@
         "source_count": 1,
         "social_metrics_available": false
       }
-    },
-    {
-      "id": "59f86c0d1c2d6cf3",
-      "title": "Lula (PT) é reeleito presidente, projeta Datafolha 📲Leia mais na #Folha: folha.com/politica 📷 Marlene Bergamo/Folhapress - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wWWlNMWFfeFVWUkNkZmtIcXRTRFhhbnAybXVPS3lydEVHbWo3YTY3bE1wX0dZYV9qRTF1OHpPMnNMYldNelBBUzhHX2h1RHhFN2c?oc=5",
-      "source": "Instagram",
-      "published_at": "2026-10-25T07:00:00+00:00",
-      "score": 41.48,
-      "corroborating_sources": [
-        "Instagram"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "a92ad20de29b3675",
-      "title": "📊 DATAFOLHA | Pesquisa Datafolha divulgada nesta quinta-feira (24) mostra o cenário na disputa pelo Senado por São Paulo, Distrito Federal, Minas Gerais, Pernambuco e Rio de Janeiro. 📲 Leia mais na #Folha: folha.com/politica 📝 Bruno Ribeiro, Mateus - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ETjFOU1IxVWhEaWRObEZDT0h3VGFEZVh3VEdZWDNybEczM3dkTkppUUp6dTB0T0I2SDZXT25fYzBkMU1Id0lhR192dXBHMlFOS0E?oc=5",
-      "source": "Instagram",
-      "published_at": "2026-09-24T07:00:00+00:00",
-      "score": 41.48,
-      "corroborating_sources": [
-        "Instagram"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "e7b4d58215a9b83c",
-      "title": "Violência política de gênero é \"agressão\" à democracia, diz Kassio - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2RBYzE5UnhLM2tqZG5kR080elAwX1V6UHNUOHhwNW5rcGxCNjI3NnlOOE1sYzJ4SFBRN28zc2dmazVnN1k2Z1F1VU9zcmNIamFic015NFJmSWxCOGRDbjd4LUc3WVN1NGFlektRMFZKTDJHeDhMWlBMVXdFNzNST3V0bnMzX2RYOXV6d0szcHZuM2RlMmdqVHRYWWJueENESnVHR041NDh6Zw?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-09-22T07:00:00+00:00",
-      "score": 41.48,
-      "corroborating_sources": [
-        "Poder360"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "8a45a3336f5542c6",
-      "title": "Família brasileira vence governo Trump em processo contra política de imigração - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbVBLSWtxNjZOTHNNZUxYTUdMM2VoUlZfQm9tOVhvX25JQmw2VXIwTmprVEY3a2F3TTdFb3NOYV9zZHVCLVVtQ3JFTFRHMzBJMVFIeXFQLXp5VWxKY2E0ME01eVBKaDRWN0pWYXBoZmM5ZlZhSHBma0NjbjYxQjRQTE1mSHpRVUVlRTFGNWFnV3VZOFZoR3J3NHRmbkpYcWRYd3liQzJPTU1aaWRvdEpycFg4ZndOdm1OcC1JWU9DNTBCNEtEN3Ntbw?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-08-27T07:00:00+00:00",
-      "score": 41.48,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "b0e06e0f73043ca0",
-      "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity in US politics - The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaThpWVFGdTVVdC1FdE5VVTFhYkYwOXcyRFl3OUFkNnN4SkVNTXAtM2x1ZzVyM2phY1B6ZG4zcXBBWVc2TVMwZ0Z5WllzTlVKX1hzMk9uU0kzWU1vN0JuSHN1c2xZOUd4V0NoSXY1dHRMbHVvUkxLVmJ1S0Zic0FIU0k3QkNVNEFIZ0RwWWh3elNlOUJYRURXNE5ZSXZsaWl6RFkxa0dYbENsSkkxQUp2SE9wYTBzSUFrdDhJcG9qc2hmU3VOTlF3bXFVd2t5TFJoTGVmdg?oc=5",
-      "source": "The Seattle Times",
-      "published_at": "2026-12-24T12:03:14+00:00",
-      "score": 41.43,
-      "corroborating_sources": [
-        "The Seattle Times"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
     }
   ],
   "source_status": {
     "configured": 10,
-    "successful": 9,
-    "errors": [
-      {
-        "feed": "Gazeta do Povo",
-        "error": "HTTPError"
-      }
-    ]
+    "successful": 10,
+    "errors": []
   }
 }
