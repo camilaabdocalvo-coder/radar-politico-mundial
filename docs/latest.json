@@ -1,17 +1,47 @@
 {
-  "generated_at": "2026-12-27T20:42:35.443896+00:00",
-  "next_update_expected_at": "2026-12-28T00:42:35.443896+00:00",
+  "generated_at": "2026-12-28T06:47:17.170394+00:00",
+  "next_update_expected_at": "2026-12-28T10:47:17.170394+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
+    {
+      "id": "a3d746a89a1e7254",
+      "title": "The elections and political battles that could shake markets in 2027 - Newswav",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR2NvSHhZVi1MdWcxa1h0ZGpvbTh4Nmx1c0gxT25tbFdlc19pazFMajhBT05haF9aOFZINGlrbkdvY2lwZFJOd2ZVamxneGJ1Y1NPbUIwWnpkMGM4RlhtWmFod09vYzVBbW14RElzLXIxa1hDSGE2bm1JNVRPdHQ2VGxlaVpnMHJvRU5GNllySW1CVEZ3QXR0R0liYnNkZmhMVERxQ0NzUDl3dnlDdVE?oc=5",
+      "source": "Newswav",
+      "published_at": "2026-12-28T05:15:12+00:00",
+      "score": 73.6,
+      "corroborating_sources": [
+        "Newswav"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "001ef7fe5f09fd7d",
+      "title": "Venezuela, la primera gran prueba de política exterior para Feijóo - Artículo 14",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY1VWYXNvbktEc3paR1B4akJZRktUTXREOE92TVFiWHpuUHBIcC1Dc0F0SEdMbm8xQjc4cTBpS19rR2YwcmxFcE5aOS1oRVdNa3pCMGYxbkdZZmtieFYtM1VZTjQyRFJzbUE4MXR1ZERxalpTNmN1aU9UZHFCWlNoZ3F3elFzMkpRMDMtQlZhTFRsa0F5dEhuVUUtdUJrcnVPMGgzbVk0UjJuY3V4QnRRSTZWakltTHJtRDEtYXg3T1JHWEp0cmJJVUJzbw?oc=5",
+      "source": "Artículo 14",
+      "published_at": "2026-12-28T02:15:00+00:00",
+      "score": 70.15,
+      "corroborating_sources": [
+        "Artículo 14"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
     {
       "id": "7b31133fd2ef5598",
       "title": "Youth Awaken K-Politics, Democracy the World Watches - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTRlWjlaM0xMUzFld3pKRkU0X21ZcldCdi1mMEpPMWdrNk54M1FpSDBsYllMSTJPSjh6dzZQdzBxODNuR0J4SlRVQ3RXTUpoMEd3ZDVyY1BIQlJxekFkNTVNVVl0OUQ2UDZBTjFYQldPZFBIYlRiNnFSV2ptS280LV9xODROUjg?oc=5",
       "source": "조선일보",
       "published_at": "2026-12-27T14:40:39+00:00",
-      "score": 76.53,
+      "score": 67.24,
       "corroborating_sources": [
         "조선일보"
       ],
@@ -26,7 +56,7 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdHVJZGdyQlBvT3V4NDItUUhDNDN1QkQyd3p6OW93TzJuendVZGdHcURpSEVDSzBESGtST3RYNWNEbFpHYUJ2OEFaS2hvWHpRSlN6WHRKX05iMVlycGplQ2Y1VnpDOGEtVkFwa3U4TVcwaTkxbHBIaFlRU3h2ZDE4em5DNmJOX1ZQMW9oZjdJSkZZY05ySjBMa3ZaQjVLc19LLUdTODBaVUkyYkhSXzBJWnppVUtpcTdH0gG-AUFVX3lxTFBkTWVPeXQzNUNOaDZvN2lPV0Zscjg5YUhBdk9LVkI5MS1ZakdfZDI2bkZGVUh3Y3FvZVNNZ3RPamt3dDUwcGFsaWd5MllYZjRRUXd6cHplQXpqc1dBdk8zVUQ1dkpjbThQcGZDZS1hbmhyRGZLX3Q0aXN3amlNUGs4U2dhNndYdUN2WUYySVozWmtxRHFra3gxWUNpMzJFangwMEZUamN1X2ktMzRsOVNNMjc1WHdMWTJDYUgxX3c?oc=5",
       "source": "News18",
       "published_at": "2026-12-27T13:15:39+00:00",
-      "score": 75.07,
+      "score": 66.13,
       "corroborating_sources": [
         "News18"
       ],
@@ -36,12 +66,72 @@
       }
     },
     {
-      "id": "0cc39f1b4658840c",
-      "title": "Secret report found Air Force was unprepared for Iran War - The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTU4NkRHSmlyMVdxQm5uTE52dm5BUEZmQVR1MDNaOU9Jb05ZYTI4ZU5QSGhCMTlSTUNMbWpuNzluZWRTb2RseGxsbGhPcmk1ZjBEOC1IRzRidHktU1VjUXFYYnBoZ3RNalVNTGEtQlMybkhxWlJ2SVBnaXdUZFFhWm1FaXJjanItMEh4N0VJbDM1X3lIOENRcGpYUTFqZDlJNXBHNkhRdjlKbDZFeXBuWG5qNTk4ZGs?oc=5",
+      "id": "172cabf97f64b93a",
+      "title": "Principios e intereses en política exterior - El Mundo",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdkg3cklabE1qR2N3VkkxdHVQOGlwVmo2Z1RzeDJmdWpMOFlKQUpkY2FtRVhFV2R0bTBjXzVmbFkwZ3Fqb1dWMUVUaW5XcEhESWtCbTh5Q2hJZ0xqUmk1MHVXSGFHZFJHRUxuWHp6Z2ExYldRTmE0WWZmUlpHTUFVNFFIVEJNRHB4RnRv0gGLAUFVX3lxTE9Zbm9nNHNPTWp3SGNwV2Q0bHZuTEYxN2doM2lVenJfV1pfYTdSc05CVTNnbG95eFpSbGw1SUxtNUVSUUNYN29haDZLa2RHUUVtTWgxSDFZc2otZkhRNE82OVV0T3pJTnl3dk8wc3g0eE8tZUt1R2E4djNEZ3J1NUdEMFpxOWEwdG9qemc?oc=5",
+      "source": "El Mundo",
+      "published_at": "2026-12-27T21:44:25+00:00",
+      "score": 65.48,
+      "corroborating_sources": [
+        "El Mundo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "443e511a8c42664d",
+      "title": "La apuesta de Trump por su resurrección política: ¿invadirá Estados Unidos Cuba antes del 3 de enero? - Demócrata",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1diN0JOaEFRanNkelFlZHE5VDJTNlk2ZHBOd0kwbVFwQnNKcnZNeE5wVldodk9ZbURLc3E0M1A2cDBaMzZjN3NxZTFUWXVRTWpZN2QwTWNmWXNUM3Ewam1IZ1M2VEFyQ3FKNDJlNnJab3pDeDVvaWxBaVEyT0stbks5VXB4d9IBiwFBVV95cUxOT19Mbng3bndrNmxMTnhCb0ZhOVVBT1hnVDFPT2IyeDJGSDFGckdMdFFHSHJSVVFPc19VVDN0LXZxMERtTkhwODVBNFlUU1BCVHd3REYxSVIxbk1paEVHbEphV0tjNVJ3aUZGN3I0SzJmQmpsdFg4T0k2cmQzZ3Y5SzVjLUdXT1htcm1F?oc=5",
+      "source": "Demócrata",
+      "published_at": "2026-12-27T21:38:07+00:00",
+      "score": 65.37,
+      "corroborating_sources": [
+        "Demócrata"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "a27c3b95e1f558d2",
+      "title": "World economy is being reshaped by security politics | Daily Sabah - Daily Sabah",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOEdBWXZnSW9WVXRVcS10SW04a2dNZk05Y1VyQlpHNW10QUR3TWU4bE9rOWVLeGpVLVpla3JpcUt3LV9KeEg3Ym1jSFFlMFpVMzNwdFJxWUNYNkRJMERCRzJyVGVKSzRkdHRpRG9WZzZIa3pVa2JObXE1MzFPdjVQRFphQ3ZmT25DYS1PT1VlZElxV0ZseWN1VtIBngFBVV95cUxQZ3BUSjNuNWhTU213dFJ3RkltZ1dTSjQxb2pmMmFrSjV0eWx6U2x4eFdwOE5mX1ljVnJZUTVEd3NZcG9keWdVWXdleWIzUWQ1S2lpSlQ0SXdyal9rYWJHdnlLczJBREpPNnFnRmZBX2F2ZWdlb1hwTDZOY0w3YmRtcHM5TjN2aFV5MnY3NzJkbzdoSXVLR0dmUnVEWkVNZw?oc=5",
+      "source": "Daily Sabah",
+      "published_at": "2026-12-27T21:05:00+00:00",
+      "score": 64.84,
+      "corroborating_sources": [
+        "Daily Sabah"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "c9401a06f27cadea",
+      "title": "Analista alerta sobre desafíos en política exterior boliviana - Radio Panamericana",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY3p5MjZmU19xMkYxQ3VENzlLNC1EUHdHWXk5WVVqcktZMGRrRF8zdXptVmU1cDhrSmFwNjdsTERPbEp4ZGVuNkxQYzB2RjhBZWZyVkJDUjh6N0V2alpaRkVianp1QWJpQ2JVbm80Q0taTG1KeER6anQ4ZXRGbDN3QTdhbHQzMFpWNUpweFBGVEN4VzZxdnBKRHNvODJ5NURmNVduV0lnVVBKQlpkOEkzQ1k4bDN5VlRWZDk1dEtzS3NLazZXa2c?oc=5",
+      "source": "Radio Panamericana",
+      "published_at": "2026-12-27T20:19:49+00:00",
+      "score": 64.13,
+      "corroborating_sources": [
+        "Radio Panamericana"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "46adca8e6542df69",
+      "title": "How Mike Johnson elevated a Christian worldview - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONDh1NXRmeUpCRjVIVEJWbFVIWnpBZVdaUzJ5V3NiOHdadTI5SVRjRzFTUGFzZDB3eTBwMVJCRkhNT1hoTWFQRk9VcHdweGhIMjlocFlWd0pHblNPeVkwQWxxbmxuZGJKRUw4NFljaTFUZXUzTDQ1YnFaNWtZbmZYNW9BYzFLa0dJS0xvbHV5R2R4Qm80Qk9fZ1FfRW1Fa01sNW5Id0tvQ2xWQQ?oc=5",
       "source": "The Seattle Times",
-      "published_at": "2026-12-27T18:59:28+00:00",
-      "score": 73.38,
+      "published_at": "2026-12-28T03:15:02+00:00",
+      "score": 63.27,
       "corroborating_sources": [
         "The Seattle Times"
       ],
@@ -56,7 +146,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNTRZWWVZRVMzbmZHQ21TOGh1bk1FejE5QzM2TjZuQWRraFg3THFWMjNuZkRDSHBqVW1VNXJ0cmswWmllQXVoOU8wdjU3LUdGSzl3QkVnQk5LdmR6TXdNUE5BajRZTFRyY3hlYkFDbkNXYUUxMmw5aE9kekEzYjNkSERiTzJfLUtieXhz0gGTAUFVX3lxTE9mcUQyc0wwOXI1Nmg5M0g1V3hFOW96ZU0xdHo2M0NvQkVpTExfQVloUjhWSlRPSDVJdWhGU3B5ODhzTTJVX1V0VnJteVAzMDNPVDhwYkxxLVJXckxDdEl6VHpnRDZDdjFiSWxEOEJFZ0FOVTNBU2JrN2xpZ19DUEdfWHhkM0JkaloyVHYyZlJpb3ZDRQ?oc=5",
       "source": "Partido dos Trabalhadores",
       "published_at": "2026-12-27T14:47:00+00:00",
-      "score": 71.65,
+      "score": 62.33,
       "corroborating_sources": [
         "Partido dos Trabalhadores"
       ],
@@ -66,14 +156,29 @@
       }
     },
     {
-      "id": "aff3ccf297921772",
-      "title": "‘Editorial da Folha contra Lula é agressivo e canalha’, diz Lindbergh (vídeo) - Brasil 247",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWlZEUklOZ0RGWVdmcjFieC1wMnRTZnBuZ2JTTHVvM29wNWhTTWlvS0t1TXhTQ18wYl9weHFRNXZONDhaeURIbzZTT1lmanp6LTVsZVFKbnY2VlU1VXZkU2ZGT1RnTVpvUVdlRG5ublY3YkU2VVdxNFVHTFlGQjFHbTdoNnlvU0hLZmdjQUR6aXRGdjVEaEJycHp5Tm5XTGs1M18zd2xuS2xXcmFy?oc=5",
-      "source": "Brasil 247",
-      "published_at": "2026-12-27T19:41:41+00:00",
-      "score": 69.23,
+      "id": "8ca418e14d1ce85b",
+      "title": "Keiko Fujimori anuncia subsidio de combustible en Perú - La Patria Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWZmVTlIRDBxUVdXY2E0Wl9MZHZrb1FTUGhmdHdNY0FYcXFpT0RzM1E2SEF0TTZnd3ZYRVJhZFhCWVpqUXZMUlY2c3hLbVJTclZ6anVTYjRwSzJZMVY3QzlaSlJ3X1NBX0RFTkJ0Rl9SZkcyYkRIcUJhLUlNS290a2NPbzFaTGg1X2hsQlF4ZDhEU05HRHFYamg2NW94MUdT?oc=5",
+      "source": "La Patria Bolivia",
+      "published_at": "2026-12-28T01:12:05+00:00",
+      "score": 61.01,
       "corroborating_sources": [
-        "Brasil 247"
+        "La Patria Bolivia"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "a5d2d168c17d2cc4",
+      "title": "La oposición se pronunció sobre la posible intervención de EE.UU. en Cuba - Perfil",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORDNSQURwYzNBdGpkbG5tRjUyd2RTTDRwTXJsSTUtVzJGMDdacllra1dPenRTLVlMcU9OX0FJa3Z0UjJFVzgzdXZJaDI4SFlPdGdmSGpvRENHaUt2S1R2ZVNoUlhseGZ0bTluMS1hTFNEZFNNbEtYN1BEN0JqSUZ6NExIWUdKUWg3Y2hVZUxpSTgyaklYR0dpczZfVE1wNWxGdU0ycFkxZmt5Z25WaDZzbkNWUGttVkpLcWgxWF82QUo?oc=5",
+      "source": "Perfil",
+      "published_at": "2026-12-28T01:03:10+00:00",
+      "score": 60.85,
+      "corroborating_sources": [
+        "Perfil"
       ],
       "signals": {
         "source_count": 1,
@@ -86,7 +191,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUG42TWZQUUkyRTFHZWhrbGMxa3hiMmJhdjVkMUNHTTVwWEttRVVHRWFrMC1RUlVucE1kQlFlRTNoZW1nWlpGNEMzTXpkWXlWUDBYb1BLRXdfeGZKZmNWZG9yd1RYb0ZOSmdjYmsyNnRNdlItd3p5SmNRNi04ZzdkZ0pqeXNHUUg1aWlSdzFpVGh2WUQ3RTNQMEVtUkhMcFNoSDUwOGVjTlgwNEFfaENFYg?oc=5",
       "source": "The Times",
       "published_at": "2026-12-27T15:15:00+00:00",
-      "score": 69.14,
+      "score": 59.7,
       "corroborating_sources": [
         "The Times"
       ],
@@ -101,7 +206,7 @@
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPU0tMeTBWX2llNk1IWV9CeHB2Z0xHWVVIRG11cHBNUDdrQ2dLTi1kUkFLQUtFOXl3QnV5dGZheHNQVDdYcGxTV1lVM2FIdDh1TVYwUzVQR2JpSEpBRjlFWHJ3ZnpYdVd6M0RrbDhEQi1MYkMtSGlmMG1kUm1QSFJOcHRSNUJ6SHJtTlRMMENCSzdBX0hpVjcwSVZ4WUZRZWpTN2lCSWk2cFZwZ05taGdLM0toN1VzcHlhOW92UUg4aWNTT1dmMHNZU05oc0tSX0RkNF9DNXMtbkdhc3pPNFdqVG16TV9BTS1TN3FJbzA5UURaYS01T1FKbnFXVUVxVVZBazZEeHpSNHhEM05FNk1jRHpHSVBNM1HSAZcCQVVfeXFMTl9sUUJLdHU3ZFVubHhSUkpEUUhwQXduN0R0c0E4c00wYTJ4U1R6MU5sRU53aG1pbzRRMThaUUlkTlE3c0dJaXkyRXhscVBJMzhlSzVUZG9QN3BvMXJDMDdaY1Fhd1BkcEF5NDFaNjFNMkRwRGQ1VDZjVHhjdEhpckN5QjhjNVR3VTl3cWhhLTdOWWRPcTZfNXBhSHhUWmJHMXd6SDNka2szbjZ6YUR1eV9JNTNxQV9Rc19FTGJpWm1JYVhKaWcwLTBad0FPTlM5ZDdHU0kzb3ZVb3d5ckozSDJPandMS3VrdHhsVUlITktOTjZ4SUlCYTJKeG84Vy1vbGJwcjZXelpKZUtBQUNFdTVNUDk5Nl9F?oc=5",
       "source": "LaSexta",
       "published_at": "2026-12-27T12:39:53+00:00",
-      "score": 66.46,
+      "score": 57.68,
       "corroborating_sources": [
         "LaSexta"
       ],
@@ -116,39 +221,9 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX3JDNklqQ1NzMGNKNWxjdmJsbUJ4eGIzWHIzWGNqNFhOMUFmUjY1elhYMzRJQmhHY1dNTEx6dmxIbkhkM3pZUmpaeGE1T212ZU12Y1Z6LVVSQkFqVHhRMTVWUHlCUzA1TjdEUWNfbXlmRFpXOHhyUWJpdHRFZnF1VG5SZ3FyTzdPdkJvcFU1cVVnWk43cHhPTEg4cDZjWmMyY2RnWUQxWlJjZHfSAb8BQVVfeXFMTVZTdnJtamM5YzR0LW81WjNTeTZYM1liRmROREpUY3huaHdvV1RIdFYwbnhlVThxVjJSa2RXY0Z3dTd1X0h0ZE4tcGljLVhUNjM2Vy1PRG9LS1JHSTFOMktjR2ZOYWdrQ2tWMHdhR0FTUThyLVlnQmx3TXZrNlc1czBvd3MyZGNpOVlGLUlkWHV5R1NTT29YWTNtVjFqemRSRWU2RDdDWVdQVzMtM1pQTkNIb3BtUVpweVFFR1otUDA?oc=5",
       "source": "El Universo",
       "published_at": "2026-12-27T12:07:00+00:00",
-      "score": 65.92,
+      "score": 57.27,
       "corroborating_sources": [
         "El Universo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "b42ce95d9c060179",
-      "title": "How Türkiye became too powerful to ignore - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTllFOHUtSXNLWmVpNkRIcEFJVHV6WmRQTEdNRmdfVzJkNjlFYU12bHpPNjJ2MXFFNVZCYTFkRmhteXJVVmoyZi1HYWw1V1ZKY3poR1cySXgtbUF3ck03V0REamlYUVo4TlY4cnBwMzNXMHM2Vy1KT0tfZTUySUVzQTBzMTJlbXQ3VzZfdzIzb2h3YUtmeWxJYVk2M0hFeEUy?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "published_at": "2026-12-27T19:11:38+00:00",
-      "score": 65.62,
-      "corroborating_sources": [
-        "ABC News & Headlines – Australian Broadcasting Corporation"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "34b4f0d8d840d8d3",
-      "title": "Invasão hacker com IA desvia milhões de yuans na China, diz jornal - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU3NEVjNLbkZnV1FlVDZseWZuQjgxSGg3TVdKN3JMRnJqTWRzQWZsRjMtbWxJSlRPOWVJaXJDSHNzN1J1UE1SaWI1M1RNZERBRUxkZVpOVHh2TWd0UGZoX3hpaGZEMUpKNEM4YUNGa05ZRThZMk1TREwzUWE4ZnJvYlpGX3BiUjc3S0VrMno4eDR0bm9XZ196Mi0wNmVfSHNtSkc5YUVEWXhkUQ?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-12-27T15:27:59+00:00",
-      "score": 64.38,
-      "corroborating_sources": [
-        "Poder360"
       ],
       "signals": {
         "source_count": 1,
@@ -161,7 +236,7 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1INGpNT1c0Z1VfVnkwQWdYZ25IM3ZUMThSZTNOalp5bTU1VGJCc0VJandDdGhxbnVSTE1ORlI5YmxFLUJBRkVCUGt6VWwwVEJWVWljN184N1E0aGZwOUZQYmJQdWxUMTlM?oc=5",
       "source": "Metrópoles",
       "published_at": "2026-12-27T06:00:00+00:00",
-      "score": 63.38,
+      "score": 56.08,
       "corroborating_sources": [
         "Metrópoles"
       ],
@@ -171,59 +246,14 @@
       }
     },
     {
-      "id": "94ab1c76fdd5f281",
-      "title": "The Frozen Children. Frozen Souls of the World and the Frozen World of Jesus’ Birth - Countercurrents",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdUxPUmxycmMxNmRYdnJxWHQ2a196MUN3ZHRNR2VRdXUwclVEcDNIS3pnbjJGM2JNclF0cFFjZzk3STNjVnB0ak4zRFo2TjlRODBLTm9abzRjQzNwak44VFdGVW1pUlRRczk0N3hzQWs4ZUlKOWw4WVUwWXQwY0pNTHF1TTFVSFU0aDl3VWVWQmZpS1EwbFdlZldHZlZHbHdRTWQyd2hjMGJ6S0hlWFVJeVNlZndDNjdNRXc?oc=5",
-      "source": "Countercurrents",
-      "published_at": "2026-12-27T15:53:43+00:00",
-      "score": 61.84,
+      "id": "b42ce95d9c060179",
+      "title": "How Türkiye became too powerful to ignore - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTllFOHUtSXNLWmVpNkRIcEFJVHV6WmRQTEdNRmdfVzJkNjlFYU12bHpPNjJ2MXFFNVZCYTFkRmhteXJVVmoyZi1HYWw1V1ZKY3poR1cySXgtbUF3ck03V0REamlYUVo4TlY4cnBwMzNXMHM2Vy1KT0tfZTUySUVzQTBzMTJlbXQ3VzZfdzIzb2h3YUtmeWxJYVk2M0hFeEUy?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "published_at": "2026-12-27T19:11:38+00:00",
+      "score": 55.09,
       "corroborating_sources": [
-        "Countercurrents"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "35691b3ecddd0cc1",
-      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement - NPR",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWDVzSUsxQlZ4a0VzejVTUlZuVFprb0h0aHNjX2Z6U3UzdjFlcDZKZERqX2x6bjVIZ21EQzliLThtTHZnSkJodm5RdVhMc2FfUDl5Y3FORUQ4LThTYVR6VU5aalJjMGljck5iYTA1cnZDU2daVGM4TTI2d1FxVVY0ZDRJTUVXbGI4ZmpTU1pycG9ZT2w1RjJzWndQNEYxZFU3?oc=5",
-      "source": "NPR",
-      "published_at": "2026-12-27T04:25:20+00:00",
-      "score": 59.1,
-      "corroborating_sources": [
-        "NPR"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "dfb6ddeec42039cf",
-      "title": "How Did the Catastrophic 536 Volcanic Winter Reshape World History? - TheCollector",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTXF2QXJpcEJ5ZUEzOWo0eXVCN3lmM0U0X2xGd0lpREVaM3B4WTlyRmZsenEzQl8ybU1YcjlCQmxNdHE2aGxHajhhbWlOendZeEVHZ2pZNDY0MXpQLXBjZmNuUzRKZF9MV0s1LXNwR1RjMTFaak00VG55SGZpRjRXLXltX2o?oc=5",
-      "source": "TheCollector",
-      "published_at": "2026-12-27T13:04:46+00:00",
-      "score": 58.88,
-      "corroborating_sources": [
-        "TheCollector"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "4dffbf1f4f90c973",
-      "title": "Lula designó a un nuevo canciller y crece la expectativa por el futuro de la relación con Milei - Nexofin",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTUNTWnFTZDgyVEduOVgwdzc2R3N1S0tCZkphZm54Z1VJeWJSNDVnVUJJQ3ZmQzlwU3lPSVd4RTR0aEJoLWtFVnNreWpjTmlybTR6a2lVdzFqSUtMZmxRZm0zcm5EQ3MyQWFjSlNEVVdJVUh0NENNbGNhdmhCcFhYOW4zUEpFbkxwRDltYUdDVWt2ZjJnVVZ4elNBQngwSUNRX0NJazlMbExUOFhFdTd6NWJjNmhaQTJvb0d3UW5sY3lTRUdzN0JaTEkxSUtRMTdkXzRv0gHYAUFVX3lxTFAwTEZQcUdhTTlxelVNZV9CaHVtMFktcXA5R2JRQUhmNExCU080N09SX0swOVVxLTk0bS1QRlJSNnJaZDROVUQzNmJEcDdoWU5fR1I0bHlfT3RheUtCMGxfY0NoUnBaanhyV1VQUm5tZ3o0b21OU2FVbldYa3VpcXlmcFRCei14RlpReTI2ejh6NlZfTWR5M1RFcy1nRnNJZDRMZDA3MGVxeUYxQm9zQ3pxaUxpRDhiYk9ra19iR2RUMFZWTEdtQl9Tbmd3bS1oVjZ3TmZobmFWNg?oc=5",
-      "source": "Nexofin",
-      "published_at": "2026-12-27T13:01:13+00:00",
-      "score": 58.82,
-      "corroborating_sources": [
-        "Nexofin"
+        "ABC News & Headlines – Australian Broadcasting Corporation"
       ],
       "signals": {
         "source_count": 1,
@@ -236,24 +266,9 @@
       "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxNVjVOM3NIMEJfanZQOEVNSmM5bmlKZnFRUkdXbnM0eWVFazc4VUJhNTNvTFNnM3RCUHNrZkZ5YWdCbXUyRUZ5MUkyelhhdjA2cnpPX3FDX05VMGlvUTF2YTlfczNRdzN1NWcwMGxwUzRXcDlONnlVQnkybm1LMXBYZE9QdGdSUVZ1bDBhQThIM3lJMFRjams4M09HNXNPbkpuemQ3aGpLdEtjdG13aDBsbWRhNjRuNlBwM2hmTkdDcXFZZzVOS0NjWEYxWmZyY3NIVEtiN3NFenRfVnNmVXhJREdocktqYTN0NjB6RFBJazIySHlpQnY1LUxmaVF2WWRYTFdXcFUzQmF3SkNTdFU5dW9ZSHFIdGR2WUNldVBQTE9vVmpKWlpZMkNDWkczeXhTZnRkWjF2enNjUzBfZ3JuVjdjemFycEcwSGZwR1k2ejNHZEQ1Wk5VbWp3bThxRnA5MXRaRHYtdTZDRGQxZnpKMVBZNzRnTkxpNnVqT2R3cGxrMWY4T09QX3hSbGxxbzgtRkpuQ0JvVGl0aGwzbmxoYWVfR0pWWHhPT3RtZmdxZjJidm9YN1NRckZNWnZENlItNmhsU0IzdXVyUUgtYnZKbFVyN1NrNGhRSlp4UHdmT3U4YU5wWGVN0gGCBEFVX3lxTE1qTE83RGRMWXJodTE5VXpGbEZjc1JwNk5jRUJKWS1oWnFkOVFTUW5WakoxRXNpNC13bXlyZXpwQVB4bFdtem90TTBrOEV4aFgweFB5ZTl1SXdBRmhQQjlZR05HaE9FaGlEM3hYV3R4WmtSeHBlOVFabkRlTkM1SXplbHdLcVRxZUZkTlVXRDhXZnZ1SHZYMUJVeWYzTGFTOVQwS0NZck1XeEZrWjVscWhqYkt2R18yV29JeXhSRnB5MldOaEtZV3FRWWZaSko5bXdhanVIZERUekFjVWRGaEdBRTlvN0hEU25VYjdKNnAyLTVLNlZ6TGNLSWQ0RmlLclZ4TG9FNzBYTm5DQUpsR01DamNWWVBkUi1PcjJJcXFtNE5qX2dwRjVFdnp6YWg4XzZxS2JpdW1vdmIxNDFuRWhUcGxUUWdSNTVwRlJRbzdDT3daZ0ZlTVc5ajdpXzRuNTVPZzhOeWpFS0lRTDdmRTZlRUhHUzhkbHhyQVBtWG1nUkxJSzd2NlFaM3ZBaEdodXdqNXJBbnlNWlZBcmE5N25tZWdJRDNUWTd5MERnblNwcFRXT0p3Z2lpWWFNbEdPQ3ZjNE5aaEFGUFkycmN5dDFwUmJYdzZnc3hZa1ZCdHI3M0xzbHY4bWMwbW1DTHpkakJtUk8tMzRjZW1BZ24xWlJSQ3c?oc=5",
       "source": "El Imparcial",
       "published_at": "2026-12-27T03:32:49+00:00",
-      "score": 58.41,
+      "score": 51.59,
       "corroborating_sources": [
         "El Imparcial"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "fe27ceba3779331b",
-      "title": "Marruecos consolida liderazgo internacional con 85 cargos clave y 44 presidencias - Atalayar",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMHJqd1FBZk91Rk5VSl9zbllrSXZVV2RjVVQtWmNKOTMtYnFiSVQzNkRHZUhrblZ0bDJjc3lEMUJsMlNfWTg4cHo5Q2JXbzlXV1pzbWZxMEpCTzA3ZEpud2xETWNQSjBXUkpqclRfTUlOaV9vSHV1b0pIdk1sdjlDTWFZNEVPeXpEd1JXcDQteTI2a2w2YzhoaXRXMk9TaC1pckRmaS1heDN5dUl3U1dLb1RpTEJITUhKd1ZITFNERXk0UHdrX210eVRweWtJUUxN?oc=5",
-      "source": "Atalayar",
-      "published_at": "2026-12-27T12:15:00+00:00",
-      "score": 58.05,
-      "corroborating_sources": [
-        "Atalayar"
       ],
       "signals": {
         "source_count": 1,
@@ -266,7 +281,7 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUnBwcjVfcDM2Rk95VTh4d2NIc2pkUmFSbUNsdjRfV3pROWtmS1g4dEwwNnBqLVM4OVh6UkFFLVI5VkczQlZXb3I0NmJheGFtaFA3SDZIRFV2OTYzV1dGU01ubUhDZGNucnJsY2pwc05fMFhwWGhmTGVBSVJNakk2VzBhSDM1b2hOM2Vsb28yejhWdlc2STF3?oc=5",
       "source": "The Japan Times",
       "published_at": "2026-12-27T01:12:00+00:00",
-      "score": 56.65,
+      "score": 50.26,
       "corroborating_sources": [
         "The Japan Times"
       ],
@@ -281,9 +296,69 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaFV4cW9LdF80ZnN4ZzAyYnZickN0TXFQcmt5VHhHVkczZHVkeU9xLU1lSmNoNmdLVlhUTmRBM3hScEl1WkJxa0loTURHQzgxTGZMa2QzNV9aN0F6VVZTZlQzamtsRG9TT0pUclZfVi00QmxRZnowdEdaZFVBaFlwdVdta0R4RGhTYjFFTVNQMk1kRmE5VFloZV9yNVhYR3lXTVZmTHRtNHlJM00yaXVpQTFiTQ?oc=5",
       "source": "Folha de S.Paulo",
       "published_at": "2026-12-26T19:00:00+00:00",
-      "score": 55.51,
+      "score": 50.13,
       "corroborating_sources": [
         "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "dfb6ddeec42039cf",
+      "title": "How Did the Catastrophic 536 Volcanic Winter Reshape World History? - TheCollector",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTXF2QXJpcEJ5ZUEzOWo0eXVCN3lmM0U0X2xGd0lpREVaM3B4WTlyRmZsenEzQl8ybU1YcjlCQmxNdHE2aGxHajhhbWlOendZeEVHZ2pZNDY0MXpQLXBjZmNuUzRKZF9MV0s1LXNwR1RjMTFaak00VG55SGZpRjRXLXltX2o?oc=5",
+      "source": "TheCollector",
+      "published_at": "2026-12-27T13:04:46+00:00",
+      "score": 49.99,
+      "corroborating_sources": [
+        "TheCollector"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "fe27ceba3779331b",
+      "title": "Marruecos consolida liderazgo internacional con 85 cargos clave y 44 presidencias - Atalayar",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMHJqd1FBZk91Rk5VSl9zbllrSXZVV2RjVVQtWmNKOTMtYnFiSVQzNkRHZUhrblZ0bDJjc3lEMUJsMlNfWTg4cHo5Q2JXbzlXV1pzbWZxMEpCTzA3ZEpud2xETWNQSjBXUkpqclRfTUlOaV9vSHV1b0pIdk1sdjlDTWFZNEVPeXpEd1JXcDQteTI2a2w2YzhoaXRXMk9TaC1pckRmaS1heDN5dUl3U1dLb1RpTEJITUhKd1ZITFNERXk0UHdrX210eVRweWtJUUxN?oc=5",
+      "source": "Atalayar",
+      "published_at": "2026-12-27T12:15:00+00:00",
+      "score": 49.37,
+      "corroborating_sources": [
+        "Atalayar"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "cfb7d7180c2316aa",
+      "title": "Uganda’s Ruling Party Backs Museveni’s Son for 2031 Election - World Politics Review",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRFExOUhRVkZ4SE5DV095NHk5N1dTNmF3SklXc2FrS0JQMXhicERKWEswZG9ETDF3dUJRYkNVN2hFdzNTUjItbER2a0NBZGdKWDkyOHNhLXlKeWZfWk5DTTNkZDJaN3BGdEJ0dEVhQURFZWRxb3BQV2NyaDVvVERaOGRDdU0?oc=5",
+      "source": "World Politics Review",
+      "published_at": "2026-12-23T19:46:53+00:00",
+      "score": 48.78,
+      "corroborating_sources": [
+        "World Politics Review"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "700a134ff22857db",
+      "title": "Colombia’s President Is Waging an Unsustainable War - World Politics Review",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vQ3o4Wk9oVGo2ZGpPdF9PZWVyN2FiS0V1NGotdHpIb3ZjRjV6UnNTUVJiMjE5bHpSbW05S1BMbVhjVDZBdlQ1SXRBRXFSZmVPRXhmb20zNGg5c3JIeEc1VVEtVG1ZLVNOTnV5dEk3QWNMczJrZy1CdzdneWRqb3c?oc=5",
+      "source": "World Politics Review",
+      "published_at": "2026-12-22T13:54:44+00:00",
+      "score": 47.48,
+      "corroborating_sources": [
+        "World Politics Review"
       ],
       "signals": {
         "source_count": 1,
@@ -296,24 +371,9 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLURoOENLalpLVGh4TVRmTUF4ZHB2QXF5SXNmdnFFc3Q4VXl3NXhyeVNJY0k4MHhSVnVqTnFucWRPMmhtWHphQUxTdm9ZdGtLc1NJenh4RFZmY0F5QjByeHhFYUxYbURwZkt2blNGUC1sRmJmTy1nMEVNamU2U2dSSlFEaFAtTkl0VG41Z3l0dWpneENmQ2MwcjgzbklMWUpvRTBnZ1pBb2wwTU5Gcnhtcko3dHd3QdIB0AFBVV95cUxPM3pNbURKdlJhSThxLUZhLWFTcmFMeUJxYmgyZTNNamtTYkV6S0hrVGVuWHJtekhyMXZNVTN2ZU9KbE9FcTNEdXprVHN4a0pzWkJnZjN0Sko2cHptUkx4UEF6azBwWDFfQ2U2S1NHbXpxd19nR3ZyZWluaUZkSWdfa0E0azY2UlplWTlqdTNWbU9UMmYxSjZYOWR0bTZ1TWltbGdocGpJc0VGTFNsLVRZX2ZxaUpFSmNlRlhjdTg4TzNSeVlQTFhZYTZEaHg3aVJR?oc=5",
       "source": "Infobae",
       "published_at": "2026-12-26T18:51:00+00:00",
-      "score": 52.42,
+      "score": 47.06,
       "corroborating_sources": [
         "Infobae"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "f8835da9d285199a",
-      "title": "Concorrência chinesa pressiona indústria nacional e será desafio para Lula 4 - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX01XaUg2YzZFdDJFOTFlMWU2X3JUazMwZnJtVWoybGF3SmV2R0Q4M0VRVlFBRkJtRnJZV3JoTjNxb1Y5TTRGdERBWmtHOTlra2RFS3NtdElVSkJtVTNpM3lWa3ZiZkk2T09FUU51c3VuZk02TXp6VGIxbm0xc1N2Mzd2LU12eWRvdVdwUVpjU0x2RHlJYjVId293ZGFWOGhFQlRyNlozUkpmTzJVUnV4RDZrTnJxZ19IYlMzRFhQQlhJTHotRlVB?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-27T02:00:00+00:00",
-      "score": 52.24,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
       ],
       "signals": {
         "source_count": 1,
@@ -326,7 +386,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLTNzeFg4N3JFTldnR2NrUXBoTW9Dc1NLR0NvZUpOSTV6bl9ycDNsMm5HcnJxclUzUk1LMElOdENycDlXTnA5amozNF9qckVGUHVMRno1dzFqdEZ2TTYzLTRGa091bExsQ29BNHY0WW5mZmlOc1E4Z1h6dFF4ZnFnVnVxdTNzZmtYMnhFWmxCaG1sM21DUlhXRDNZTjdJMnJrY2NHZlln0gGmAUFVX3lxTE9FbF9zbmZXbm9rNms3Ti1sZjlKVXVYTkpVSENJSjhoVlVTYnFNX29HSXZzVzNkeHE4OEZNS2ZiQTR2b0J0SV9od0dJU01ZYWpkYWo0djVJZjZSRFM3RXdpelJZSXppUEdYTHBxYmRDMDVxVnlMOW1PU2JIU0NhMjhkMVZoQWNSdVhWY2trZHY2amNsZFF6M3hpYmlxa01ER2Z2NzlCSVE?oc=5",
       "source": "La FM",
       "published_at": "2026-12-26T16:18:08+00:00",
-      "score": 50.92,
+      "score": 45.93,
       "corroborating_sources": [
         "La FM"
       ],
@@ -336,12 +396,27 @@
       }
     },
     {
-      "id": "3b1e85cd8b014557",
-      "title": "O que a Folha pensa: Lula na Fazenda deu em estagflação - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2lMNWNyclc0S0pvcmhTc0x5cDZMSDV0eW1YNHA3NThRVjZtRkVTWnRyUE83UHV6Yk9XTGNGdUUySTlPa1dicGFpNTAwSk1wSk5sVmlfU3dFTGd2dVBNSnB1LXBCOE1ZWGs3bUc0RW9pWnhHM2VKcW9jN3JtUGc2eVViTWNHT184czBiVi1JNA?oc=5",
+      "id": "320a4a8d0fe67d14",
+      "title": "Folha critica política econômica de Lula e levanta risco de estagflação - Revista Oeste",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmhWNXRnbzAxVWVsc3V2UTREWDJsYzBrSDVRdU8ybzZVVVlKZnhQMWF4X0JwY09TNEMzMWtQdW1MMlFRZXh5RWFQV3YyQU92NE05dzFYZ0d2WVFnYk55Y3owNnFJWVQyZU5MTExqRlJJUHdLM1hpUlg0anUxMjZzVmNvYXVQTU94WDJ2X2lnY0E1WjJET1RLbjlrQmpIVENReFhQd2xndFpZODliekE?oc=5",
+      "source": "Revista Oeste",
+      "published_at": "2026-12-26T08:00:00+00:00",
+      "score": 45.74,
+      "corroborating_sources": [
+        "Revista Oeste"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "f8835da9d285199a",
+      "title": "Concorrência chinesa pressiona indústria nacional e será desafio para Lula 4 - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX01XaUg2YzZFdDJFOTFlMWU2X3JUazMwZnJtVWoybGF3SmV2R0Q4M0VRVlFBRkJtRnJZV3JoTjNxb1Y5TTRGdERBWmtHOTlra2RFS3NtdElVSkJtVTNpM3lWa3ZiZkk2T09FUU51c3VuZk02TXp6VGIxbm0xc1N2Mzd2LU12eWRvdVdwUVpjU0x2RHlJYjVId293ZGFWOGhFQlRyNlozUkpmTzJVUnV4RDZrTnJxZ19IYlMzRFhQQlhJTHotRlVB?oc=5",
       "source": "Folha de S.Paulo",
-      "published_at": "2026-12-26T23:50:00+00:00",
-      "score": 50.67,
+      "published_at": "2026-12-27T02:00:00+00:00",
+      "score": 45.7,
       "corroborating_sources": [
         "Folha de S.Paulo"
       ],
@@ -356,54 +431,9 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhPaFFPMlN4Z01nY0d6djVWeUdhMm5pWmxEWmI0UHdUVThxdEsyOGtjRGEzQUgtVlFGSlI0bV9ZcEhRRUhNRVRwZ2p1Rk5LQnB6RXo0Z0VFRGkzQXhCZzFDMXpVdDh0SFhzQmpYWDg1bEppaF9uMkVFbGNJNURubVJfTHpYUGx4SWFBZU5JMUFQREs5eENQZzhna2hhYWhwLU9uWlAzMzFfQ0F6RXpCWA?oc=5",
       "source": "Euronews.com",
       "published_at": "2026-12-26T14:59:27+00:00",
-      "score": 50.19,
+      "score": 45.37,
       "corroborating_sources": [
         "Euronews.com"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "320a4a8d0fe67d14",
-      "title": "Folha critica política econômica de Lula e levanta risco de estagflação - Revista Oeste",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmhWNXRnbzAxVWVsc3V2UTREWDJsYzBrSDVRdU8ybzZVVVlKZnhQMWF4X0JwY09TNEMzMWtQdW1MMlFRZXh5RWFQV3YyQU92NE05dzFYZ0d2WVFnYk55Y3owNnFJWVQyZU5MTExqRlJJUHdLM1hpUlg0anUxMjZzVmNvYXVQTU94WDJ2X2lnY0E1WjJET1RLbjlrQmpIVENReFhQd2xndFpZODliekE?oc=5",
-      "source": "Revista Oeste",
-      "published_at": "2026-12-26T08:00:00+00:00",
-      "score": 49.71,
-      "corroborating_sources": [
-        "Revista Oeste"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "cfb7d7180c2316aa",
-      "title": "Uganda’s Ruling Party Backs Museveni’s Son for 2031 Election - World Politics Review",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRFExOUhRVkZ4SE5DV095NHk5N1dTNmF3SklXc2FrS0JQMXhicERKWEswZG9ETDF3dUJRYkNVN2hFdzNTUjItbER2a0NBZGdKWDkyOHNhLXlKeWZfWk5DTTNkZDJaN3BGdEJ0dEVhQURFZWRxb3BQV2NyaDVvVERaOGRDdU0?oc=5",
-      "source": "World Politics Review",
-      "published_at": "2026-12-23T19:46:53+00:00",
-      "score": 49.52,
-      "corroborating_sources": [
-        "World Politics Review"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "45acab0d7dddf5b4",
-      "title": "Legisladores de EE.UU. se oponen a intervención militar en Cuba - La Patria Bolivia",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZkgxSXJQTndmdTVtS3VxZHZ0TXdwUlJyM3d5NGFzUDIxdEVVTGhyLUlLMTAtMWVaaHY3OXh1NktVMjdQX3hkQVd5eGFLX05sUE9oWUw5bU44b19EcmhpZ2Etc1RpenZfUExXYTExcUdMVWJ0MkhNQVVkTnFVbzM5Z0hxNFp2MzdpdVEtMFlEU0VvYldvSmZfb2toU0FFTXJqUkdj?oc=5",
-      "source": "La Patria Bolivia",
-      "published_at": "2026-12-27T02:04:36+00:00",
-      "score": 49.29,
-      "corroborating_sources": [
-        "La Patria Bolivia"
       ],
       "signals": {
         "source_count": 1,
@@ -416,39 +446,9 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWS11MVlSSEVORHVCbWJtc3hrc0tFZVhTckZOTVFYWkFyR1NKekJBSjBvTW1kMmp0b2c1bzZ4T2tadUpkMFlwWXhNYURERkJ2eDRyYW1iUXJVT0YxVnJvUTR3ZDRJc2Y1c0t2cnNwREVwM1N3OS1tWjltc2VWNHRXVkVyODU5cEI3RzdhQ2EydUVmLWpHSnhqdVl5ZWNVOFVwWDJGYmY2ZTBkMkpXclhHa1dlSnY3Zw?oc=5",
       "source": "Netnoticias",
       "published_at": "2026-12-26T13:00:00+00:00",
-      "score": 49.13,
+      "score": 44.57,
       "corroborating_sources": [
         "Netnoticias"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "5bdfa60f34c4fe91",
-      "title": "De Washington a Pekín, los relevos en las embajadas clave que definirán el enfoque exterior de PP y Vox - El Mundo",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9EaUJZalpLS1IzWFVnR0x4RFlzd0kwb1liS3owYjV2QlBPOXRvaFZMUkx3bmhpMkpIYkFNM29vS0NDdk5jVzkzVVllM0NOZHUwY2xiQ1RCQnM0eU9mLXlqdnZaU3lGNWFTZGtBa0dFWnRSSVdZVFlDU2FB0gF6QVVfeXFMT2MycFpVWnpiZ1pXLVM2TGJKeHQ2eE50Y1p2SHRJcks1X1ZGbUpaTHNOVjBucV9waENYaWZUV0djdzZpMWY3NkItVjlFRDN5ZjI2b0lRcm51dHFUalVkVElCTzR2U2lkQzlIcGljdU1PTjNzdDkwUFFNcnc?oc=5",
-      "source": "El Mundo",
-      "published_at": "2026-12-27T01:18:09+00:00",
-      "score": 48.72,
-      "corroborating_sources": [
-        "El Mundo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "290671de305522ab",
-      "title": "World politics in 2027: five decisions that will affect Spain - Demócrata",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOGZtdUNQdl9oMzFUQ3NSNERaQVJKdk04M1Q2eDJKZ1JmUlFVQ3R4S013YzVkbXM1NXZ5SnNfa0s5d1oxdkRWNHpuVUdFdHp3dkpJNGtQUEdvNTdvS2RCajRXTV9odV9QaWl4dVlYWlRHRDNXd1pXTlU0cFhBTy1MOFhRZkU0clJaTy1aTlFhd0RyMGdjVW5wRUpkcmPSAaIBQVVfeXFMTkFoREh0Ykp0WVdUM0xvSE5QQ0ptaW13SDhwSXFzT0xrcU9zNUxuUjBNNVR1azlORHNBQVJ2UFY3MFV6OUdIeG1CR3J2VE1XVFYzb08xQkFJMndLeXVUUjBkZF9VR2MwQXlQb2Y0eVhxOWlPRU5LakNOQkNnUzhxUkN3dlk3SURueWg1Y1lhX0NvN09tQ2pVMFhjN293SHVOSEFB?oc=5",
-      "source": "Demócrata",
-      "published_at": "2026-12-26T10:49:17+00:00",
-      "score": 48.03,
-      "corroborating_sources": [
-        "Demócrata"
       ],
       "signals": {
         "source_count": 1,
