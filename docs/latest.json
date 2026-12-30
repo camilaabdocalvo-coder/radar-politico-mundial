@@ -1,17 +1,92 @@
 {
-  "generated_at": "2026-12-29T22:14:58.114465+00:00",
-  "next_update_expected_at": "2026-12-30T02:14:58.114465+00:00",
+  "generated_at": "2026-12-30T06:39:36.456918+00:00",
+  "next_update_expected_at": "2026-12-30T10:39:36.456918+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
+    {
+      "id": "9105fa955aa4b3f2",
+      "title": "O presidente do Senado, Davi Alcolumbre (União Brasil-AP), determinou que o valor do auxílio-moradia pago aos senadores praticamente dobre a partir de fevereiro de 2027, passando dos atuais R$ 5,5 mil para R$ 10,5 mil. Em outro ato assinado no último - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wcUZxczZvNmZoNVIzUzFWZXpkX3F4MFlnN3h4aTBzazBTem0zZ29EZ3lxR0NPVlBLY0VOVWcwUzgyeWhldWRoZTEzT19WN085eEE?oc=5",
+      "source": "Instagram",
+      "published_at": "2026-12-30T05:00:36+00:00",
+      "score": 84.46,
+      "corroborating_sources": [
+        "Instagram"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "909656879ddc6fcf",
+      "title": "Como os longos voos para expulsar brasileiros dos EUA explicam a política de deportação de Trump - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdmRNalVGb2ZhX253aXBpNnZmRjk2TWxmOHZka2tEbDk4R2VNQ1RSbk05S2dHNER2X2ZSbHMwMk1VdHkzTXhQakEtZ1o1OGxZMExhVk9LSzhscnFTWWMzeXdZNlprREdGVWZBblZVNDBrSVhlc3RBNjFqYWJINFVsQUlkaE5NcjYydFViOXpzYm9tRDNvb0s1SGtURWFxbXFBeHN0MzA5QVI5R0g1ZVBrQ3VRWFJYQmo3MjlTUXY5bUhTY1dTLTlZZF9EZ2JSMk5EdG9zVg?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-30T04:19:03+00:00",
+      "score": 75.64,
+      "corroborating_sources": [
+        "Estadão"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "1166e133f15c33f1",
+      "title": "El ataque sobre Cuba desnuda otra vez la lentitud y la cacofonía de la UE en política exterior - 20 Minutos",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNmpUcDhSVDFkbnIzeXluUzQ1bEF3NzJuTXRRV2twNFlTWFpXekY3WEE5Skh0OG5IX25xSF9DVHJvVFhEZ1N5ckdXOHlGRHgtNU9ndldlSGVld1habXhyOTBLYVZJMHRTRWs5bDFTUFU2MmZoNUxIMGZKbnBpaWlKNlc2cW5pR0pvZ3Q4aUxfQnh4a3d6ckhieVo4M25fcUtnaUZ4RkdNTGRNV0N1bDhtUnJqT2gwQzdjamxzRF9henRxV3pkNGZj?oc=5",
+      "source": "20 Minutos",
+      "published_at": "2026-12-30T06:04:54+00:00",
+      "score": 74.76,
+      "corroborating_sources": [
+        "20 Minutos"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "a71bb335e64e38ba",
+      "title": "30 December in history: Power, politics and pivotal moments - SAPeople",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX3N0QlRZYjhtY0pGUGZXRjcxUDJrOUZHcHZxdjVzZXBoZHM1MmJwekN0VV9PNW1Fcjc3REQ5c3piV0FNc3RhdzNkSldmWEpnZ3lmMkhPNVlUa0NPQThpWGgzbFY0NlNucUZWOWZNNzRBV0Z0ZmVJVFlUVUljOXRIdlZNdFFyQ1ljdzNWYVpQbDhNQQ?oc=5",
+      "source": "SAPeople",
+      "published_at": "2026-12-30T05:32:17+00:00",
+      "score": 74.1,
+      "corroborating_sources": [
+        "SAPeople"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "28681fe170bd925a",
+      "title": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EQVBYMTE3akE0YlRXaUJtZTVrcENwWVRnaWRFRlI5Wlo1Y2dKUHB0MFh4TTdvdGRnMjFVcFBiS3RILUdXUU1zd0xOd1hyaWwtcm5YMHdOb2ROLXJZ0gFiQVVfeXFMUHVHSDJVbTN2UlozTU44Q2F0VkhoMGVBN2w4VnZSVl9oNnJXb2ExVUpILVhfUmw0cTBVQmtoZlNmQzNsR1FqRGdXOU5sU1VmU1EzZEZpWmdSVUhfTXhrODEweFE?oc=5",
+      "source": "BBC",
+      "published_at": "2026-12-30T05:03:45+00:00",
+      "score": 73.52,
+      "corroborating_sources": [
+        "BBC"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
     {
       "id": "f624664438e1db20",
       "title": "Posição do Brasil sobre Cuba pode provocar sanções dos EUA, avalia analista de política internacional - Times Brasil | CNBC",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXpycW1TS2dTUVZPVUM3VnlDSDgyTGoyZ19mQlRLQmFXNHBUdlhhRUVXdGRVQzN5SHIzNUdRNWo5SVFHLXdLSmhIclJCV1FZUFhjY0VGS3NUR2RIbnkyeGV4MTVMbVdIS1ZNNXJrMHItRHhBd0Nzanl3V3BoSmZQWGRZbVl1MTZlYUh5dHVfaWNnTXl2VlctdA?oc=5",
       "source": "Times Brasil | CNBC",
       "published_at": "2026-12-29T19:55:00+00:00",
-      "score": 80.65,
+      "score": 71.87,
       "corroborating_sources": [
         "Times Brasil | CNBC"
       ],
@@ -26,9 +101,54 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1c29NRGZCVzJWVmhoX0p5OVdwRzl3d0JKNm5XSF84QnZBNkltTnNUeUR1aFZhUjQtZGpXVjYweG9Hd1NNZDRWZnF0dWx6T2gyMWduczBZaDVidVZmQlpfckdFVXhKMG5IaU96UWVJblpUQzVIUUxvdm9KSDdNUdIBgwFBVV95cUxNd1B4eDZzUWxHZXRGNnBZMmZrdWU3R25PbjVPakJqTWs5Q1BGV3pjazUwWDF3ak5DSFRlQ0Q2b1lTaDFObnM5NEhpNXpoTW5xYmxsY2JFVUY1c1pTOHpoc3NTZXdtRkNtd3FETm1sQnk3M2lsUjdtZGZFcXdqYlp2ZG9UMA?oc=5",
       "source": "Estadão",
       "published_at": "2026-12-29T16:16:00+00:00",
-      "score": 79.59,
+      "score": 71.65,
       "corroborating_sources": [
         "Estadão"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "654e35df3e907857",
+      "title": "The Geopolitical Entanglements of Trans-Boundary Water Conflicts in South Asia - E-International Relations",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11N1AweWdKeWdpSHZEN3lZOFpuN1B4YVVRV09lb0RTVEpCQkg4dUtqMWdxSHlSZjdST19tMnBfRWdZR1VXNERoWVh2UmgzcXBNNnlQR1RLakpqMkhMczFIY1JvNl9RZ00?oc=5",
+      "source": "E-International Relations",
+      "published_at": "2026-12-30T06:19:31+00:00",
+      "score": 67.06,
+      "corroborating_sources": [
+        "E-International Relations"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "008d9e8d50d233f5",
+      "title": "¿Qué mueve la política exterior de EE.UU. hacia una Cuba bloqueada? - Página|12",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSkN1R0tQdnVUbE1IbXlGZmNlWGNMN0t6ak85ejU4Y3BYdnJkdjM4dlFCZnpCYW5yN25RR2VsdGZjUXl6OTk5RDJ6YWRlZGZ5ODBNMnM0Z2diN0p6R3BMMm1yckdmX2owTWpXSmdzSjN5SHlxNUFQak9KNkYzR3lBRmtFLU1GSXBEVGczSVdnSmtfZndheXBGQU1BZ1VlUEkyOWJ1VWJB?oc=5",
+      "source": "Página|12",
+      "published_at": "2026-12-29T22:01:00+00:00",
+      "score": 65.87,
+      "corroborating_sources": [
+        "Página|12"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "ef566b81623ddc38",
+      "title": "El ataque a Cuba impacta en las negociaciones entre PP y Vox y el \"caramelo\" de Exteriores - Elplural.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcE0zSUdsMDJWcGpndnZ2QUdsV2U4ejMzbWhEWjlSbzU3d2tJTTB1MGlWVVhqZUZZZDFxMGJmNFVCcXlpSW8tX0VFdHd4djRLVlZ2X19KUmNKVnhucDFSbzdtTUhmV3Z2NW9lenExWXlSQkJkc0FCMTJXa3BSSUI0TklDYVNpUllXVmlMcUhjVzJtRnNGbFJ4bWRQLVFwaW43OG01cklaNzdGVzZPeEtYQVFSR2I0YXNm0gG-AUFVX3lxTE4zOU1rckpWMGxEbTBPTzc5MDdEZ3pTQmNyOWtudzVVSlNKRGgwQzdtcThweUlSdkYyZ2hVQk8zZTVjOXYyeVU5d0t3X2VaTXJ2dHNveHdpd21zdVlVYWtkNDVJc05Wb1ZTVktaZ3BZQnFLX2NRQnJWQU1iZy1MTFdCeVctVVZfMFM0MTl5T01OOThkSl9iVm1ORE9pWk5oVDFkVTV2aGZqdS1rMmg5bjBrdWNlb1lGMUd6bWtNYnc?oc=5",
+      "source": "Elplural.com",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "score": 65.45,
+      "corroborating_sources": [
+        "Elplural.com"
       ],
       "signals": {
         "source_count": 1,
@@ -41,9 +161,24 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ3FUZVBvVTgwVkQ5VWthVlhfLVUwOW9zVWN4TTdDbmV6NGxuSmZXcE1FRGdFVUpQVmFCWE1QYndmUU9CUE5uWXdydEhXMUNUS3haZXVIT3VvelhzZHNGd1dRbE5uWFhhUU5GeGswXzZTX21mOUtrMFZWS2EwaHp3VWd0ZHg1OXVNTE01X3RfdWF0ZU0yY2pTcjBVTW44LWRrVHRFdkFETThrRWpIR1liVVh5TGJYam1xYXMzcjlZdmliNHpWVkZnUDlFNlJITWI2V3p3cXkwXzV3R2pCZ3ZEZ9IB6wFBVV95cUxQSjJ4bUtxclQtNDFEcUEzTDVNR01jR1c4V2gwV2x5THMteU02Zm9uVlU0VEFITlg1UFpiYjlmTnRIVlVTcm9nLVAzNFdFd0lZTlJjUC1waGpBQ3RVejR2ZjN2VFA0ckFmQmphUEpOYWNXelBrcGx0NnlrSnVPRDc3bjRpZkxSVUVMazJYRjlybWk0TTFncno2SV9hc1BYWU5Gd2s1bXhEYTVOMTdubjNpU25XTXpXUXpMQ2EzLTg2WWtjOGVMNE1xRW1vdl9jaEtTWGFUUUt3U0FOVVpQc2RESExmanJ3Q1JYMGRJ?oc=5",
       "source": "Libertad Digital",
       "published_at": "2026-12-29T21:16:57+00:00",
-      "score": 74.28,
+      "score": 65.16,
       "corroborating_sources": [
         "Libertad Digital"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "84b06a1104ecbff2",
+      "title": "From Havana to the Aegean: Dangerous precedents - PressReader",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeVhNXzk1elRlNHFRTURBZnY0aFBIRFVISlVWWlpNM1JaZ3B5U3FNcFRrRjFVeldLUTQzN0ttdG1CVjB5eHgxOUhQSG93NWstM1JaejNva0sxelpvTy1yTkxEaUM5TmFjZ0JOek11QVczeEc5YUk0eWxSWEFGZEkwb1FkdnI1dw?oc=5",
+      "source": "PressReader",
+      "published_at": "2026-12-30T04:30:48+00:00",
+      "score": 64.87,
+      "corroborating_sources": [
+        "PressReader"
       ],
       "signals": {
         "source_count": 1,
@@ -56,7 +191,7 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQUJCdmpIX2RtYjktcmhFdlhfc2ZRc21xTU5SelZ0MktKZ2pac3FsakdEdVFKaUpES2JLcDFLckJ6WXpjN2V0TUR0Z1BheWFDWGFmMkwzckpoR0pMbVlPaFhPLTRPUkhTMFFVS3A1RXowTDNnUDdvZEwyWDZBUXJQUU5ZcVNpNThMNGkwbXU5SjhwZ0l0M2tjbHU3WnVNSmkyNkJvdUY0OVpxcHdGbGJOV2NpRktQYnp0RkQyMWFMRFE0NWdmeUdSLdIBzgFBVV95cUxNd21nY3p1R20zaWlrWlY1ckFyUkItZ0l6bUNxdVJ0QXYtU1J1WUlNZjkxTy12LWhyYTJpbk1FOTNzWVgyZHVnbXJDZVlFZVJaUVR6YzVfaWFremFqcjlZcExiWnl2Z0l2Sjd6X0p2YU5yc3ZXYWZ0LU00cHRMNWtLQ05YYXU5c2lrU2pfUGxuS2ZDdGNKLUk0MVpzUkZjNE10TTZlQ19uU3RHcEJ0dlgtaHBiWDJGVTNxLWZzR2tFVmRTbjE2VS1vNWZGbkJNQQ?oc=5",
       "source": "MUNDIARIO",
       "published_at": "2026-12-29T19:21:43+00:00",
-      "score": 72.01,
+      "score": 63.36,
       "corroborating_sources": [
         "MUNDIARIO"
       ],
@@ -66,14 +201,44 @@
       }
     },
     {
-      "id": "12f577f8cf145916",
-      "title": "\"Não podemos confundir popularidade digital com competência\". Especialista lembra que sempre houve espetáculo na política.. agora mudaram os meios - Executive Digest",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQkI5WnBJbGtpQU5NZ2c0TEI4WGtmaVBoeGRNQlhldzJCM1UxWk5OdFZzR3Bnb010U2lMeC1MejVtMC1CTnlDZmZyMEFVWTFtbU9jZTlNcHFDclJsckh0ZHVwX19CcXh5djRwTFZsOE90T0VPMWZBbUVESEdsWHFFM3QyQ1pGUi1aMVVGbjl5bkFGS3VNcEdYRmt5VU4zdGJkSTVNblZYallpY0dDaElLNEM1ZmRFU05IeGRZcjZEU0lRc0IyNVNuWnZEQnowcEEyVWsydFRzRnRCd0dZMElMODhwMmhxS1FSemZjMnpyTG8xWnNDSlpRbHdBZlJwdnh1Q0gtag?oc=5",
-      "source": "Executive Digest",
-      "published_at": "2026-12-29T17:45:00+00:00",
-      "score": 70.19,
+      "id": "5e7798ebdb3529c4",
+      "title": "Opinião - Vinicius Torres Freire: Guerras de Trump são laboratório para o futuro das agressões americanas - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVpha1pKUEF2LVlwbi1LZGtaT1RzdmI3UHhaUkRUMnBBdnlrS0d4b1hjaWtDZkJ0ZUlkakYwNjUzT0dLQ24ta1JBeWNmZVVjTXgyZWxxbWJWdmtTbDVGNDB1UlJWS29kZTRPZ3JZWk1DNG80V2gzUU1YcUxHT0RaYVRtcEFPYWRKZF9aTjVSeXdhSjFIYzdkSWNRZU5ZSUZVNFQ4eHJyVW41YXBvMlJWQ1FxQUVkYmtkQVpnY1hBbkJVeTI4SUJueEswTzlud2Y2SXRJSg?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-29T23:53:00+00:00",
+      "score": 62.76,
       "corroborating_sources": [
-        "Executive Digest"
+        "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "22d1c556b1dca564",
+      "title": "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes - The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ012RnlPT3ZsUFpDTjZKMG1PRDRlZ1laRjBPUHJXVlplMXZhYk8ydng2RlU0XzZJVFlaUFVWcnlsNFBJWHU3YUZsSHMxbkNFNVN2N1JlWFptY3A0N1hqTU1PRmUtTTZGY1RoV1Z1S2Qtb2RKXzhLQlJGbnMwRzl2M1NpVlFRYjMwTUNKRmR3?oc=5",
+      "source": "The Japan Times",
+      "published_at": "2026-12-30T02:31:00+00:00",
+      "score": 62.58,
+      "corroborating_sources": [
+        "The Japan Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "31ae19e1c0e344c8",
+      "title": "Bráulio Borges desiste de ocupar cargo na equipe de Trabuco na Fazenda - 29/12/2026 - Economia - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUU53RkdITFZKUlA0WWtqNmF5UlBhcGNodWlQZFF2WHBTUGVWU04zUUlMcEdJSHJXRzRpR0lLcV95UjZLYWc4bzBoWFhZU0FSQm8tWUVDM0pTRWpKRGVVVmF1NmpKc3hVcnk4azRpTTl5cldLeHVIaUh2V29wVzQ3VEtkU0FDa3NaZXRkS2c2XzFscFlTQWJ4Vm1BNW5fQ2E5Mk5ySmp1NS1iUVMzRDV2RU92bmw4ckNsRzBOTFRlWQ?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-29T23:20:00+00:00",
+      "score": 62.19,
+      "corroborating_sources": [
+        "Folha de S.Paulo"
       ],
       "signals": {
         "source_count": 1,
@@ -86,7 +251,7 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFlHeEF3cnNhRXZiSkpUQVc4V2xQTDBRak8xb05yRVB3SHRUVTV6S1hQWjJRVkhLaEhPRG9EX1RMbFdPbG1aWHZJRkNXU01UcVYwVkJjR0c0OFhUSHUzOXZEbEdvbm0tdTh3dUVFUXBwcFdTNUZtcmNNYVktOFMyTHMyamZlX2paZklPWERhNlNGd1E?oc=5",
       "source": "La Razón Digital Bolivia",
       "published_at": "2026-12-29T16:00:11+00:00",
-      "score": 68.31,
+      "score": 60.43,
       "corroborating_sources": [
         "La Razón Digital Bolivia"
       ],
@@ -96,27 +261,12 @@
       }
     },
     {
-      "id": "8b260fb15d8a4c10",
-      "title": "Bill Gates doa US$ 10 bi a organização autorizada a fazer lobby - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT09aOHAwbDhYSDh5UlhhYk9HYXNaUWZTSE9fU3RES1VRNElYb3g1X29tUUtNMUtYTmxha3poMVptdC1kWjFlM3BfeDBWbEREd0VTN2RvTUY2UkZuNEZOUWtQUmZxNDVGZkFQaWNJQi1kUEVGcnk0LW11dUk4RXZpaTZ6LTVqeVE2Vk92cjBZYXk0OVptRjFlUWtYZjhiTzFvQ3YzUW1wbEFlQjdubERWMA?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-12-29T20:17:01+00:00",
-      "score": 68.09,
-      "corroborating_sources": [
-        "Poder360"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "d4ffd4ed2e6c5ffa",
-      "title": "ONU termina sin resoluciones el debate por el ataque a Cuba - La Patria Bolivia",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNREN3aC1qOEpYaENBUEx5aDhpMUF5M0JQZDY0MTRwRUJMYkx6ZXp0bFhFZTk1SDhrV1dLTG9ic1lwcE1uZ0hFV09kZGgxZEMweFg5S29BQUpJbWNRRWNIRjBMeXFBdjdSMWJGN2pWZXlBMkVMVEh3clc1eEVzWElERU9JSTUtRnpvZjZaOVZ6OVlTUVVQa0lETUF3?oc=5",
+      "id": "ed7675c0bb985183",
+      "title": "Taiwán rechaza declaraciones de Trump que sugieren que la isla forme parte de China - La Patria Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcDBBaE1GVVhFVHExOWl1blp3M2RxOWRlczBBa3ktSHhyM3ZkR3NDVE1jSm51cm40Uk05T0tQN2Y5ZzM3NG9xd1dHZWJTdE9YT004RHFXOGppd2owcVRlOGFTalVVeVpDLV9ZVkNncm5fYW04UFZiZ1pEeXFfcmJzMzhZZ0NuS0NPdnRLY25lY1BpTE9WSlM1SWE5SnJ5eFM5Wmc?oc=5",
       "source": "La Patria Bolivia",
-      "published_at": "2026-12-29T22:13:37+00:00",
-      "score": 67.45,
+      "published_at": "2026-12-30T00:19:36+00:00",
+      "score": 60.22,
       "corroborating_sources": [
         "La Patria Bolivia"
       ],
@@ -131,7 +281,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQb0NobjFqWkpObnd0cVZfYi1IMkNGVTd5NnEybHRLWFVwUnlSOUZ4dExrS2JpYnkxVUExWFcyVDhBcW90Zm5mM0xsbzBkMWFVM2lfenVFZVJZMkdTNVp1N2pTenhpemVKV3ViOER6U1pDR195MjlqdlhsM1FETmxaT0lWVU1MX2FCUUhaYllCa2g3d0NYRUJrRU9OSXRhVXBwWlFnNmJqNnpzYU0tTW5qWWtlQjBQdS1OZHdHckR5dXJSOE5EQmo4ZnMxb3R5Y2xibFFtYUJKeUVPczFTbWNFUnBFSEFGUi1mYnNsdkViVnZrMmRoSDE4TGxIemtqM1BzOXpCaUx2dnBIaEdfa0ZUVjVMZ1BVYUlobVFzTVZkVWpMZXVKbXNveHB2ckpOaC1q0gHLAkFVX3lxTE9QZzYyOTBTaEhJLXZ0dDVCYzlrVlI4REZNQ0V6Z3RRYm9xZ05lVHFCc0hCamN1RGhVdkFoOGR0MVV5S2NoeUxLQ0k1QmN4ekYtc1YtNWZFc29wY1VoaE9KT2RheUs2Y3pqeFVIQ3dlYVk0ckVHWU96M2xXZkJRSmNwUWRaUVg4S0FBN3ZKZDlMd01McnBpSUN0NUNoaVV1RjU1bEp1RW80R042aXBnRU1iTnNOUnl5QWVTZEtabUdENkN1WENGSTFWQnB6WEk0cHRrR1c2REI4OHVFWFI5bFNPdmhnbE5YSnJsZVRwaW5wV2NyVV9wUkxWelNPMjRiOXYxWUJIY2pxNkJZcHhfU1N1QU83RG1VMG1FRnloaUJXOThOS09ORU5GQmVJVlY1d1l1N1RSNkRyMlIyUW5vTjdYeHpXNXB3ZjN6Szg?oc=5",
       "source": "Infobae",
       "published_at": "2026-12-29T14:43:04+00:00",
-      "score": 66.98,
+      "score": 59.38,
       "corroborating_sources": [
         "Infobae"
       ],
@@ -146,9 +296,24 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVZhZzNjY1VXOW5yUUhwellacnNGVWdvR3I4d3NGeFRMVlgtVlY4N01qSEJILS1RcHZMSXUxMU5lTEtUaTVVQVFOb0t0UmZpNFIyZ3B0Z3JkWV9MbDllaXptcmtJVm1WSGV3SGJkSzNxRTJoVUk1NUlKM2Jacmg0NVZxTEVlSDY3ZWtKN0RoN0kxNmJCdnpnb1pmMmgxUVpr?oc=5",
       "source": "Sin Libreto Producciones",
       "published_at": "2026-12-29T14:38:32+00:00",
-      "score": 66.91,
+      "score": 59.32,
       "corroborating_sources": [
         "Sin Libreto Producciones"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "8b260fb15d8a4c10",
+      "title": "Bill Gates doa US$ 10 bi a organização autorizada a fazer lobby - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT09aOHAwbDhYSDh5UlhhYk9HYXNaUWZTSE9fU3RES1VRNElYb3g1X29tUUtNMUtYTmxha3poMVptdC1kWjFlM3BfeDBWbEREd0VTN2RvTUY2UkZuNEZOUWtQUmZxNDVGZkFQaWNJQi1kUEVGcnk0LW11dUk4RXZpaTZ6LTVqeVE2Vk92cjBZYXk0OVptRjFlUWtYZjhiTzFvQ3YzUW1wbEFlQjdubERWMA?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-29T20:17:01+00:00",
+      "score": 59.21,
+      "corroborating_sources": [
+        "Poder360"
       ],
       "signals": {
         "source_count": 1,
@@ -161,7 +326,7 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyQWJvY0RyRmE2RUx3MFNDcXpEbnBqZDBLQzFRY1ZTbjB4a25JOVd4cDZBM2x4c2RGUFpDQ25TS2lRQUNpQVRUTlJ5MmFxRWVIWkZuZ09TdHFkSkRicUNuYm93MWpsWnVnY0E?oc=5",
       "source": "Política Exterior",
       "published_at": "2026-12-29T14:13:36+00:00",
-      "score": 66.49,
+      "score": 58.98,
       "corroborating_sources": [
         "Política Exterior"
       ],
@@ -176,7 +341,7 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOWlSb2dqaFZka0U4eE13eFlzY19fWVB6RXJRTXRWNDNOWURGY0I2bFZia3JQaHh0bkI2WWhJN2VFMEU4MHI0aHZBU2RuejlOMzZTMFczelR6YzBRakUzVHZyVG1IYlNSRkRYSE03WVNobmpNUXktT2Yyd1E4RDJWR3FUWWNyRFVEeTJHT1JNRFh2aGZKWVRxdmVRcEt5UkNmU2IxcE9JM3B6bjV6a0pB?oc=5",
       "source": "The Seattle Times",
       "published_at": "2026-12-29T14:03:34+00:00",
-      "score": 66.32,
+      "score": 58.85,
       "corroborating_sources": [
         "The Seattle Times"
       ],
@@ -186,74 +351,14 @@
       }
     },
     {
-      "id": "59a24f3992d5e4f0",
-      "title": "📰 O QUE A FOLHA PENSA | Trump exibe seu arbítrio em ataque injustificável a Cuba. Enfraquecido na política doméstica, republicano apela à obsessão dos Estados Unidos pela ilha 📲Leia mais na #Folha: folha.com/opiniao 📷Yamil Lage - 28.dez.26/AFP - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yZ19TUUpJdHlWZVhKUk94aHQtT29lbXVWLUNVRWs1RUR2aEptS2JxbGhaTTUwcGVPQzJrRUxHeGpCd3hCNElUdkJXanlIVnJWRmc?oc=5",
-      "source": "Instagram",
-      "published_at": "2026-12-29T10:09:49+00:00",
-      "score": 65.64,
+      "id": "774ae33d0fa430ad",
+      "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say - NPR",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVUwwLWVsaWlqMjZ0aGM4N1hlWnJsNEtKSDJjSTZxaXRDRnZIT1dwVUxHWlF5cVBVM1NJQ2Y2UkVSSFE5M3YydGZ0LWVya3lZOUwxbXNaTzVuemVtQVh0TGdtSXlIUDlBZUpkNUx3VmNtcXNZa01sZTJpbHQ3SlVRbm9WWWI3OG5zZDUxTENaWUg5bGFSV2wwZENYUjI4cWktU1NoLUFHV2FLTW1MdVN2aFV5dmI1N2lwZ1NhVkZidjhQV0hjbzE1Tw?oc=5",
+      "source": "NPR",
+      "published_at": "2026-12-29T22:10:55+00:00",
+      "score": 58.03,
       "corroborating_sources": [
-        "Instagram"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "ce0487238cebbe68",
-      "title": "Corey Lewandowski Got DHS Badges Through an Unusual ‘High Priority’ Request - The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFEzLTdBZF9ETFQtTGl0M1RuTnhkektsSnNyUHhoS0JXa1N2N1NkeVRRdl9rTU1Ld3FuQzlWVnJqMVo4NklQTGRXeENlZDlTajVQdjAwc1dneDdBdFltQ3MxWTFieXdTcXQyaDNWSVYxS2w3U2ZJRlBvUVZIOGk4WGhDUUh2X0p6YThsbDF6b09WYUk5NzhoRmsydWFvSmdEU0NTVHRkUzhKSkhnMjFDU3FoTTI3c0lOSWNiMGwwLVBtdDVWUWczYnlmNnU?oc=5",
-      "source": "The Seattle Times",
-      "published_at": "2026-12-29T20:36:13+00:00",
-      "score": 65.47,
-      "corroborating_sources": [
-        "The Seattle Times"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "201c8f24f52dd343",
-      "title": "Contas públicas têm déficit de R$ 47 bilhões no ano até novembro, melhor resultado de Lula 3 - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTVhYMno2Q1JwUUUtQlpqUTlESDFlSHdBZkMtTm1FVy02SHRPeXZ5Rm4tYjRaM1VZTFJWMF8ybERISUxkazlJcW81d1pCMjEtc2MwYVk4YXZzdnpBYzVwQTBuRXdUX2xOZGdTYVNjNjBfT0VjdWdmejU3NUFteldwNXRKZ1M1Y2xJd0dVRzNiNDNfQVZQSXhvVlFXUFRyWjFGTTJhVE5uR1VfVDd4Q1lnZkVoWTR4TUp4MlExS0hFQW1UbkNkY3o4WVBwdTNob3FEc0ZWSy1odjJCUQ?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-29T17:40:00+00:00",
-      "score": 65.1,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "09cbac3056bdbca3",
-      "title": "Abascal cree que \"no sería posible formar un Gobierno con distintas posiciones\" en política exterior - Servimedia",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdHpPaEV2Si1WTEFPM0VVVndJWlhHWExtMExRdnljYXZBTm1TLW90Y1hySk9YejZiUlhpTGRMa2s4Q3NGcWV1Y2NGbEpJQW9zc190SlJxVEVBQ002NVU5ODFKbzV5cDlvWDdyYWI3TlFrMmlpMkpaeU1uSTRyY1ItTlJyUlFVc2p3MDlYNERIdFlUazJrTXlueS00N0c0QWhZM2djbXJmSDQ2cVdxOHJxNzM2dS01OFBXdjNSQ19fVWliRWQ4M3kzUEFB?oc=5",
-      "source": "Servimedia",
-      "published_at": "2026-12-29T12:42:00+00:00",
-      "score": 64.99,
-      "corroborating_sources": [
-        "Servimedia"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "0dd32abc4f095d0f",
-      "title": "Paz llega a Florida para participar en encuentro convocado por Trump - La Patria Bolivia",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUHpuMWFhN3BSN2tHU0U1dzM5X3ZSdHlENHUtc0J1dmRuRTF2bHpKNExmQTV0Z0pSUzJncFRYRXRoYnN2MmxMV3I2VTdPcGh6eGVIMElwQjV4MVlxWjc4ekg5SzEycmtGdlBlY05NQjM1dFNmTzZyUlJFM2ZiYlpReUQ0SEt0MmtIN3c0ZTVXNG1VQy1HRVdOT1MzZGhsa1VF?oc=5",
-      "source": "La Patria Bolivia",
-      "published_at": "2026-12-29T20:09:23+00:00",
-      "score": 64.93,
-      "corroborating_sources": [
-        "La Patria Bolivia"
+        "NPR"
       ],
       "signals": {
         "source_count": 1,
@@ -266,7 +371,7 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0loYWwzVW9SbGVSZFdLWHBIaU9kUDluamxoREZJajlpZGRHSzU0b2lQUFRRc29WT2JJckQ3aHBmcXVROGdGUkpnTEhWOTJWbnFfZl80NXpNdDJyWlRyckpCR3Q0MC0wdFM4MmFSTVRZTzcwUWkxYlpVRUFUREV3NlpUTXJleXIzTXpGZGdzQVk5dFdtcnB2em02dW16d9IBngFBVV95cUxQb0loYWwzVW9SbGVSZFdLWHBIaU9kUDluamxoREZJajlpZGRHSzU0b2lQUFRRc29WT2JJckQ3aHBmcXVROGdGUkpnTEhWOTJWbnFfZl80NXpNdDJyWlRyckpCR3Q0MC0wdFM4MmFSTVRZTzcwUWkxYlpVRUFUREV3NlpUTXJleXIzTXpGZGdzQVk5dFdtcnB2em02dW16dw?oc=5",
       "source": "El Agrario",
       "published_at": "2026-12-29T12:32:24+00:00",
-      "score": 64.84,
+      "score": 57.68,
       "corroborating_sources": [
         "El Agrario"
       ],
@@ -276,57 +381,12 @@
       }
     },
     {
-      "id": "d24c261463a72b6c",
-      "title": "Secretaría internacional del PLD rechaza ataques militares de Estados Unidos contra Cuba - Diario Libre",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdlNkN0FOYzBEbm9Qd1UxNGp5LU05dXFlY1gwaG9leWhCeGRlTzB5U0xqU293dTdOS0pjejRFcDh5QmM1MDgwT0dwZXdmVV9TeWMxSG9tM3hxNkF5X0pEZnhJTmlGWDZQVzY1b2FLYjNyR3J0X0FJcmNpMnVPcDdPY1pSYW1tRFZ3dW1vclpSeHB0STFycENaSmxRWXdxa25PalU5YWlWenc3RENoejBvRWc4VTF1WS05TXh6UkZ0UF9fSzNTV3fSAcsBQVVfeXFMTkYtdnVPRFVLT1hKU0lIblVtdU9EU2RKRjJHaFRDY0w4YXphc0dKQkduN1ZjcG1PQjhndy1RZFBVSzl3WmJZVlpMNnE1dG9ldVUyRHdYMENkMkRCckxqdFZkX19MelloOVF6UFJwZlQzY3hZMHZzXzNsaC1SM1dlTER1XzZiOVRpbmNSVkF5aHVjOXBCYUlXR3ZfLWZWbG44SW14ZE5zUUZjVFRNT1ZhX1F4ZFAweGE4YloxSW1Ha2ZkRUg5RlAwZkpmZGM?oc=5",
-      "source": "Diario Libre",
-      "published_at": "2026-12-29T19:40:00+00:00",
-      "score": 64.36,
-      "corroborating_sources": [
-        "Diario Libre"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "84b706b31ed56bb7",
-      "title": "Andy Burnham says UK has not seen ‘evidence to justify’ US strikes in Cuba - Newswav",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQklTWlRhd3RObXU3MnNkSl9oRHYzclNuMzRiVDFxRjJJWnllN1FVZFVjS0F0TWRpTVJ6RFRyeWFWczlQNkk5RERCeGhtd1E0NnA5MC16UlVZcUFFdGVXN1A3c2E2aHM1ejFvS2tzcG40ME9HdEw2RFlxaEtSaXFRZDdCZDBtRmU3ZmZDMzZWQ2xBQ2JKSVU0Rm90cnhkYlFzWndjMENyR1VKOXhhYmNlQnVCYw?oc=5",
-      "source": "Newswav",
-      "published_at": "2026-12-29T19:16:40+00:00",
-      "score": 63.91,
-      "corroborating_sources": [
-        "Newswav"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "6c707d1fbdfc571c",
-      "title": "China y Rusia defienden a Cuba en la ONU tras ataque militar de EU - Línea Directa Portal",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0ZEcVl6cHc1d0ZoTTNtNkh3NDRNWjhKaTUyLXJrT1EwVzNRa184YjJ6UUt1SU9RVmhuRHJhTEdrX1dPa2NuaGlHRjZ5LUFFY0lMMEttWVpfQXpsS0lfLTRKX0dLdVI4Qk9GcDVSUmlfaFFEVV9FdWxVNGRmc182UEdsQjdNdExudUFSZ0xNSmxuUkFmR2k0QkFmb1pLZV9PT3BGakkzdGs3RjNLUHZPQTRNV0tMOGs1UExJaUhadUxiN1NqLVVsX2Zpaw?oc=5",
-      "source": "Línea Directa Portal",
-      "published_at": "2026-12-29T19:04:45+00:00",
-      "score": 63.68,
-      "corroborating_sources": [
-        "Línea Directa Portal"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "1df2894a8a38bf42",
+      "id": "36451dbee1e8ad2e",
       "title": "Analistas de política internacional não encontram bases justificaveis para a Administração Trump avançar com o ataque militar contra Cuba - RNA - Unimos o País",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQNFUtYXdiNlQwcVp0Q2xhTFdIaXF0YXVyLVBZbGtsZVJaTGR6WmFaNXZ5R2hpR2tkM2J6VTllNVBDRUg1UGQxb2hTLVZfZHRKcTFtRzduNjlkaE1tU1RwUkNNcFFJLVRTVEdidTVSSFdNMUdrSUtLeVItT1NucVZMeHpYSlMtQ3JsNjB4T0FyTFJzelA1YmhaMDZlWXl2RUJOdFNQUmE3UWdHcThkcy02UjdCcDJ2alRCQ3FQRk56enpfMWdkQVhySkZnNC00TTNvZjRocExBZWxKLTN3TWVaZnNQR2lkVTlhLUFjcjRjMUJoTU5aNlhUWURHYzhZZjha?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOdEgzQXpnX2l5c0Z0X3ZWNGtNRmZ2LUFBaFhCVS1qQnhBeDNoRDFBWkt6RzVJRjNxZl9LQVBlQnZqZjlzTDhTcGhCM2U2elpX?oc=5",
       "source": "RNA - Unimos o País",
-      "published_at": "2026-12-29T10:06:01+00:00",
-      "score": 62.59,
+      "published_at": "2026-12-29T12:21:52+00:00",
+      "score": 57.55,
       "corroborating_sources": [
         "RNA - Unimos o País"
       ],
@@ -336,14 +396,14 @@
       }
     },
     {
-      "id": "11c6d73fed3144d5",
-      "title": "PP+VOX: ¿Una política exterior común? - El HuffPost",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTjBHRUNpS1kyWXlNQmc0SmxSd0xEQ29aZzRyWl95cE4wSGJUSHlwaEhzWnBOenRQTzE0cENiU3k0TzlxYlFBampTOVhfZkdBZGJFRE1Dbk1makt6R2Z2NzVYQ3lualcwdTRkZzBrZUxvMF8zd0E0UFJFVkhBRnhsY0xneE5ZbU5RZ1hLZdIBoAFBVV95cUxNdXhLOFBXV19jMkpXckhsZFpTTFFFc2dqWTgtQkRVOGduUGtUWGI5c1ptRjJNM0xaYUNUUHdfRVhtek5QQTF4SUIzZTNaaHJSYzFBUkFnaVdPQ3NuLVdPWF83NlF5S0pDblBWRDdhQkJXZFpoT1doYURvS0Zhd3hLSzF5Y1MzZGZ6YTczdFNDSG4wV01SN0RYdDN1N3h4NFF2?oc=5",
-      "source": "El HuffPost",
-      "published_at": "2026-12-29T09:53:57+00:00",
-      "score": 62.41,
+      "id": "201c8f24f52dd343",
+      "title": "Contas públicas têm déficit de R$ 47 bilhões no ano até novembro, melhor resultado de Lula 3 - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTVhYMno2Q1JwUUUtQlpqUTlESDFlSHdBZkMtTm1FVy02SHRPeXZ5Rm4tYjRaM1VZTFJWMF8ybERISUxkazlJcW81d1pCMjEtc2MwYVk4YXZzdnpBYzVwQTBuRXdUX2xOZGdTYVNjNjBfT0VjdWdmejU3NUFteldwNXRKZ1M1Y2xJd0dVRzNiNDNfQVZQSXhvVlFXUFRyWjFGTTJhVE5uR1VfVDd4Q1lnZkVoWTR4TUp4MlExS0hFQW1UbkNkY3o4WVBwdTNob3FEc0ZWSy1odjJCUQ?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-29T17:40:00+00:00",
+      "score": 56.84,
       "corroborating_sources": [
-        "El HuffPost"
+        "Folha de S.Paulo"
       ],
       "signals": {
         "source_count": 1,
@@ -351,14 +411,14 @@
       }
     },
     {
-      "id": "238e61f729c85f8c",
-      "title": "Os “heróis” e os “vilões” da política internacional em 2026 do podcast Diplomatas - Público",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbExNZWtzMExQWFIzRlNVdzVZYWZ3MjlWOFJucFdMX3dYWWltM3JWZHRJTGRRYzRIM1VSeTk1UlNxcU5TY3NXLXhLbDh4N3hBUkdZOThUeGtQVkI4XzE1T0J6cW5TTU8wUnUwOHRYT1J6M1RyNFhxSng2bDg0THl6NG1XZzM5enl1RFI5dk5mdkxOVnViZHhvTmd3cUsyTUVWcExSN3pBNVE4LUY0Um9lWG1JdXV1Sjg?oc=5",
-      "source": "Público",
-      "published_at": "2026-12-29T08:00:00+00:00",
-      "score": 60.77,
+      "id": "ce0487238cebbe68",
+      "title": "Corey Lewandowski Got DHS Badges Through an Unusual ‘High Priority’ Request - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFEzLTdBZF9ETFQtTGl0M1RuTnhkektsSnNyUHhoS0JXa1N2N1NkeVRRdl9rTU1Ld3FuQzlWVnJqMVo4NklQTGRXeENlZDlTajVQdjAwc1dneDdBdFltQ3MxWTFieXdTcXQyaDNWSVYxS2w3U2ZJRlBvUVZIOGk4WGhDUUh2X0p6YThsbDF6b09WYUk5NzhoRmsydWFvSmdEU0NTVHRkUzhKSkhnMjFDU3FoTTI3c0lOSWNiMGwwLVBtdDVWUWczYnlmNnU?oc=5",
+      "source": "The Seattle Times",
+      "published_at": "2026-12-29T20:36:13+00:00",
+      "score": 56.51,
       "corroborating_sources": [
-        "Público"
+        "The Seattle Times"
       ],
       "signals": {
         "source_count": 1,
@@ -366,14 +426,14 @@
       }
     },
     {
-      "id": "5680eabcc7e87e5a",
-      "title": "La Unión Europea suaviza sus críticas al ataque de EU contra Cuba - El Informador",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ2xPeGFoTGhDS2t1ZGttYXJXalNfSFkwdWpwWnV6bmpSVzdVSXpReV9PMzFVaXpXT2dfS01hcE1HQXZfMEozQ21ZbnNaZlo0WHBhalBJSjlzTFM4MzhYX25wZlpSamFYM1ZWaDd0VnhWaUQ1VDl5dHNyOFFycFZzaG00bFkwYzZ6ZnUwdG9BNnZZTmZYUXVHSjMwcWhZemtnVFl2Q09TZ1dBQ3Y5SkVDWVZ5LWhVaTVFMnNVRF8xN2NzUdIBxwFBVV95cUxOR3ZHWUVMM2sxQ2lLZEFKZXBSQTFQcnItalJBWmVNWVJLNHR5QzZ2N21DaDJleDdLTTdiSGM5RXNjcmpTVVpNNnh5ci1SclgzYWcza0FSaXFBZXgzalktZFQ1bl9mVGd3VEZ2MUE2M3M4R1MzYVpzN1d1Wml1WGpTbmxITjlGc0tsNFJWUExmR3BIOWFPMGZtMzZacWpwaXBsV0FkajRMbXdiOTA0OEQ3RG43SGRMV3NwMXBBb1NnbW9Ma01qMVQ4?oc=5",
-      "source": "El Informador",
-      "published_at": "2026-12-29T16:25:47+00:00",
-      "score": 60.76,
+      "id": "0dd32abc4f095d0f",
+      "title": "Paz llega a Florida para participar en encuentro convocado por Trump - La Patria Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUHpuMWFhN3BSN2tHU0U1dzM5X3ZSdHlENHUtc0J1dmRuRTF2bHpKNExmQTV0Z0pSUzJncFRYRXRoYnN2MmxMV3I2VTdPcGh6eGVIMElwQjV4MVlxWjc4ekg5SzEycmtGdlBlY05NQjM1dFNmTzZyUlJFM2ZiYlpReUQ0SEt0MmtIN3c0ZTVXNG1VQy1HRVdOT1MzZGhsa1VF?oc=5",
+      "source": "La Patria Bolivia",
+      "published_at": "2026-12-29T20:09:36+00:00",
+      "score": 56.09,
       "corroborating_sources": [
-        "El Informador"
+        "La Patria Bolivia"
       ],
       "signals": {
         "source_count": 1,
@@ -386,69 +446,9 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUlpwSUpfbmN4SW85bExRUFVKSkpmQlB2SlBfaHlqWVNhaTQtRzFxd1ZTNk4tWlpSSFRsVGV4cUdyVTVhTFp3Sms3ZWRrTVp3T0RMa0twMjZIYVZQaDBFaDk3ZG5fbmx0R29fR29kRm5CNE5fNDJiZnd5WV9YUUtENkJEdkdaRmhQVkVMTmxkYms1WEpZeXN6MnlXQ2pGWVRlVUQwaXJsQzhQWmd6cjhueXRFem9DUdIBuwFBVV95cUxQbUxGMEpGQWJpMWtldUZZUk0zaXFHN0Z5ZllvXzA2OTJQWDFDSi1LYlBQNi1CWi1zNWp5TEJjZ1p6Q1hqanp4Wmc3amdZNnZCb3NYX1hxTzJieVhmS3BRVkRkR0VJRVRCeW40NlNnbjVqNDFHUVF6cGFtRGxYRmFFSGttM0swY2x6Z2dZRHZEZ2dEQ0xhWVM1dmkzcUREOTNpd0E1LVVtcVFRSUxuT0JFWU1IaWhLc0dqT3Zv?oc=5",
       "source": "MUNDIARIO",
       "published_at": "2026-12-28T20:32:41+00:00",
-      "score": 60.51,
+      "score": 55.92,
       "corroborating_sources": [
         "MUNDIARIO"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "c275d312acca4b0f",
-      "title": "PD MEPs: \"The EU must condemn the US attack on Cuba\" - Eunews",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVTJXMzI5Uk9laTJxM0VJMjVoMC1UMVBSSXk3SG11NzdPX2FXWWo3aFlvamJkb3R1Q184SXRLMWx6ekhtcDF3cjVlWWhqeGhKMmpCdGVsSTdvemtaUGhWcGp4Z0l5ZmtZVjRma1B2ZkhYNGdGWjlFNzBaUkR5YklWUFpBcHhiSVBJTTJ2T3BBRUJXSUtndHA4bDFNQjMwT2xKQkxvLVFFMU5ReFZCSnJYdzluTzREVXNjU3VZ?oc=5",
-      "source": "Eunews",
-      "published_at": "2026-12-29T15:47:50+00:00",
-      "score": 60.09,
-      "corroborating_sources": [
-        "Eunews"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "cbf0fc967a7875bb",
-      "title": "Abascal exige a Feijóo que su pacto esté por encima de los compromisos europeos del PP - EL PAÍS",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMHlrYUlUTC1QSXFjZEYwWE53MXNPTUFNN3kyUWs1b1dUNGlpYk4zSC1jVDhDODFId1ptTmROMXBRNEszeXNQWWsyMG50RXlnLVNqU1ZIa2JvQ2ViWjJFYUlQcGJrblJNY1FfYlcxM1BULW9QSEo1TWZSNEtNSk10TlgzbC1ROGI0YVNRSUZyVnM5a05jMzdadWRUYi1hMU1fcGJucGRRT2VFZGxPTHhUc2h0aHBLU0JTZ1dLdk91T3lzQ3I5X09r0gHbAUFVX3lxTE9CQmNBaU5KSmpieEFCOEZHUHB0NG9UN1BiVHYwY1BUQ0t3Wjk3eksyTVNPMVZZTDE4VEI4V2doZlhYOHNCbVhieFNvZUVxUktFMy1uSlJhNWR0Q3ZBN19peU1rZGJ4VVpMRi05Q0tJdUFQUFFwRl9vN3l5VkgwdC1xaFNSR0hNclp5dmpjYUFlVDJzRmNnYWF2YU1CalN1bVo2Zi1zeWNfR3RTaWN3SndzY3N6a1RZMDJ5MTJNT3ljMldNQnYxa1hVMlZEdnozaWJwNVBZMkhjRGhoOA?oc=5",
-      "source": "EL PAÍS",
-      "published_at": "2026-12-29T15:07:13+00:00",
-      "score": 59.39,
-      "corroborating_sources": [
-        "EL PAÍS"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "5a7ffacccc931aa7",
-      "title": "Feijóo se entrevista con Felipe VI sin un acuerdo con Vox y con evidentes diferencias en política exterior, retratadas durante la operación de EEUU contra Cuba - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNNklKUEV1RTdDX3pCLVdabnFCUXNmQUxYV0hjeGVBd0REYjFVQVMzendLVUlNWTZaS244UUt5Nl9DQWM3UV9CVTlmRXJtZzJ1WV9rOEFoRWFRcnl2U1FGVTEyVDNPQ0xPSzFCdTdNY2VHVV85cHZ6U0l0MG9lVHM1RU84MjBXMjNUbHRobzhiMG12NFdIeXd0WW0yVEhWVmI1RVZFQ2h5ZzZncmZvZUZna0xRSF9UYVNkRUNudUhMRU5HWjBDcGNXc3BMSjFLUUVjVVZyc292eXFJRlh6VEpUNVZBejRuRlJCTllWeXA0UU54djRHdk9XUXNSY2RPV1NGUGowdGRHMHVmb0lkY3FydVlfbHphVlhrT0RjaktuQUIxTFBqaE9nZNIBwwJBVV95cUxQTUFKOG1rY2NydGNTSWF2RmYwSG1FT2RONEJ1Mjd5QlNGRldsSmtweUtGVktlVmZjQks4a1VEQ3A2cmdGZ045N1E0X2xMRWlnN1dyVnZ0UzVaRGZMbzIyVkRpZEt3SWJwbC0tT2w1aXNBMWNuZ3dDazZEQVJzVV9HdDFucGZWZUxZc0xnemNLOTd1eTlTOTlWdUFwdUU0c2U3MkIzRjlfaEdhb09uRU5xM0FNX0hlRlRvNlpaNlk3bGl4V09mcjY0R083MXdjeGN1T0RjR2ZsaXV4VzMxd0I3dmVSMVI5TUMxZVV2M2hEYmI4RFpsVVRmMG1yMmw0ZWMyVVFjSkMzZUZ2RDFtemwyNFJtX2gxX0ZpMmZfa2ZPaS1zbm5SS3p4V2FROU42UnhIdjNERmZyVGs0RGFwZDhHRGlYTQ?oc=5",
-      "source": "Infobae",
-      "published_at": "2026-12-29T05:37:56+00:00",
-      "score": 58.84,
-      "corroborating_sources": [
-        "Infobae"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "d7b48698ad7a8b53",
-      "title": "Editorial da Folha: para condenar o óbvio, não abandona o cinismo – Oliveiros Marques - Brasil 247",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQckhZNGZyamUxZ3U0bjg3N1ZPRGtfOUZpR202RmRXdzRjV3REZHJIcFBBM2lpYjV6RnZESXhLM25yR1pxdkhvZk0tR0hXZ2ZxTWxENGFmTzBnMTRpX1RoV0V2eFNlR0FsblBoNVpkOWRwT1FYTUdUSjRUdXpndW5aYnZTckVYeHhLUzJLUTI4Zlc0U1d4Wld0SlYtVQ?oc=5",
-      "source": "Brasil 247",
-      "published_at": "2026-12-29T11:08:33+00:00",
-      "score": 58.53,
-      "corroborating_sources": [
-        "Brasil 247"
       ],
       "signals": {
         "source_count": 1,
