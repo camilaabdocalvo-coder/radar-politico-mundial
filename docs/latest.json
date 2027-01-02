@@ -1,23 +1,97 @@
 {
-  "generated_at": "2027-01-01T22:17:43.628430+00:00",
-  "next_update_expected_at": "2027-01-02T02:17:43.628430+00:00",
+  "generated_at": "2027-01-02T06:34:27.385523+00:00",
+  "next_update_expected_at": "2027-01-02T10:34:27.385523+00:00",
   "scope": "Política nacional e internacional",
   "methodology": "RSS + recência + relevância política + repetição entre fontes",
   "warning": "Não representa ranking oficial de acessos ou comentários de X/Instagram.",
   "items": [
     {
-      "id": "f152b04b101f3693",
-      "title": "De Rugy: The state of our world is greater than its politics - Daily Herald",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0J5a2hKMDdJcU5vYmNUZFR4Vko4ck1PR1JfZ2Rhc0tnMDBId0MwQ3AyajZDclVCMXdiTEtsVXN4eFpwUzJldGx4eHE3TEZuMEFYQWo4ZXhMVEZrNGd2YlJTNWc1aUgxakdOT2ZzQk1Xd3lsZzBpQVhNbkE3TXZteWw1Q2FoV3FXdHFMbER3Z2ZRVDFxckQyWDFNalBQcE9z?oc=5",
-      "source": "Daily Herald",
-      "published_at": "2027-01-01T15:52:10+00:00",
-      "score": 75.42,
+      "id": "c6efd6efb18e19c0",
+      "title": "Irán bajo ataque: el poder de las armas y los límites de la diplomacia argentina - Los Andes",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaktlTVBLOVRwa19DVVFmSmJrRnJzaVZzd3l5eUhZWmlzeGlIZzR3aVVSUkhFcVZBSEFaX2dqdExYUm84RTJzZmpCa2JKNmhGY0VTWDR1dG5MVmVYUGxDZTVUdlRrdkRqeXcwS29uU3BOcUo1ZnQ3SXo5LUZCS3A2U2VFTzlTdnRxWGxKNUFiZFpVRmlENTJ2ay05T0ZEWEtUT3lhMGItVFFXY2pRS3JJREN0VQ?oc=5",
+      "source": "Los Andes",
+      "published_at": "2027-01-02T01:50:00+00:00",
+      "score": 69.92,
       "corroborating_sources": [
-        "Daily Herald",
-        "Los Angeles Times"
+        "Los Andes"
       ],
       "signals": {
-        "source_count": 2,
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "10fa76ce52081660",
+      "title": "Trump’s Cuba fascination began with golf resort dreams, not politics - The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQVFBZW1yY3Z1QTZzTE9KRUw5MUNWTnZPbFBKbG5HRDBXZVk0dC1jbWhGZFMybEttd2RHV0V5MVhYaGVqN3JZSTBJWXkzR1FSTHdTdWRoQi1YeGgxaVhKcGd3TGZQTFcxX1lzTkxUWXd6M1J2akI5T0szOEtETldiN3BMekNJS0l0U0IwQ19uR05pS1JXT1dIdTVEaw?oc=5",
+      "source": "The Japan Times",
+      "published_at": "2027-01-01T23:54:00+00:00",
+      "score": 67.86,
+      "corroborating_sources": [
+        "The Japan Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "67e223e720b1bb26",
+      "title": "Ayuso se refugia en Cuba para ocultar el desastre de su gestión en Madrid - Elplural.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQUpZX1pkMFFUWDd5NFJjZ1Q5Qlh2TXBZSzF4a1p1SHo4T3lNd1ZveE1lNFhzeFBNbUdjWWNZWnpTNUlKdm8yVVZ5R1J1SlpYa1lJT2lPam1hQkd6elF6UEVIYkZ3UXJXMUV3bndjOGt5Z1dLa1RwZXI5NW01RUNLVFRjYVNxcW5YR1EzcC04TFJRc05DaW1IaUJkRzVEQTlZbDNsbkp30gGrAUFVX3lxTE5KUFl3c21FT3dNVDl0a25DOXdzYV81ajVsUFJOY3VxaHlYOGZJMVZEQ3JNcndSeEtWTVlsdDQzNGZpLVZidXg1WEY0OVdaOXdmRi1EUVFLaWtxeGRSN2NHTUlyM3pWOWIwVUZGY0RYYUtRWGlKT0gxdEV0aE53TVB3LXVxRDRfOVBQMjMtZXpwWVBxSEdKM1NpTl8tb3B5LVJCQ1hOYzlaRkRLbw?oc=5",
+      "source": "Elplural.com",
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "score": 65.55,
+      "corroborating_sources": [
+        "Elplural.com"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "91bb3761e3bf286f",
+      "title": "The Irish Times view on politics in 2027: governing in an uncertain world - The Irish Times",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdVpqLWc5dWVpSU80SkJqQ3ZhWHpqZFRUWWlNcWtsa2ozcG9URnFnZFRrQmM4UE8wRG05VjBEeFFHaFRTRHYxQ1JrYXpyc0lsLVZNWEFKdG96d0NRNGxzeF9CRHhlRWJ1TDBrS0VOX1J1TGxyeGQ5MjhYRzV4Ny0xQ1RlZmMwdHJkVW5zeUxBOGo1NHptS2dySTFMWExtWGExd0tfd0VUMEJOSUJfenVqaFpvTFNmNnNVYndGV1pXQjBLcFZhRnczbGhB?oc=5",
+      "source": "The Irish Times",
+      "published_at": "2027-01-01T19:37:16+00:00",
+      "score": 63.67,
+      "corroborating_sources": [
+        "The Irish Times"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "8d9580881d495817",
+      "title": "The Battle Rages On: Ukraine, the G20 and the Future of International Order - E-International Relations",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DeGRZZlVVM09POTdQcUlEdmoxZVRXWTU1eHhubUdjazkzZGdJRFZmY0VWakxkOGtQQ3VlS0FaT1B1YU5rQ294MzBUa3RYMGVRR1lTU0JST21OeDc0b0t0eVZBUElZZG90cUE?oc=5",
+      "source": "E-International Relations",
+      "published_at": "2027-01-02T03:01:39+00:00",
+      "score": 63.25,
+      "corroborating_sources": [
+        "E-International Relations"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "4212ec98420de4ad",
+      "title": "Milei abrió 2027 con promesas electorales y elogios a Trump - Diario Hoy En la noticia",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQemR5YnUwWFdVYUltUkh4M2lnVFhhTkxFcmZ1bTBkTDJ5NGVDRDlYU3VxUGlvYmhLaVBGcHhjbnpLdFBTWGkzbDQ2d0NmNU12eE1abFYwUFJlUzc5QXI0WHBGVV9GQ1A1UWFpNVZuSzY5WW9scFNRZnBHZWduMGs2UmJvY1dsLURvcDNTNUJPU0NkaWRyOUl4VTV0ZkFfd9IBowFBVV95cUxOOVNDOE1VeEpoZ3NMdTE1YURBOGIzTGJyS1dVVnJvZHhPS1hyWjRjSTNlOVZnUXA4bEdJYzFVaGh2ajNfLS1fZFREV1phVXZGVkxoVFQ4a2N6d08tVWVDMmlTN0Y2UDZYelFfWjhJaHNGN1RNam5uTXN1N0JBT25yR2RaUDg5RHU3RDEwQlhwa2NkM2g1eUxNazN5eEVFcFduQzhJ?oc=5",
+      "source": "Diario Hoy En la noticia",
+      "published_at": "2027-01-02T03:00:00+00:00",
+      "score": 63.22,
+      "corroborating_sources": [
+        "Diario Hoy En la noticia"
+      ],
+      "signals": {
+        "source_count": 1,
         "social_metrics_available": false
       }
     },
@@ -26,8 +100,8 @@
       "title": "Peace, steadier politics and AI could give the world economy a brighter 2027 - The National",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbzI1cnc4X3QxbEZHMV9KMjN2TWY4bFZwZU1SRThTTkFhUVg3ZmwtNW1yQXBpcjlrTG5hZjB4UVBxcUI1aFZoV2NaNGhwQy16VnJrWXh6WHd1WGNzVnQ4WjhOckUtTkRmSEE0ampobWR6TVJVRTB4aXlyOW1jRVdhUXpLR0tSR1JlQThHNXI1OVVadUNDclVVeElQODhxZGd1SkxJcng3RUx2UWVBejd2NHg1ZTlmbGN5dWJLcmxrTEZjYUV5Qm1QZW1Kbm1xZ3Fa?oc=5",
       "source": "The National",
-      "published_at": "2027-01-01T18:10:52+00:00",
-      "score": 70.62,
+      "published_at": "2027-01-01T18:14:53+00:00",
+      "score": 62.43,
       "corroborating_sources": [
         "The National"
       ],
@@ -37,29 +111,14 @@
       }
     },
     {
-      "id": "12c27babcc538e2a",
-      "title": "El balance diplomático de Argelia en 2026: una presencia africana e internacional creciente que redefine su posición en las ecuaciones de la política mundial - دزاير تيوب",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNY25HX3A1Tm5sMGZqU1RtYVp0cnctZWYyOGQwSXVLWmZZcElLOF9lUmg2dy1PcW1SNndqd3RUd3RIbWJzOUt3aHdLTmNsZlFSTE9KQW5YWjZVbksyckhjZ1FIS29SaDg1N1lqZERkSmhqdEFvNUxlbkctWUkxMWFHYmFwZFVwMC05V1k5ZEhXR3J6bFpWQmp0Y09YZjNVbTFFYWxORHNKVTNGSUpJRWVBUjJOc1lWYW9JNzJqdVNCdnVPRHRYeks0eHNEbXJfbzctWUVjcnczUmRmS3dFalpOMjh3czVjUUNFenZxeVhHbjU5anV3MDZRbnNpaHBKVVlRcldnMk9rRFNlVTI4Z3o0OU1ONGo3SWx4SUg5M1p5WVg?oc=5",
-      "source": "دزاير تيوب",
-      "published_at": "2027-01-01T16:34:29+00:00",
-      "score": 68.86,
+      "id": "85234cbb9375da9b",
+      "title": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), começa o mandato que pretende cacifá-lo para a disputa pela Presidência com uma lista de 216 promessas para cumprir nos próximos quatro anos, segundo levantamento feito pela Folha a pa - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55WFZCSkVrNzZ4Y1MyYnhfZWJKTHJlVWNxN2ViT3BnbE1YYk1EaTZoWkZYUmljUWx1NEJzTXpIMXFOSU1pYU96UVVEZ1RDWUdZRGc?oc=5",
+      "source": "Instagram",
+      "published_at": "2027-01-01T22:55:31+00:00",
+      "score": 61.86,
       "corroborating_sources": [
-        "دزاير تيوب"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "249c0ea6e9447762",
-      "title": "Trabalhador cai durante montagem de estrutura para a posse e é hospitalizado - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWpLTGZ3SUxfbVVPeEk4bjVCX1hYZHlpa2I1RkxudVJxcjBld0JEV1J1bE5NdTF0ajZLZUt5d3djTWFWU20yQ2wyUm5ldWVmZ2VkYTJnM1k3Y09wNUpzMHBpb25ZU1JxMW1oZjFqenpFTGdld1EyTjZ4My10V0dnSHNYV3ZWWXBBa2FZWUNxdDIzOU1NeXN6eE1OZERHUmRUV24zOHg0WndFMmN4b2pBYXVRYmJSaVhHTGJhQVhpMnJxSGJI?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2027-01-01T20:08:00+00:00",
-      "score": 67.85,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
+        "Instagram"
       ],
       "signals": {
         "source_count": 1,
@@ -72,9 +131,24 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDhNU2dqdHpEb3FQblhKUF9QUF9wZ2k0QXdWT2FwUnJ2aENCTXhzbVRlSm5LUGpRbEpLNXlLVERNVFJrek5JUVhWdUNXbU5QQTJpODVFUXZtczlDMjhQOG1EZVZJRU81VkJJQjZwcmhjUmtUSzRlcWt3b2xnWXliaVdfY3FhWnh5LTFFY1Z4cGNRMDJLRm5WNlZfRGVnbnpjbEtDLWZSU0hMSklENElRcGtCbGFTczFqeHhpMkYtNGhnODRwUmJybmNPOEpfWDd0S2ptNQ?oc=5",
       "source": "El Mostrador",
       "published_at": "2027-01-01T15:03:08+00:00",
-      "score": 67.28,
+      "score": 59.72,
       "corroborating_sources": [
         "El Mostrador"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "249c0ea6e9447762",
+      "title": "Trabalhador cai durante montagem de estrutura para a posse e é hospitalizado - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWpLTGZ3SUxfbVVPeEk4bjVCX1hYZHlpa2I1RkxudVJxcjBld0JEV1J1bE5NdTF0ajZLZUt5d3djTWFWU20yQ2wyUm5ldWVmZ2VkYTJnM1k3Y09wNUpzMHBpb25ZU1JxMW1oZjFqenpFTGdld1EyTjZ4My10V0dnSHNYV3ZWWXBBa2FZWUNxdDIzOU1NeXN6eE1OZERHUmRUV24zOHg0WndFMmN4b2pBYXVRYmJSaVhHTGJhQVhpMnJxSGJI?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2027-01-01T20:08:00+00:00",
+      "score": 59.15,
+      "corroborating_sources": [
+        "Folha de S.Paulo"
       ],
       "signals": {
         "source_count": 1,
@@ -87,7 +161,7 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUkdEWmZpY3pRSUZWeF9tT1Bhd01hYW5uNTJDdWJPZjQ0eGdRc005MXhDU1RaRG9Xc3BrZE94VXVWSWVDTUhlYUFpcTBSRFNXeldaRHdtX05NOE13OEE0eVZvSGFhQzBNMkFXSVRXbFZRUGN2UngxYlZ4V244LUloZkpOdDl1V29sTHQ1WlRjY3JPRFhYTzRlRjlVSUtNeXVxWm95aDcwZlRzajNBVUE?oc=5",
       "source": "Poder360",
       "published_at": "2027-01-01T19:27:06+00:00",
-      "score": 67.06,
+      "score": 58.52,
       "corroborating_sources": [
         "Poder360"
       ],
@@ -97,44 +171,14 @@
       }
     },
     {
-      "id": "85234cbb9375da9b",
-      "title": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), começa o mandato que pretende cacifá-lo para a disputa pela Presidência com uma lista de 216 promessas para cumprir nos próximos quatro anos, segundo levantamento feito pela Folha a pa - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55WFZCSkVrNzZ4Y1MyYnhfZWJKTHJlVWNxN2ViT3BnbE1YYk1EaTZoWkZYUmljUWx1NEJzTXpIMXFOSU1pYU96UVVEZ1RDWUdZRGc?oc=5",
-      "source": "Instagram",
-      "published_at": "2027-01-01T16:57:41+00:00",
-      "score": 64.28,
+      "id": "1df1a1c1986d9117",
+      "title": "Trump equipara Taiwán con China y cuestiona la política de EE. UU. - BeritaJejaring.co.id",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FS2pDX3BVN0RJeTZDQkhXRzBxMVQ2amhVblVVOGZvME1SRTJMN3Y3U0tsQm5lelhQR0tUNlI3YWhIRng2cHVnV0ZhNUxCQmxieWw2czhWUzhsZHdXUFZLekwyWWtyc1FGYlhCZHBtOW4yOTRkMDBB?oc=5",
+      "source": "BeritaJejaring.co.id",
+      "published_at": "2027-01-01T11:51:43+00:00",
+      "score": 57.24,
       "corroborating_sources": [
-        "Instagram"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "7c18e0b62603db6c",
-      "title": "De Francia a Argentina: las elecciones que podrían cambiar el mapa político mundial en 2027 - Imagen Radio",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQblRfOEJDSWRjYkhNeFVuelItUl9nVTdDREdVRGJSbzJwLUY5WFdkVWxUX0FVbDVOSUN5MWJzWEU4bDZZd01uV0VUVVJ1NVRjcVRRRkx6d05zR2ducjFXeVFjSWhuQUtIdHMzOUhJaERLejZweGQ4YlB2ampBRXdqZXJxTnNPd2JPNzBKa9IBkgFBVV95cUxPcmpPRDRlWUV1amNzZUpncUtpdW5YaFpWNnFkQ29tUk4wYkRJVkNsMEZlbGF3VG9uYkgyY2hVNmFJOHBwNzlCeWpMVHZUNDJ1dTFaVW55ejMwdGdIRHZpcGVteE56MW00MS1PNS1OdndsS3ZhX0luZHN4SXRNdWNOQUJUX09GT09GNHBwQ2JxNmlaQQ?oc=5",
-      "source": "Imagen Radio",
-      "published_at": "2027-01-01T19:16:51+00:00",
-      "score": 63.86,
-      "corroborating_sources": [
-        "Imagen Radio"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "d8c7bfb4666fa75e",
-      "title": "China foi país que mais deu presentes a Lula neste mandato, e Rússia foi a única a dar vodcas - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT09kQVVkVTd3eTF2dVBLVHM0aThEdjdmcks3V0JpeF9KQUZ6eHdzdlZMeUpmSDRoWmhrX2d0TkVqbDRsUUVwOHVDZzVtSnp3b1BfM255c2ZTNnFOaFRsdk1LdGxKa1c5V1BueVlmNHlIYkdUUG91MmpiNXhHZGtaNzVLMWFPVG9rRnlEZWhZRUtCcUdZT1FnRkJyVUtaZkp5RERYSDNCNlhhbkgyVVhvUk10azc0aUNnM0FFZm9CRWlFbFZjU2hVVy1VNmNYaGhodHVtNFdab3c1UQ?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2027-01-01T16:00:00+00:00",
-      "score": 63.26,
-      "corroborating_sources": [
-        "Folha de S.Paulo"
+        "BeritaJejaring.co.id"
       ],
       "signals": {
         "source_count": 1,
@@ -147,7 +191,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV0lvOW1Ldk13ZHRXMnFkSURDQkdFMjI3WDNvbjNfVDZBRHNmd3l0T1dYTzk5Z2pFRDcyVHpwSjdReUFGUHJKSkljNFltWFY0cElPdVhtcjVvQ2J1ZUhqVjFCUVJoQWFfZkRqYXM4cUJYUHplc2JvQ0poc3ctTGFXUTVCNFhWMHJFVnBreFNVQ0h6TWZWeDBuVkJFbDBOS19HWEkyTEM3amRKQUNiS1ZZckZMSXJCYnNISlVqU0FOTHE?oc=5",
       "source": "NBC News",
       "published_at": "2027-01-01T09:48:00+00:00",
-      "score": 62.28,
+      "score": 55.75,
       "corroborating_sources": [
         "NBC News"
       ],
@@ -157,14 +201,29 @@
       }
     },
     {
-      "id": "bc3ee7e60a86f025",
-      "title": "La postura de los partidos catalanes con Cuba: condenas al ataque, a la dictadura y seguidismo estatal - El Nacional.cat",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPczVWNTk0NFZ0c2Q5aENmMjdVd05WMEdiSGFFY3hXbWJmM3RtRzV2LWNoQkdaUzh1WnFvZ0Z0RHBZZ01CektDQmpWTXNXaklYMTBlM1ptN0theGp6aV9hc19LWTkxMnQxTllKc2hDSmp5NWUtb2pSVHVOc1Fvd0ZTRjhzYUUtbTdjLUZkR1JqcHc5SmpIWDA1bVNGNVU0cnhqS2Jpc3JaTHcxWHRCSkRxWEQwNDhTN0VkRWdPekswNTBUWGVCS3RIYTVCMXo5R1VfeEtod2NvbkpXR0ZTRnlF?oc=5",
-      "source": "El Nacional.cat",
-      "published_at": "2027-01-01T17:03:00+00:00",
-      "score": 61.38,
+      "id": "d8c7bfb4666fa75e",
+      "title": "China foi país que mais deu presentes a Lula neste mandato, e Rússia foi a única a dar vodcas - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT09kQVVkVTd3eTF2dVBLVHM0aThEdjdmcks3V0JpeF9KQUZ6eHdzdlZMeUpmSDRoWmhrX2d0TkVqbDRsUUVwOHVDZzVtSnp3b1BfM255c2ZTNnFOaFRsdk1LdGxKa1c5V1BueVlmNHlIYkdUUG91MmpiNXhHZGtaNzVLMWFPVG9rRnlEZWhZRUtCcUdZT1FnRkJyVUtaZkp5RERYSDNCNlhhbkgyVVhvUk10azc0aUNnM0FFZm9CRWlFbFZjU2hVVy1VNmNYaGhodHVtNFdab3c1UQ?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2027-01-01T16:00:00+00:00",
+      "score": 55.5,
       "corroborating_sources": [
-        "El Nacional.cat"
+        "Folha de S.Paulo"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "7c18e0b62603db6c",
+      "title": "De Francia a Argentina: las elecciones que podrían cambiar el mapa político mundial en 2027 - Imagen Radio",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQblRfOEJDSWRjYkhNeFVuelItUl9nVTdDREdVRGJSbzJwLUY5WFdkVWxUX0FVbDVOSUN5MWJzWEU4bDZZd01uV0VUVVJ1NVRjcVRRRkx6d05zR2ducjFXeVFjSWhuQUtIdHMzOUhJaERLejZweGQ4YlB2ampBRXdqZXJxTnNPd2JPNzBKa9IBkgFBVV95cUxPcmpPRDRlWUV1amNzZUpncUtpdW5YaFpWNnFkQ29tUk4wYkRJVkNsMEZlbGF3VG9uYkgyY2hVNmFJOHBwNzlCeWpMVHZUNDJ1dTFaVW55ejMwdGdIRHZpcGVteE56MW00MS1PNS1OdndsS3ZhX0luZHN4SXRNdWNOQUJUX09GT09GNHBwQ2JxNmlaQQ?oc=5",
+      "source": "Imagen Radio",
+      "published_at": "2027-01-01T19:16:51+00:00",
+      "score": 55.36,
+      "corroborating_sources": [
+        "Imagen Radio"
       ],
       "signals": {
         "source_count": 1,
@@ -177,7 +236,7 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WcW5Oa0ZkWGpPa2l2STZaaDZZa2RXZnJEcmpkUmRSRGg1eFVFdFR3bUxVNzYyS3dDUGRjZnFMREs1QlhOcGNKRERobTI4SUtSUkFTS1ZveGVkQmZjMlFZbFIyVWlCTVFvUW1UQ3Y5cy1YNmxTZkdXeg?oc=5",
       "source": "Politics Today",
       "published_at": "2027-01-01T07:56:00+00:00",
-      "score": 60.67,
+      "score": 54.47,
       "corroborating_sources": [
         "Politics Today"
       ],
@@ -187,14 +246,14 @@
       }
     },
     {
-      "id": "e29095b223ad6bf1",
-      "title": "Axel Kicillof viajará a Brasil para participar de la asunción de Lula en medio de la tensión entre Milei y el gobierno brasileño - Perfil",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdl9FUE53WjRycFAzTm1GYjY4V2NwSVZVdEIwa1ZNTE1SVG5iaWlQUW5ZUWpydEgtQ0o5N09ydDB0VFhTVmtPSW5vWTBqM2dhczQ0dmJ5U2N5aXplZ0VJdmJvX3E3RGI5U0NhY3VKNzk0QS1OekhrZU1Vbm5rbTFpOWpoamExMS1MMFZURWNNMmRFOE5ieC1JT1FWa0hhMTNqVnR3WjFobnRCN1FCN0MteUpPWUlsS09FMmpSR053bDl1ek5EcXcwblZMSDhUYUMtOGtDU29ublBJY3NlMmRKeDJKT1QtY1ZPajhyakVUWWNFSF84ZUs0clJyOHFNZnhsZXBhSlotemVCZw?oc=5",
-      "source": "Perfil",
-      "published_at": "2027-01-01T14:52:58+00:00",
-      "score": 59.1,
+      "id": "bc3ee7e60a86f025",
+      "title": "La postura de los partidos catalanes con Cuba: condenas al ataque, a la dictadura y seguidismo estatal - El Nacional.cat",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPczVWNTk0NFZ0c2Q5aENmMjdVd05WMEdiSGFFY3hXbWJmM3RtRzV2LWNoQkdaUzh1WnFvZ0Z0RHBZZ01CektDQmpWTXNXaklYMTBlM1ptN0theGp6aV9hc19LWTkxMnQxTllKc2hDSmp5NWUtb2pSVHVOc1Fvd0ZTRjhzYUUtbTdjLUZkR1JqcHc5SmpIWDA1bVNGNVU0cnhqS2Jpc3JaTHcxWHRCSkRxWEQwNDhTN0VkRWdPekswNTBUWGVCS3RIYTVCMXo5R1VfeEtod2NvbkpXR0ZTRnlF?oc=5",
+      "source": "El Nacional.cat",
+      "published_at": "2027-01-01T17:03:00+00:00",
+      "score": 53.38,
       "corroborating_sources": [
-        "Perfil"
+        "El Nacional.cat"
       ],
       "signals": {
         "source_count": 1,
@@ -207,24 +266,9 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUVVIUnhueTR5QXByS2tDQ1BYYThHdE9VRTlXTlM0d1VIYmJtWGpkN2VCQnJJUWlYaE9HeFctVk5PRUdMU0hzOXVJMnpkTFkyQXAzcU51THEyVTctSDdUQmhlZnQwUzFVX3daZEVWQzRCR1hPbUFhbjA0bFFVYVNDT21pVVpBUkdjcGlHbE5PdS1oT0xTdG5CeTEyb0pxUEZmaEFwcHRKT1lnYXQxdzdVSXc4ODh1dmc1LVJkXw?oc=5",
       "source": "The Seattle Times",
       "published_at": "2027-01-01T05:17:04+00:00",
-      "score": 58.53,
+      "score": 52.77,
       "corroborating_sources": [
         "The Seattle Times"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "b14d1f35ddc52476",
-      "title": "Incentivos de R$ 5 bi a data centers vencem em 2027 e devem ficar sem uso - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeFVJMURNNEVqMWVVS1lhNXh0ZEt1NGlWRjRsZklUMHh3bWR1SU1ZeEJYd1NGdlZQX3RsTUFqTFI4R3lOS2dyVGUxanlESEtBLTRlbTBCTWRJOXBCY0dLZ0JDV3JSVnZ1SE5oZzBnWEMwTEVfd0tOM2hLaGg0U0YwbC1ZelRWZG45SlJYUFptNXBET3hFQ1ZYZ09zUU9pdWQ1cTJzUjVfbEo3SWcwTWo1TXI0dw?oc=5",
-      "source": "Poder360",
-      "published_at": "2027-01-01T09:02:06+00:00",
-      "score": 56.61,
-      "corroborating_sources": [
-        "Poder360"
       ],
       "signals": {
         "source_count": 1,
@@ -237,7 +281,7 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX3E4RDJzR2xqRXVXT01MQng4ckl1cWI3SGNTRXpfbzJocE5pVWR0U1oyaGhOTFRKVTRIZmJrVHFqSlBKeFFHU1o1cTI0OHhJOHRsdEhKcE9maXc4UEswSndZVW1zOV9fS0ViZzZlRFc0d3NXMVpFSTFuazNiM0RDTm85X1RCNHJkUnR1Wl82OA?oc=5",
       "source": "Descifrando la Guerra",
       "published_at": "2026-12-31T12:24:29+00:00",
-      "score": 56.03,
+      "score": 52.43,
       "corroborating_sources": [
         "Descifrando la Guerra"
       ],
@@ -247,14 +291,44 @@
       }
     },
     {
-      "id": "82f4c21f09bb3b30",
-      "title": "Nuestramérica. Programa radial de Resumen Latinoamericano: Cuba y Miguel Díaz-Canel, \"aquí no se rinde nadie\"/ MÉXICO CON CUBA: Entrevista al periodista y analista de política internacional Magdiel Sánchez Quirós. - Resumen Latinoamericano -",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNaGZqdzhKWVRBbElRcGZkLTNaeWQ5UGZXWGxWUVFaT1g3UzFWVkJWUGtPZ3kyMTdYTTEtYS1zbElxU1cwLXBqZGRLWnY4OG5LTzhmSUV0UmdVTVZ1SGpQdlB1bm9IZjlvd19meDFJQ2xPaFY2Z3IyMjY4cWd3VHpTZklUYjFnaEFsSHJRaTFOb0lieVNnQzllZEJFMlllc0RKZUkwRERjWGVNNDVlYTVqd195NkNROWhqcFZRNERNdmpkTTNBQmRuNnlOZGlBNnRBN01lQ1VqQ3ZBVWZNY1NYMkVCdlBoVENPdVhpTExQWUFJSFJrSEJKOGJFallQdUFZLXRNYmVMYW9Ya1pYX2hPRjFlRktwMlgzdlB6ZUR4Unc2SDdVYUZWd1NaU08yREZOczNod0hrMUw1a1pTNjQ5VVE4XzRFTkEwTFNDZFY3RTBOamZ6QkVsU2t3eDk1dw?oc=5",
-      "source": "Resumen Latinoamericano -",
-      "published_at": "2026-12-31T23:34:41+00:00",
-      "score": 54.42,
+      "id": "e29095b223ad6bf1",
+      "title": "Axel Kicillof viajará a Brasil para participar de la asunción de Lula en medio de la tensión entre Milei y el gobierno brasileño - Perfil",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdl9FUE53WjRycFAzTm1GYjY4V2NwSVZVdEIwa1ZNTE1SVG5iaWlQUW5ZUWpydEgtQ0o5N09ydDB0VFhTVmtPSW5vWTBqM2dhczQ0dmJ5U2N5aXplZ0VJdmJvX3E3RGI5U0NhY3VKNzk0QS1OekhrZU1Vbm5rbTFpOWpoamExMS1MMFZURWNNMmRFOE5ieC1JT1FWa0hhMTNqVnR3WjFobnRCN1FCN0MteUpPWUlsS09FMmpSR053bDl1ek5EcXcwblZMSDhUYUMtOGtDU29ublBJY3NlMmRKeDJKT1QtY1ZPajhyakVUWWNFSF84ZUs0clJyOHFNZnhsZXBhSlotemVCZw?oc=5",
+      "source": "Perfil",
+      "published_at": "2027-01-01T14:52:58+00:00",
+      "score": 51.58,
       "corroborating_sources": [
-        "Resumen Latinoamericano -"
+        "Perfil"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "b14d1f35ddc52476",
+      "title": "Incentivos de R$ 5 bi a data centers vencem em 2027 e devem ficar sem uso - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeFVJMURNNEVqMWVVS1lhNXh0ZEt1NGlWRjRsZklUMHh3bWR1SU1ZeEJYd1NGdlZQX3RsTUFqTFI4R3lOS2dyVGUxanlESEtBLTRlbTBCTWRJOXBCY0dLZ0JDV3JSVnZ1SE5oZzBnWEMwTEVfd0tOM2hLaGg0U0YwbC1ZelRWZG45SlJYUFptNXBET3hFQ1ZYZ09zUU9pdWQ1cTJzUjVfbEo3SWcwTWo1TXI0dw?oc=5",
+      "source": "Poder360",
+      "published_at": "2027-01-01T09:02:06+00:00",
+      "score": 50.21,
+      "corroborating_sources": [
+        "Poder360"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "188f62941cb11e67",
+      "title": "Lula 4 distribui centrão de forma desigual no Orçamento, e siglas falam em rebelião no Congresso - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeUJ6NmMzZG1sS3Z3cTg1dlRtV0M4OW1hYUR6enlpU3hSM2FIOFhoa2ZUTmZYQVdHd01fQzVuSnFOMmx6VkhhQmJyUmtUdzRGUTNiaDY4ekRXbnJldWNmQkIzaGl4S2pxNE1hTDU5dFQxYkdmTWRTN0lMcDhGMG9RX1Jmc2ZhTVA0MmJoRHFwVHRpdGNVWVRSczVIYkZ4RUVNU1R5c1dfQVlaVnRBS0o4bWxYM0lNODNrQ19vTWlUNm1xZ0t1QnJ2cHBZblpzUzk2aldsV1NXbTZ6WEowNWc?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "score": 48.89,
+      "corroborating_sources": [
+        "Folha de S.Paulo"
       ],
       "signals": {
         "source_count": 1,
@@ -267,7 +341,7 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3hrMHJiZTV2ZzdiYWg2ME1CRUtjVVIwc1paRnBkTnhwXzF2ZXYwVWdLX3pPZGdzVkFBMFc3SVNkbmtNcjctWnk4SGZ2SDgxMzI3enY3OEtVNWdEaXFJbHdDUmw0cXRadFhiSXhlNkgtLUxOMjhBcUM0NmUzak5rSUxEM2tPRFdSOFR2dVZmNjViR19STWxHR0xwZGFiYWNEMENCQmlZc25DNmNfWHdRQVhHNjh4N0FocGFPNjBrYTRzeU5DOHfSAcsBQVVfeXFMTU16QjFPZWx2YWU0TGItLWRVMkJhRDI4Q19zR0wzTDhvaC1ycV9CR0s3bWk1RjBTZlNpbmtTaEg2c3V6VnpOWEJPVUxrbTU3ZFNiRlpNWk9EWjltXzlqQWIzVG1vM2NqeVRoNG1OMWlUV2x4cC1qR1B3bkJoWG81OEpIRTNFN0JvSElpRWV5S1RGZzc2WlV1TVlFZUFJYXNwUW56M1diMkN3N0l3X0tORFVfOEZVSTFtbHNleS1Vai01eU43ejYyYjJ3bU0?oc=5",
       "source": "elDiario.es",
       "published_at": "2026-12-31T18:33:02+00:00",
-      "score": 51.3,
+      "score": 47.02,
       "corroborating_sources": [
         "elDiario.es"
       ],
@@ -282,9 +356,24 @@
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc2FiamU1VWhIeG40dnI4S1AxSzhQMmQwRmh3S0hHSFA3b2tKRGx4cE9hVTRFMFlPTnhZUXhLcnp0eGpVeHhxazFJbjdkNF9UTEdyLVFtdktCVF96LUFDX2NjWGgtZEwwQVJnenpodWgwWDdpVjAxeElLVzQwRHBQZlQxMGs5c3ZtRE95WEpTUmRWRThUeENucnB3OGF4T1YtdFJKZUVNYmZhS24tamZuNlJIeVZGZDJSQmdTMXJUb2pfX1A1NW83cUhldUZBdnc3U3doSUZ1LS13X21WZG1nUmZ5RzZOZWM?oc=5",
       "source": "Universidad de Chile",
       "published_at": "2026-12-31T16:53:45+00:00",
-      "score": 50.36,
+      "score": 46.28,
       "corroborating_sources": [
         "Universidad de Chile"
+      ],
+      "signals": {
+        "source_count": 1,
+        "social_metrics_available": false
+      }
+    },
+    {
+      "id": "aba098ae5d2edcba",
+      "title": "Trump resgata lei anticomunista de 70 anos para reprimir apoiadores de Cuba nos EUA - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdVNDRF80MVNvRnZTWjNoblVZX3kxMnMzZ3d1cW1zRG13ODVBQW1LSXFGcFhkaXI2bnJlVl9pelpxZ1lxZEpDWk5VTUk5d1RXdXpRU1pTYnc0bGZpX1piY0tFckp6aGU3NWRzRF8yWExGM0k1QU5HMmF3Sm9DR2R4dWw0NTU1LVNIWXlWYkVDWm9wbHowdW9lSEI1blN2YVA0OEY5WmRUQ0Vfb2JIUXAxVUFsWXRJQ3EteHZKNS1tdEJGcUhMTExkcEI3cXctUQ?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2027-01-01T00:32:00+00:00",
+      "score": 45.01,
+      "corroborating_sources": [
+        "Folha de S.Paulo"
       ],
       "signals": {
         "source_count": 1,
@@ -297,24 +386,9 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU0JmVWt5M1RvaUhiT1BHUTZ0X1g2SldXYTBkVjFxaUdPb056ZURvSDN1QlpQUW02cFRQaUV1QUItb2p3LV9wZGl6SHV0NlhtLS03emZtejhRVDcyNFFEUFhnMlpqMmRTNEs2VkdJMDhhN05LUHdNWXRGNW9kV2NkYmZ3S2lod1cwSHFzVUVhSGliTG1KQi1aYlVIVmhnMXRSTjk0anJaVVQ5anFnZF9fb0hFa2t6ekctc3Nfbk9hYzd0bmtBWE5NZDN4YjZlV0Fu?oc=5",
       "source": "Tribuna do Sertão",
       "published_at": "2026-12-31T12:52:00+00:00",
-      "score": 48.26,
+      "score": 44.6,
       "corroborating_sources": [
         "Tribuna do Sertão"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "d3f286709753cda1",
-      "title": "José Guimarães tem doador 100% compatível para tratar anemia - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMkVyMy1KaE1lLXVqcVcxOXk1VEpNRmJrOWtmZUpJZnRRQ1huVW43M2cxaGNpNFllUThNdXBRSWdzV1VrOHRWNVpRR0tUYmZVVmZQYnRjOGgzSXlaeTA5M1J0WlBiaGdsSTE4R1JkbVR4ZExRMjJ4dFlhQVFmTUQ0NGMzWW80UkxtdFQxQmtaTUNhOTdSM3ItNnhkSzB3b0hNUWc?oc=5",
-      "source": "Poder360",
-      "published_at": "2026-12-31T21:42:06+00:00",
-      "score": 48.2,
-      "corroborating_sources": [
-        "Poder360"
       ],
       "signals": {
         "source_count": 1,
@@ -327,7 +401,7 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUjZvVWEtWkhNQm8tMG9oNDRGTWRIZ01iU3NGbXI1TGdiaDlienJRYUxRdTVnbFBMRGx6dFNiTHBocTlHcG1tc3F4Y0VWdk9BamdxekkydjRZTkRFbXB1TlFyM2RsZVUxaTBTOExUU0NQSVV5RmQ2TnRQZF9pVWtQck1iaW51cjAwT0RiUzljOXFnZDhuMWpoTUVONXNZX1hGMTFDRkdJY2lTQnhPXzY1N3gzT0ptWUc1SlRPc1h3S1ZtZmNTVV9V0gHbAUFVX3lxTE1SY19FSFU0eU5LUHZUU1NzMmFZWjhWNHJ0eDlNS2VEV3dNUGFlNjVpSmZibTJka3ZBbmR1ZmwzaFlKUUJ2RWZSVFlZWFlvUlJkT2JoZ3Y3eUVXS1VUR0pmT0l2VTEwMFN6emtYSEMxcXgzejhOTFpMbGlHZ0FIclJ5V0FGV1JkNkV5a2VfTEp4SEhTTDM0SlpWOUVaZ2hRWmYzanNJRndDZXZNQ0tsdDlkMktEV3ZsMDZtWWNZUVUyNlkwajdjdGVmTXNKeXdYSXZvWGJIWTc3Z0hOMA?oc=5",
       "source": "El Espectador",
       "published_at": "2026-12-31T11:07:29+00:00",
-      "score": 47.42,
+      "score": 43.94,
       "corroborating_sources": [
         "El Espectador"
       ],
@@ -337,44 +411,14 @@
       }
     },
     {
-      "id": "f255f5ca5508477e",
-      "title": "Humberto Costa condena ação dos EUA contra Cuba e cobra reação internacional - Tribuna do Sertão",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUy01MUNBbEtNcm5RWWdfMXFCbm16M2F6R1RhaDlYRWFjX3VpQ01SbzUySVpTOVZ0UVc0M1ZQaGJ6Wk54VEpyeGxYVXV5RFBJMmFZS0I1Vk1vcnZmZmEwWWh2X3hNSGhvTGJjV1lvckZLOTMwMDNCOERvaDRXTGVIZHJ6WUgtaUZMZ3pyVlRCWGtYU2lCSXJzSWM1bDlUSGx0TXVrZk4xWFo1ODVvcDZxS2xuNjJka0RyZVlfWkdsS1MySzhSWjhOWXYzdFp4YWZWT1E?oc=5",
-      "source": "Tribuna do Sertão",
-      "published_at": "2026-12-31T22:10:20+00:00",
-      "score": 45.5,
+      "id": "d3f286709753cda1",
+      "title": "José Guimarães tem doador 100% compatível para tratar anemia - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMkVyMy1KaE1lLXVqcVcxOXk1VEpNRmJrOWtmZUpJZnRRQ1huVW43M2cxaGNpNFllUThNdXBRSWdzV1VrOHRWNVpRR0tUYmZVVmZQYnRjOGgzSXlaeTA5M1J0WlBiaGdsSTE4R1JkbVR4ZExRMjJ4dFlhQVFmTUQ0NGMzWW80UkxtdFQxQmtaTUNhOTdSM3ItNnhkSzB3b0hNUWc?oc=5",
+      "source": "Poder360",
+      "published_at": "2026-12-31T21:42:06+00:00",
+      "score": 43.53,
       "corroborating_sources": [
-        "Tribuna do Sertão"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "d545cf5a4db0daf4",
-      "title": "Mundo multipolar: cinco vitórias do Sul Global sobre o Ocidente em 2026 — parte 1 - Tribuna do Sertão",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeGJ5VnRBaXhmN1RmUjlLVDBDbDhSS0JpM05wWC1TQmtncDhvUDhzNkJjRkNQWVM5dmozdU9zMHVpUXB0b2dIVnBjT3p0YnV3U3BiYVkwQ2tVQ2lFZWlocUVWYmZhNlVMcDdKU242MTh2emU2Q3ZDeUV3ODQ5MW5NLWhBWHplb0VtNWhjVF9naXNETkU4ZXdLSF90cDBUaEs0dlJuWWRIeTJpVXgtZXRUUlI3SEZWM29VTTB2dGRNdEFvWW9KSXhYTWxqY1VFOEJSTTVWbw?oc=5",
-      "source": "Tribuna do Sertão",
-      "published_at": "2026-12-31T22:08:41+00:00",
-      "score": 45.48,
-      "corroborating_sources": [
-        "Tribuna do Sertão"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "07d0c5bac2e614c8",
-      "title": "After 30 years, is the ANC’s domination of South African politics fading? - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVE10aFNkSVlySnpyaXFHOWw2djkwaEFwNWVZaWRNNUJ6RU9GNHRHdlBwZUZPRGUxSEkxMnRLZzFXcTQ0REFSbmVsQ1FQeXpTbExtaWF2X3JmRThmRk82WktQaGxmQnVNNGVxRXlndjdFY3V2YjVyNG4yRmRzZTZsUUc4TEZDN05XeWRjSmktQmsyaUNyd0lYaE5LZWdYQUxK?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-12-31T06:02:00+00:00",
-      "score": 45.18,
-      "corroborating_sources": [
-        "The Guardian"
+        "Poder360"
       ],
       "signals": {
         "source_count": 1,
@@ -387,7 +431,7 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXpycW1TS2dTUVZPVUM3VnlDSDgyTGoyZ19mQlRLQmFXNHBUdlhhRUVXdGRVQzN5SHIzNUdRNWo5SVFHLXdLSmhIclJCV1FZUFhjY0VGS3NUR2RIbnkyeGV4MTVMbVdIS1ZNNXJrMHItRHhBd0Nzanl3V3BoSmZQWGRZbVl1MTZlYUh5dHVfaWNnTXl2VlctdA?oc=5",
       "source": "Times Brasil | CNBC",
       "published_at": "2026-12-29T19:55:00+00:00",
-      "score": 44.18,
+      "score": 43.01,
       "corroborating_sources": [
         "Times Brasil | CNBC"
       ],
@@ -402,54 +446,9 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSmNsYXZFN1ltS2hIcVNrQnFhXzJCZmNUZlFXd2FiVXpWLUxyVVlnTTFsRGFWaHFQS21VQlFKVHE4bFhhYnNRYUhkR2R6bGpZR09YNEZNbmEwVWJTSGxBSzNXNHJqYTVqdk02WDdaY0xncHhhVXFXNGlFQVBsWl9vdzBVN1piczRlMm5CTlN1dDhXanFVeDRySWdTUTdQN0ZXUFhGcXFyZk1JR21tMjZOakFMUVctVWFTLUYya1UycERQdXJLUnVVRA?oc=5",
       "source": "Folha de S.Paulo",
       "published_at": "2026-12-30T18:00:00+00:00",
-      "score": 44.0,
+      "score": 41.84,
       "corroborating_sources": [
         "Folha de S.Paulo"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "5972a6d4319df085",
-      "title": "BI Noticias. . LA POLÍTICA INTERNACIONAL DE LOS PRESIDENTES DE MÉXICO\n \nEste en vivo utiliza música y material audiovisual con licencias vigentes otorgadas por Megatrax y Envato Elements.\n#PANORAMAGLOBAL\n\n💻 binoticias.com/ App BI Noticias\n📻 Radio BI 88.7 FM\n📺 BITV canal 75 de IZZI\n📺 BITV canales 102 y 900 HD Gigacable\n🔴 En Vivo en YouTube - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTHVBMGx0X3JIVTM4NjJ5TTdfMEw3ek1VNzVIeXhqOXkzRFI2aURuUzVjSDhLa0xuNk1rLTdEVXJkODV0QUtzaUp3bjJUWFFIVTRzX2o1clgtNm81QWZwQlJSTnBUWnhkTTRzMkp2Z3gzSVd1MjNYNEtpRlhZSWlHZjJ4bXBlenp3ZzVBMU5JRWFwamNpNmtaWnBkVHNxQnJia0J4T0hfRTRIdm90ZFhrNHhMVGhYUGdPby1WNG1YYlpGT3YtNEkw?oc=5",
-      "source": "Facebook",
-      "published_at": "2026-12-31T02:00:20+00:00",
-      "score": 43.63,
-      "corroborating_sources": [
-        "Facebook"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "5f62102494215236",
-      "title": "From Cuba to Ukraine, AI to El Nino: What to expect around the world in 2027 - SMH.com.au",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOblVOU2JWaHN1Y2g3UTFXRVg2Sl9UV0VEZnRxejhGZEJJZWd4Um53X0xFNUdCQlpGekJRdGhCV2xQMVA0OWwtZVdfaXNWb0tJdnBFeGtLUUFzbnZmOUxSaEtBdHMtOVEwQ2tUZDJLU21BMDVhdV9ZZUg2R0habFh2ZEVzZU4yMDNjVzNQc3hpTE1TTUJYdTh6Y0RxSVAxVHd6SVJybkphdVd0Z05Tb1BOUGxkbnMxeXM0ZG4yQ0JiY1F0R0hUYzkzbWVOdVdHQnNjazM2ZQ?oc=5",
-      "source": "SMH.com.au",
-      "published_at": "2026-12-31T18:00:00+00:00",
-      "score": 42.98,
-      "corroborating_sources": [
-        "SMH.com.au"
-      ],
-      "signals": {
-        "source_count": 1,
-        "social_metrics_available": false
-      }
-    },
-    {
-      "id": "865bc5e7e1b14b73",
-      "title": "Revista internacional de 2026: \"O tempo da política está a mudar, há demasiadas coisas a acontecer\" - TSF",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUU1TazJFVnRjUHhGbVA3UnNtcnkxTFJSTVE5RTlRS0FiSzRXZGdhdEMxMUl4SDRxVlBhYkY3QnJZUEFpOEZTdkFka2d0OVRDWFc2dHNQdlVBaU9RSHRMUlVaSHZNSlpubndsT3JtZGNGU0VFRVNlQS1yTDBSVVBQQ1hyUWFndjhleWR4bGdkT2c2MUR4NHp5cTNRUlR0ZDR3cWQ3Mm1neHNLZkJyU2pLUFFhQXJoYW1CM25xckRhc2M4dHRhcEJNaklLcFFTZ9IBwgFBVV95cUxOQ1VRb2VLRlNHZDBZVGFSXzlBVGhhT0NNMTRkQlotYm9PTlcwYndRMDJQYU82dzFzSXN3U25FOGF3dm1FYXpGVzdzUHFhZVRQNUFwd2FBTU83OGZiUFhNVGZoZzRkb01WVXlqbTVDUVJCdmpTakFWOVRaNWhQMDNTTU1wODAyQjViRGE4N3lhTGJOc0gzZ0FndWdrRWI0U01NN3A4RkFyeWJmTVR2UUwzOUFjVnRmRksxTkZuNDNOU1U0QQ?oc=5",
-      "source": "TSF",
-      "published_at": "2026-12-30T21:43:00+00:00",
-      "score": 42.15,
-      "corroborating_sources": [
-        "TSF"
       ],
       "signals": {
         "source_count": 1,
